@@ -46,6 +46,7 @@ from typing import Dict, List, Optional, Sequence, Tuple
 
 import ufoLib2
 from fontTools.designspaceLib import DesignSpaceDocument
+from fontTools.pens.boundsPen import BoundsPen
 from fontTools.varLib.models import VariationModel, normalizeLocation
 
 if hasattr(sys.stdout, "reconfigure"):
@@ -86,6 +87,46 @@ def _compute_weights(
         return [(1.0 + t) * a - t * b for a, b in zip(w0, w1)]
 
     return _compute_weights(model, ds_triples, opsz_name, wght_name, o_ds, w_ds, n_masters, False)
+
+
+def _fix_uni02bb_metrics(masters: Sequence[ufoLib2.Font], ref_glyph: str = "quoteleft") -> int:
+    """
+    Give U+02BB (commaturnedmod / uni02BB, spacing modifier letter ʻokina) the advance
+    width and centered sidebearings of `quoteleft` in every master, only if it is a
+    spacing glyph (U+02BB) with its own contour and zero advance width.
+    Applied in-memory during build so sources/ufo/ outlines remain untouched.
+    """
+    target_gn = "commaturnedmod"
+    if not all(target_gn in m and ref_glyph in m for m in masters):
+        return 0
+    for m in masters:
+        g = m[target_gn]
+        if g.unicode != 0x02BB or not g.contours or g.components:
+            return 0
+
+    fixed = 0
+    for m in masters:
+        g = m[target_gn]
+        ql = m[ref_glyph]
+        if g.width != 0:
+            continue
+        bp_g = BoundsPen(m)
+        g.draw(bp_g)
+        bp_q = BoundsPen(m)
+        ql.draw(bp_q)
+        if bp_g.bounds is None or bp_q.bounds is None:
+            continue
+        gx0, _, gx1, _ = bp_g.bounds
+        qx0, _, qx1, _ = bp_q.bounds
+        dx = int(round(0.5 * (qx0 + qx1) - 0.5 * (gx0 + gx1)))
+        for contour in g.contours:
+            for pt in contour:
+                pt.x = int(round(pt.x + dx))
+        for anc in g.anchors:
+            anc.x = int(round(anc.x + dx))
+        g.width = int(round(ql.width))
+        fixed += 1
+    return fixed
 
 
 def _generate_one_designspace(
@@ -138,6 +179,9 @@ def _generate_one_designspace(
 
     master_paths = [src_ds_path.parent / s.filename for s in ds.sources]
     masters = [ufoLib2.Font.open(p, lazy=False, validate=False) for p in master_paths]
+    ref_02bb = cfg.get("fix_uni02bb_from")
+    if ref_02bb:
+        _fix_uni02bb_metrics(masters, str(ref_02bb))
     master_locs = [dict(s.location) for s in ds.sources]
     norm_locs = [normalizeLocation(loc, ds_triples) for loc in master_locs]
     model = VariationModel(norm_locs, axisOrder=[ax_opsz.name, ax_wght.name])

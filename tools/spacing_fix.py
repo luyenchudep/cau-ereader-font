@@ -279,6 +279,7 @@ def make_flattened_mark(
     src_name: str,
     dst_name: str,
     y_scale: float,
+    zero_width: bool = True,
 ) -> Glyph:
     """
     Create a vertically flattened mark glyph from base_ufo[src_name] by scaling Y by
@@ -292,7 +293,7 @@ def make_flattened_mark(
     y0 = b[1]
     slant_tan = math.tan(math.radians(-(base_ufo.info.italicAngle or 0.0)))
 
-    new_g = Glyph(name=dst_name, width=src_g.width)
+    new_g = Glyph(name=dst_name, width=0 if zero_width else src_g.width)
 
     if src_g.contours:
         for contour in src_g.contours:
@@ -610,9 +611,10 @@ def process_master(
     ot_cats = dict(ufo.lib.get("public.openTypeCategories", {}))
 
     created_marks: List[str] = []
+    zero_width_stacks = bool(scfg.get("zero_width", True))
     for src_name, sy in y_scales.items():
         dst_name = f"{src_name}.stack"
-        new_g = make_flattened_mark(base_ufo, src_name, dst_name, float(sy))
+        new_g = make_flattened_mark(base_ufo, src_name, dst_name, float(sy), zero_width=zero_width_stacks)
         if dst_name in ufo and _glyph_geometry_equal(ufo[dst_name], new_g):
             pass
         else:

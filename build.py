@@ -56,6 +56,11 @@ def build_variable_font(ds_rel: Path, out_rel: Path) -> Tuple[str, float]:
         str(ds_rel),
         "-o",
         "variable",
+        "--flatten-components",
+        "--filter",
+        "...",
+        "--filter",
+        "DecomposeTransformedComponentsFilter",
         "--output-path",
         str(out_rel),
     ]
@@ -70,7 +75,7 @@ def build_variable_font(ds_rel: Path, out_rel: Path) -> Tuple[str, float]:
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
     parser = argparse.ArgumentParser(description="Build Cau, Cau Comfort, and Cau Dark variable & static e-reader fonts.")
-    parser.add_argument("--version", default="0.500", help="Font version string (default: 0.500)")
+    parser.add_argument("--version", default="0.501", help="Font version string (default: 0.501)")
     parser.add_argument("--slant", type=float, default=None, help="Override italic target slant angle (degrees)")
     parser.add_argument("--proof", action="store_true", help="Also render PNG proofs into build/proof/")
     parser.add_argument("--skip-check", action="store_true", help="Skip check_book.py validation")

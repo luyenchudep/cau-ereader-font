@@ -11,5 +11,6 @@
   "end_behavior": "clamp",
   "recenter_components": true,
   "stacked_grad_plus_dy_pad": 2,
-  "stat_dark_mode_value": -40
+  "stat_dark_mode_value": -40,
+  "fix_uni02bb_from": "quoteleft"
 }

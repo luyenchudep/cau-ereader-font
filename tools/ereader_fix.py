@@ -31,6 +31,7 @@ from typing import Dict, List, Optional, Sequence, Set, Tuple
 from fontTools.otlLib.builder import buildStatTable
 from fontTools.pens.boundsPen import BoundsPen
 from fontTools.ttLib import TTFont, newTable
+from fontTools.ttLib.tables import ttProgram
 from fontTools.ttLib.tables._f_v_a_r import NamedInstance
 from fontTools.ttLib.tables._k_e_r_n import KernTable_format_0
 from fontTools.varLib.instancer import instantiateVariableFont
@@ -320,7 +321,7 @@ def fix_variable_font(
     vf_path: Path,
     family_name: str,
     is_italic: bool,
-    version_str: str = "0.500",
+    version_str: str = "0.501",
     include_dark_stat: bool = True,
 ) -> Dict[str, object]:
     """
@@ -421,7 +422,7 @@ def fix_variable_font(
     if "GRAD" in axis_tags:
         grad_values: List[Dict[str, object]] = []
         if include_dark_stat:
-            grad_values.append({"name": "Dark mode", "value": -40, "flags": 0})
+            grad_values.append({"name": "Dark", "value": -40, "flags": 0})
         grad_values.append({"name": "Normal", "value": 0, "flags": 0x2})  # ELIDABLE
         stat_axes.append({"tag": "GRAD", "name": "Grade", "values": grad_values})
 
@@ -445,6 +446,8 @@ def fix_variable_font(
     buildStatTable(tt, stat_axes, elidedFallbackName=2)
     # Keep Windows Unicode BMP name records only (consistent with static e-reader builds)
     name_tbl.names = [r for r in name_tbl.names if r.platformID == 3]
+
+    update_gasp_and_hygiene(tt)
 
     tt.save(str(vf_path))
     return {
@@ -785,11 +788,48 @@ def remove_gpos_feature(tt: TTFont, feature_tag: str = "cpsp") -> Tuple[int, int
     return len(remove_feat_idxs), len(dead_lookups)
 
 
+# Smart-dropout `prep` stub (fontbakery `smart_dropout`), OFF on purpose.
+# Any `prep` table makes FreeType treat the font as hinted, so with default load
+# flags it stops auto-hinting and renders about 3% lighter at e-reader sizes
+# (measured 0.5 vs 0.501: 41.7 px and 62.5 px). Light and no hinting are unaffected.
+# The e-reader look of Cau is tuned and tested without it; dropout control
+# matters only for non-antialiased rendering at very small ppem.
+ADD_DROPOUT_PREP = False
+
+
 def update_gasp_and_hygiene(tt: TTFont) -> None:
-    """Set gasp={65535: 15}, preserve existing prep stub, and remove DSIG if present."""
+    """Set gasp={0xFFFF: 0x000F}, remove DSIG; optionally add the smart-dropout prep stub."""
+    if not ADD_DROPOUT_PREP:
+        if "prep" in tt:
+            del tt["prep"]
+        gasp = newTable("gasp")
+        gasp.version = 1
+        gasp.gaspRange = {0xFFFF: 0x000F}
+        tt["gasp"] = gasp
+        if "DSIG" in tt:
+            del tt["DSIG"]
+        return
+    prep = newTable("prep")
+    program = ttProgram.Program()
+    program.fromAssembly(
+        [
+            "PUSHW[]\t/* 1 value pushed */",
+            "511",
+            "SCANCTRL[]\t/* ScanConversionControl */",
+            "PUSHB[]\t/* 1 value pushed */",
+            "4",
+            "SCANTYPE[]\t/* ScanType */",
+        ]
+    )
+    prep.program = program
+    tt["prep"] = prep
+
+    if "maxp" in tt:
+        tt["maxp"].maxStackElements = max(int(getattr(tt["maxp"], "maxStackElements", 0)), 1)
+
     gasp = newTable("gasp")
     gasp.version = 1
-    gasp.gaspRange = {65535: 15}
+    gasp.gaspRange = {0xFFFF: 0x000F}
     tt["gasp"] = gasp
 
     if "DSIG" in tt:
@@ -801,7 +841,7 @@ def build_family(
     roman_vf: Path,
     italic_vf: Path,
     out_dir: Path,
-    version_str: str = "0.300",
+    version_str: str = "0.501",
 ) -> List[Dict[str, object]]:
     """Build all 4 static RIBBI TTF files for one family."""
     instances: List[Tuple[StyleSpec, TTFont]] = []
@@ -907,8 +947,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     )
     parser.add_argument(
         "--version",
-        default="0.500",
-        help="Font version string (default: 0.500)",
+        default="0.501",
+        help="Font version string (default: 0.501)",
     )
     parser.add_argument(
         "--fix-vf",

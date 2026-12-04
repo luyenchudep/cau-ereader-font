@@ -9,6 +9,21 @@ Families: "Cau" (Book), "Cau Comfort" and "Cau Dark".
 Changes from Literata 3.103
 ---------------------------
 
+0.501
+- Fontbakery release hygiene (no visible design changes):
+  - Flattened nested components in all static and variable TTFs via fontmake
+    --flatten-components (maxComponentDepth 4 -> 1; composites preserved).
+  - Decomposed only transformed (scaled/flipped) components such as
+    exclamdown.sc via ufo2ft DecomposeTransformedComponentsFilter.
+  - The smart-dropout prep stub suggested by fontbakery is deliberately not
+    added: any prep table stops FreeType auto-hinting and made text about 3%
+    lighter at e-reader sizes (tools/ereader_fix.py, ADD_DROPOUT_PREP).
+  - Zeroed advance widths on *.stack combining marks (hook.case.stack,
+    tilde.case.stack) in sources/config/spacing_fix.json and spacing_fix.py.
+  - Gave U+02BB (uni02BB, Hawaiian okina) the advance width and centered
+    sidebearings of quoteleft across all masters at build time.
+  - Shortened STAT GRAD label "Dark mode" to "Dark".
+
 0.500
 - New GRAD (grade) axis, -50 to +100, in all 4 variable fonts. Grade changes
   stroke weight only: advance widths and kerning are identical at every grade

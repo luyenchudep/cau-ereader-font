@@ -1,0 +1,85 @@
+{
+  "note": "GĐ6 Part 3: timed reading. 10 original passages of similar length and difficulty (everyday narrative), one per evening. Each has 2 multiple-choice comprehension questions. Answers go to dap_an.md only.",
+  "passages": [
+    {
+      "id": "R01",
+      "text": "Sáng thứ bảy, chợ thị trấn đông hơn mọi ngày vì có phiên chợ phiên. Bà Tư dậy từ lúc trời còn tối, gánh hai thúng rau muống và một rổ trứng gà ra đầu chợ. Bà chọn chỗ ngồi quen dưới gốc cây bàng già, nơi có bóng mát suốt buổi sáng. Người mua đầu tiên là cô giáo trẻ ở trường tiểu học, lần nào cũng mua mười quả trứng và hỏi thăm sức khỏe của bà. Đến gần trưa, rau đã bán gần hết nhưng rổ trứng vẫn còn một nửa. Bà Tư không vội, bà biết chiều nay con gái bà sẽ về thăm, và số trứng còn lại vừa đủ để làm món trứng chiên mà con bé thích từ hồi còn nhỏ. Bà dọn hàng, mua thêm một bó hành lá và một miếng đậu phụ, rồi thong thả đi bộ về nhà qua con đường đất ven sông.",
+      "q": [
+        {"q": "Bà Tư ngồi bán hàng ở đâu?", "opts": ["Dưới gốc cây bàng già", "Trước cổng trường tiểu học", "Cạnh bến sông"], "a": "A"},
+        {"q": "Vì sao bà Tư không vội bán hết số trứng?", "opts": ["Vì trứng đã có người đặt mua", "Vì con gái sắp về thăm", "Vì giá trứng buổi chiều cao hơn"], "a": "B"}
+      ]
+    },
+    {
+      "id": "R02",
+      "text": "Chiếc xe đạp cũ của ông Năm đã theo ông gần ba mươi năm. Màu sơn xanh ngày trước giờ chỉ còn lại vài mảng nhỏ trên khung, phần còn lại đã ngả sang màu gỉ sét. Mỗi sáng ông vẫn đạp xe ra quán cà phê đầu ngõ, gọi một ly cà phê sữa nóng và ngồi đọc báo đến tám giờ. Cháu nội ông nhiều lần đề nghị mua cho ông một chiếc xe mới, nhẹ hơn và có phanh tốt hơn, nhưng ông đều từ chối. Ông nói chiếc xe này đã chở bà nội đi khám bệnh, đã chở bố cháu đi thi đại học, và ông chưa muốn chia tay nó. Cuối cùng hai ông cháu thỏa thuận: cháu sẽ mang xe đi thay phanh và bánh, còn ông giữ nguyên cái khung cũ. Sau lần sửa ấy, ông Năm đạp xe nhẹ hơn hẳn và còn rủ thêm một người bạn cùng đi uống cà phê.",
+      "q": [
+        {"q": "Mỗi sáng ông Năm thường làm gì?", "opts": ["Đi chợ mua rau", "Đi tập thể dục ở công viên", "Ra quán cà phê đọc báo"], "a": "C"},
+        {"q": "Hai ông cháu thỏa thuận điều gì?", "opts": ["Mua xe mới, giữ xe cũ làm kỷ niệm", "Thay phanh và bánh, giữ khung cũ", "Sơn lại toàn bộ chiếc xe"], "a": "B"}
+      ]
+    },
+    {
+      "id": "R03",
+      "text": "Mùa mưa năm ấy đến sớm hơn mọi năm. Con đường dẫn vào làng ngập nước suốt hai tuần, xe máy không đi qua được nên mọi người phải dùng thuyền nhỏ để ra chợ. Anh Hùng, người lái thuyền giỏi nhất làng, nhận chở miễn phí cho các cụ già và học sinh. Mỗi sáng anh đưa một chuyến học sinh ra trường lúc sáu giờ rưỡi, rồi quay lại đón các cụ đi chợ. Buổi chiều anh lại chờ ở bến để đón bọn trẻ về. Có hôm trời mưa to, anh phải che bạt cho cả thuyền và chèo thật chậm. Khi nước rút, cả làng góp tiền mua tặng anh một chiếc áo mưa mới và một cái đèn pin lớn. Anh Hùng cười, nói rằng anh chỉ làm việc mà ai ở vị trí của anh cũng sẽ làm, nhưng từ đó chiếc áo mưa màu vàng ấy luôn được anh treo cẩn thận ở đầu thuyền.",
+      "q": [
+        {"q": "Anh Hùng chở miễn phí cho ai?", "opts": ["Các cụ già và học sinh", "Tất cả người trong làng", "Những người buôn bán ở chợ"], "a": "A"},
+        {"q": "Khi nước rút, dân làng tặng anh Hùng gì?", "opts": ["Một chiếc thuyền mới", "Một phong bì tiền", "Áo mưa và đèn pin"], "a": "C"}
+      ]
+    },
+    {
+      "id": "R04",
+      "text": "Thư viện huyện mở cửa lại sau ba tháng sửa chữa. Phòng đọc được sơn màu kem nhạt, cửa sổ lớn hơn và có thêm một góc riêng cho trẻ em với những chiếc ghế thấp màu xanh lá. Chị Lan, người thủ thư, đã dành cả tuần để xếp lại sách theo chủ đề thay vì theo tác giả như trước. Chị nghĩ cách xếp mới sẽ giúp người đọc dễ tìm sách hơn, nhất là những người lớn tuổi không nhớ rõ tên tác giả. Ngày đầu mở cửa, có hơn bốn mươi người đến, nhiều hơn hẳn so với trước khi sửa. Một cụ ông hỏi chị có sách về cách trồng cây ăn quả không, và chị dẫn cụ đến đúng kệ chỉ trong một phút. Cụ ông vui vẻ nói lần trước cụ phải tìm cả buổi mà không thấy. Chị Lan ghi lại câu chuyện ấy vào sổ tay, coi đó là lời khen đầu tiên cho cách làm mới.",
+      "q": [
+        {"q": "Chị Lan xếp lại sách theo cách nào?", "opts": ["Theo tên tác giả", "Theo chủ đề", "Theo năm xuất bản"], "a": "B"},
+        {"q": "Cụ ông hỏi tìm sách về đề tài gì?", "opts": ["Trồng cây ăn quả", "Lịch sử địa phương", "Nấu ăn ngày Tết"], "a": "A"}
+      ]
+    },
+    {
+      "id": "R05",
+      "text": "Gia đình chị Mai chuyển từ thành phố về quê sống được gần một năm. Lúc đầu, hai đứa con chị không quen với sự yên tĩnh, buổi tối chỉ nghe tiếng ếch nhái và tiếng gió thổi qua rặng tre. Chị cho các con mỗi đứa một luống đất nhỏ sau nhà để tự trồng rau. Đứa lớn chọn trồng cải, đứa nhỏ chọn trồng cà chua vì thích màu đỏ. Mỗi chiều đi học về, hai đứa tranh nhau ra tưới nước và đếm xem hôm nay có thêm bao nhiêu lá mới. Đến khi luống cải đầu tiên được thu hoạch, cả nhà nấu một nồi canh và đứa lớn khoe với bà ngoại suốt bữa cơm. Cây cà chua lâu ra quả hơn, đứa nhỏ sốt ruột nhưng vẫn chăm tưới. Chị Mai thấy các con ít xem điện thoại hơn, ngủ sớm hơn và bắt đầu hỏi những câu hỏi về đất, về mưa, về những con sâu nhỏ trên lá.",
+      "q": [
+        {"q": "Đứa nhỏ chọn trồng cây gì?", "opts": ["Cải", "Cà chua", "Rau muống"], "a": "B"},
+        {"q": "Chị Mai nhận thấy thay đổi gì ở các con?", "opts": ["Học giỏi hơn ở trường", "Ít xem điện thoại, ngủ sớm hơn", "Thích về thành phố hơn"], "a": "B"}
+      ]
+    },
+    {
+      "id": "R06",
+      "text": "Ông Bảy làm nghề sửa đồng hồ trong một căn phòng nhỏ ở góc phố đã hơn bốn mươi năm. Trên bàn làm việc của ông lúc nào cũng có một chiếc kính lúp, một hộp tua vít nhỏ và một tách trà đã nguội. Khách của ông ngày càng ít vì người ta xem giờ trên điện thoại, nhưng ông vẫn mở cửa đều đặn từ bảy giờ sáng. Một hôm, một cô gái trẻ mang đến chiếc đồng hồ đeo tay đã ngừng chạy, kỷ vật của ông nội cô. Ông Bảy mở nắp, xem rất lâu rồi bảo cô quay lại sau ba ngày. Ông phải tự làm lại một bánh răng nhỏ vì loại phụ tùng ấy không còn bán nữa. Đúng ba ngày sau, chiếc đồng hồ chạy lại, tiếng tích tắc đều đặn. Cô gái xúc động đến mức không nói nên lời, còn ông Bảy chỉ dặn cô nhớ lên dây cót mỗi sáng.",
+      "q": [
+        {"q": "Vì sao ông Bảy phải tự làm một bánh răng?", "opts": ["Vì phụ tùng không còn bán", "Vì phụ tùng quá đắt", "Vì cô gái yêu cầu"], "a": "A"},
+        {"q": "Ông Bảy dặn cô gái điều gì?", "opts": ["Mang đồng hồ đi bảo dưỡng mỗi năm", "Không để đồng hồ dính nước", "Lên dây cót mỗi sáng"], "a": "C"}
+      ]
+    },
+    {
+      "id": "R07",
+      "text": "Đội bóng đá thiếu niên của xã chưa từng thắng một trận nào ở giải huyện. Năm nay, thầy Quang, giáo viên thể dục mới về trường, nhận làm huấn luyện viên. Thầy không bắt các em chạy nhiều như trước mà dành phần lớn thời gian tập chuyền bóng ngắn và giữ vị trí. Thầy cũng yêu cầu cả đội phải ăn sáng đầy đủ trước mỗi buổi tập. Lúc đầu nhiều em chán vì không được sút bóng nhiều, nhưng dần dần các em thấy mình giữ bóng tốt hơn hẳn. Ở trận đầu tiên của giải, đội thua sát nút một không. Trận thứ hai hòa. Đến trận thứ ba, gặp đội mạnh nhất huyện, các em chơi bình tĩnh và thắng hai một. Cả xã kéo nhau ra sân xem trận chung kết, và dù đội chỉ về nhì, buổi tối hôm ấy làng vẫn tổ chức một bữa liên hoan nhỏ để mừng các cầu thủ.",
+      "q": [
+        {"q": "Thầy Quang chú trọng tập điều gì?", "opts": ["Chạy bền và sút xa", "Chuyền bóng ngắn và giữ vị trí", "Thủ môn và đá phạt"], "a": "B"},
+        {"q": "Kết quả cuối cùng của đội ở giải huyện là gì?", "opts": ["Vô địch", "Về nhì", "Bị loại từ vòng đầu"], "a": "B"}
+      ]
+    },
+    {
+      "id": "R08",
+      "text": "Căn bếp nhà bà Hai lúc nào cũng thơm mùi gừng và sả. Mỗi dịp cuối năm, bà làm mứt gừng để biếu họ hàng và hàng xóm. Năm nay bà bị đau tay nên không thể tự thái gừng như mọi năm. Cô cháu gái học năm cuối đại học xin nghỉ về sớm để giúp bà. Bà ngồi bên cạnh chỉ từng bước: chọn củ gừng non, gọt vỏ thật mỏng, thái lát đều tay rồi ngâm nước muối loãng cho bớt cay. Cô cháu làm chậm và vụng, có mẻ mứt bị cháy nhẹ ở đáy chảo. Bà không trách, chỉ bảo lửa phải nhỏ hơn và đảo đều hơn. Đến mẻ thứ ba, mứt trong và dẻo, đúng như bà vẫn làm. Năm ấy, những hộp mứt gửi đi có thêm một mảnh giấy nhỏ ghi dòng chữ: mứt của bà, tay của cháu.",
+      "q": [
+        {"q": "Vì sao năm nay bà Hai cần người giúp?", "opts": ["Vì bà bị đau tay", "Vì bà phải đi xa", "Vì làm nhiều mứt hơn mọi năm"], "a": "A"},
+        {"q": "Bà dặn cháu điều gì khi mứt bị cháy?", "opts": ["Thêm đường vào chảo", "Lửa nhỏ hơn, đảo đều hơn", "Đổi sang chảo khác"], "a": "B"}
+      ]
+    },
+    {
+      "id": "R09",
+      "text": "Trạm y tế xã nằm ngay cạnh đình làng, mái ngói đỏ đã cũ nhưng sân lúc nào cũng sạch sẽ. Bác sĩ Thảo về đây làm việc được năm năm. Ngoài giờ khám, chị thường đi đến từng nhà có người già sống một mình để đo huyết áp và nhắc họ uống thuốc. Chị ghi chép cẩn thận trong một cuốn sổ bìa xanh, mỗi người một trang. Có lần một cụ bà quên uống thuốc liền ba ngày, chị nghĩ ra cách dán những tờ giấy nhỏ có vẽ mặt trời và mặt trăng lên hộp thuốc để cụ nhớ sáng và tối. Cách ấy hiệu quả đến mức nhiều nhà khác cũng xin làm theo. Cuối năm, xã đề nghị khen thưởng chị, nhưng chị xin chuyển khoản tiền thưởng để mua thêm một chiếc máy đo huyết áp cho trạm, vì chiếc máy cũ đã hay báo sai.",
+      "q": [
+        {"q": "Bác sĩ Thảo dán gì lên hộp thuốc của cụ bà?", "opts": ["Giấy ghi giờ uống thuốc", "Hình mặt trời và mặt trăng", "Ảnh của con cháu cụ"], "a": "B"},
+        {"q": "Chị dùng tiền thưởng để làm gì?", "opts": ["Sửa lại mái ngói trạm y tế", "Mua thuốc cho người già", "Mua máy đo huyết áp mới"], "a": "C"}
+      ]
+    },
+    {
+      "id": "R10",
+      "text": "Chuyến tàu đêm từ Hà Nội vào Huế khởi hành lúc mười giờ tối. Trong khoang có bốn giường, ông Đức nằm giường dưới, đối diện là một gia đình trẻ với đứa con trai khoảng sáu tuổi. Đứa bé không ngủ được vì lần đầu đi tàu, cứ áp mặt vào cửa kính nhìn những ánh đèn lướt qua. Ông Đức, vốn là giáo viên địa lý đã nghỉ hưu, kể cho cậu bé nghe tên từng tỉnh mà tàu đi qua và những món ăn nổi tiếng của mỗi nơi. Cậu bé chăm chú nghe rồi ngủ thiếp đi trước khi tàu đến Vinh. Sáng hôm sau, khi tàu chạy dọc bờ biển, cậu bé thức dậy và đòi ông kể tiếp. Lúc chia tay ở ga Huế, bố mẹ cậu xin số điện thoại của ông để thỉnh thoảng con trai có thể gọi hỏi ông những điều nó tò mò về các vùng đất.",
+      "q": [
+        {"q": "Trước khi nghỉ hưu, ông Đức làm nghề gì?", "opts": ["Lái tàu", "Giáo viên địa lý", "Bác sĩ"], "a": "B"},
+        {"q": "Cậu bé ngủ thiếp đi khi nào?", "opts": ["Trước khi tàu đến Vinh", "Ngay khi tàu khởi hành", "Khi tàu chạy dọc bờ biển"], "a": "A"}
+      ]
+    }
+  ]
+}
