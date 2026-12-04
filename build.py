@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
 """
-End-to-end build pipeline for Cau and Cau Comfort fonts.
+End-to-end build pipeline for Cau, Cau Comfort, and Cau Dark fonts.
 
 Steps (all paths relative to repository root):
   1. tools/slant.py         (idempotent parametric italic slant across 8 italic masters)
   2. tools/spacing_fix.py   (idempotent horn spacing, confusable kerns, flattened stack marks)
   3. tools/vn_marks.py      (idempotent Vietnamese double-diacritic placement + NFD ccmp)
   4. tools/make_comfort.py  (derive Comfort UFOs into build/sources_comfort/)
-  5. fontmake               (compile 4 Variable Fonts into build/variable/)
-  6. tools/ereader_fix.py   (instantiate & optimize 8 static e-reader TTFs into build/ttf/)
-  7. tools/check_book.py    (validate all 8 static TTFs)
-  8. tools/proof_book.py    (optional, with --proof, renders PNG proofs into build/proof/)
+  5. tools/make_grad.py     (generate 3-axis opsz/wght/GRAD sources into build/sources_grad/)
+  6. fontmake               (compile 4 Variable Fonts into build/variable/)
+  7. tools/ereader_fix.py   (--fix-vf: finalize VF naming, version, fvar instances, and STAT)
+  8. tools/ereader_fix.py   (instantiate & optimize 12 static e-reader TTFs: Cau, CauComfort, CauDark)
+  9. tools/check_book.py    (validate all 12 static TTFs and 4 Variable Fonts)
+ 10. tools/proof_book.py    (optional, with --proof, renders PNG proofs into build/proof/)
 
 Usage:
   python build.py
@@ -67,17 +69,17 @@ def build_variable_font(ds_rel: Path, out_rel: Path) -> Tuple[str, float]:
 
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
-    parser = argparse.ArgumentParser(description="Build Cau and Cau Comfort variable & static e-reader fonts.")
-    parser.add_argument("--version", default="0.400", help="Static font version string (default: 0.400)")
+    parser = argparse.ArgumentParser(description="Build Cau, Cau Comfort, and Cau Dark variable & static e-reader fonts.")
+    parser.add_argument("--version", default="0.500", help="Font version string (default: 0.500)")
     parser.add_argument("--slant", type=float, default=None, help="Override italic target slant angle (degrees)")
     parser.add_argument("--proof", action="store_true", help="Also render PNG proofs into build/proof/")
     parser.add_argument("--skip-check", action="store_true", help="Skip check_book.py validation")
-    parser.add_argument("--jobs", type=int, default=2, help="Parallel fontmake VF builds (default: 2)")
+    parser.add_argument("--jobs", type=int, default=4, help="Parallel fontmake VF builds (default: 4)")
     args = parser.parse_args(argv)
 
     t_all = time.perf_counter()
     py = sys.executable
-    total_steps = 8 if args.proof else 7
+    total_steps = 10 if args.proof else 9
 
     # 1. Parametric italic slant (idempotent on already-slanted sources)
     slant_cmd = [
@@ -126,14 +128,27 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         ],
     )
 
-    # 5. Compile all 4 Variable Fonts with fontmake into build/variable/
-    print(f"\n=== [5/{total_steps}] fontmake (4 Variable Fonts) ===", flush=True)
+    # 5. Generate 3-axis (opsz, wght, GRAD) designspaces & sparse GRAD UFOs in build/sources_grad/
+    run_step(
+        f"[5/{total_steps}] make_grad.py",
+        [
+            py,
+            "tools/make_grad.py",
+            "--config", "sources/config/grad.json",
+            "--cau-root", "sources/ufo",
+            "--comfort-root", "build/sources_comfort",
+            "--out-root", "build/sources_grad",
+        ],
+    )
+
+    # 6. Compile all 4 Variable Fonts with fontmake into build/variable/
+    print(f"\n=== [6/{total_steps}] fontmake (4 Variable Fonts) ===", flush=True)
     t_vf = time.perf_counter()
     vf_jobs: List[Tuple[Path, Path]] = [
-        (Path("sources/ufo/roman/Literata.designspace"), Path("build/variable/Cau-VF.ttf")),
-        (Path("sources/ufo/italic/Literata-Italic.designspace"), Path("build/variable/Cau-Italic-VF.ttf")),
-        (Path("build/sources_comfort/roman/CauComfort.designspace"), Path("build/variable/CauComfort-VF.ttf")),
-        (Path("build/sources_comfort/italic/CauComfort-Italic.designspace"), Path("build/variable/CauComfort-Italic-VF.ttf")),
+        (Path("build/sources_grad/cau/roman/Cau.designspace"), Path("build/variable/Cau-VF.ttf")),
+        (Path("build/sources_grad/cau/italic/Cau-Italic.designspace"), Path("build/variable/Cau-Italic-VF.ttf")),
+        (Path("build/sources_grad/comfort/roman/CauComfort.designspace"), Path("build/variable/CauComfort-VF.ttf")),
+        (Path("build/sources_grad/comfort/italic/CauComfort-Italic.designspace"), Path("build/variable/CauComfort-Italic-VF.ttf")),
     ]
     workers = max(1, min(args.jobs, len(vf_jobs)))
     if workers == 1:
@@ -146,11 +161,26 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             for fut in futs:
                 msg, _ = fut.result()
                 print(f"  Built {msg}", flush=True)
-    print(f"Completed [5/{total_steps}] fontmake in {time.perf_counter() - t_vf:.1f}s.", flush=True)
+    print(f"Completed [6/{total_steps}] fontmake in {time.perf_counter() - t_vf:.1f}s.", flush=True)
 
-    # 6. Build 8 static e-reader TTFs into build/ttf/
+    # 7. Finalize VF naming, version, fvar instances, and STAT table
     run_step(
-        f"[6/{total_steps}] ereader_fix.py",
+        f"[7/{total_steps}] ereader_fix.py --fix-vf",
+        [
+            py,
+            "tools/ereader_fix.py",
+            "--fix-vf",
+            "--roman", "build/variable/Cau-VF.ttf",
+            "--italic", "build/variable/Cau-Italic-VF.ttf",
+            "--comfort-roman", "build/variable/CauComfort-VF.ttf",
+            "--comfort-italic", "build/variable/CauComfort-Italic-VF.ttf",
+            "--version", args.version,
+        ],
+    )
+
+    # 8. Build 12 static e-reader TTFs (Cau, CauComfort, CauDark) into build/ttf/
+    run_step(
+        f"[8/{total_steps}] ereader_fix.py (statics)",
         [
             py,
             "tools/ereader_fix.py",
@@ -163,21 +193,22 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         ],
     )
 
-    # 7. Validate static TTFs
+    # 9. Validate all static TTFs and Variable Fonts
     if not args.skip_check:
         run_step(
-            f"[7/{total_steps}] check_book.py",
-            [py, "tools/check_book.py", "build/ttf"],
+            f"[9/{total_steps}] check_book.py",
+            [py, "tools/check_book.py", "build/ttf", "build/variable"],
         )
 
-    # 8. Optional PNG proofs
+    # 10. Optional PNG proofs
     if args.proof:
         run_step(
-            f"[8/{total_steps}] proof_book.py",
+            f"[10/{total_steps}] proof_book.py",
             [
                 py,
                 "tools/proof_book.py",
                 "--fonts-dir", "build/ttf",
+                "--var-dir", "build/variable",
                 "--out-dir", "build/proof",
             ],
         )

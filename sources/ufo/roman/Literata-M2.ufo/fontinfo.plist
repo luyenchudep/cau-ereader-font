@@ -7,11 +7,11 @@
     <key>capHeight</key>
     <integer>730</integer>
     <key>copyright</key>
-    <string>Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)</string>
+    <string>Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata). Copyright 2026 The Cau Project Authors</string>
     <key>descender</key>
     <integer>-230</integer>
     <key>familyName</key>
-    <string>Literata</string>
+    <string>Cau</string>
     <key>italicAngle</key>
     <integer>0</integer>
     <key>openTypeHeadCreated</key>
@@ -23,17 +23,13 @@
     <key>openTypeHheaLineGap</key>
     <integer>0</integer>
     <key>openTypeNameDesigner</key>
-    <string>Latin by Veronika Burian and Jose Scaglione. Greek by Irene Vlachou. Cyrillic by Vera Evstafieva.</string>
-    <key>openTypeNameDesignerURL</key>
-    <string>http://www.type-together.com</string>
+    <string>TypeTogether (Literata), Cau Project</string>
     <key>openTypeNameLicense</key>
     <string>This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL</string>
     <key>openTypeNameLicenseURL</key>
     <string>https://scripts.sil.org/OFL</string>
     <key>openTypeNameManufacturer</key>
-    <string>TypeTogether</string>
-    <key>openTypeNameManufacturerURL</key>
-    <string>http://www.google.com</string>
+    <string>Cau Project</string>
     <key>openTypeOS2Selection</key>
     <array>
       <integer>7</integer>
@@ -47,7 +43,7 @@
     <key>openTypeOS2TypoLineGap</key>
     <integer>0</integer>
     <key>openTypeOS2VendorID</key>
-    <string>TT</string>
+    <string>NONE</string>
     <key>openTypeOS2WinAscent</key>
     <integer>1177</integer>
     <key>openTypeOS2WinDescent</key>
@@ -93,14 +89,12 @@
     <integer>50</integer>
     <key>styleName</key>
     <string>M2</string>
-    <key>trademark</key>
-    <string>Literata is a trademark of Google Inc.</string>
     <key>unitsPerEm</key>
     <integer>1000</integer>
     <key>versionMajor</key>
-    <integer>3</integer>
+    <integer>0</integer>
     <key>versionMinor</key>
-    <integer>103</integer>
+    <integer>500</integer>
     <key>xHeight</key>
     <integer>513</integer>
   </dict>

@@ -264,6 +264,12 @@ def transform_master(
     ufo.info.familyName = fam_name
     if getattr(ufo.info, "openTypeNamePreferredFamilyName", None):
         ufo.info.openTypeNamePreferredFamilyName = fam_name
+    if getattr(ufo.info, "styleMapFamilyName", None):
+        ufo.info.styleMapFamilyName = fam_name
+    if getattr(ufo.info, "postscriptFontName", None):
+        ufo.info.postscriptFontName = None
+    if getattr(ufo.info, "trademark", None):
+        ufo.info.trademark = None
 
     # ------------------------------------------------------------------
     # B.1: Piecewise-linear Y transform on lowercase glyphs (+~2% x-height)
@@ -481,16 +487,35 @@ def update_designspace(src_ds: Path, dst_ds: Path, family_name: str) -> None:
     tree = ET.parse(src_ds)
     root = tree.getroot()
 
+    orig_fam = "Cau"
     for src in root.findall("./sources/source"):
-        if "familyname" in src.attrib:
-            src.attrib["familyname"] = family_name
-        if "name" in src.attrib:
-            src.attrib["name"] = src.attrib["name"].replace("Literata", family_name)
+        if src.attrib.get("familyname"):
+            orig_fam = src.attrib["familyname"]
+            break
 
-    for inst in root.findall("./instances/instance"):
-        for attr in ("name", "familyname", "stylemapfamilyname"):
-            if attr in inst.attrib:
-                inst.attrib[attr] = inst.attrib[attr].replace("Literata", family_name)
+    if orig_fam != family_name:
+        def swap_prefix(val: str, old: str, new: str) -> str:
+            if val == old:
+                return new
+            if val.startswith(old + " "):
+                return new + val[len(old):]
+            return val.replace(old, new)
+
+        old_compact = orig_fam.replace(" ", "")
+        new_compact = family_name.replace(" ", "")
+
+        for src in root.findall("./sources/source"):
+            if "familyname" in src.attrib:
+                src.attrib["familyname"] = family_name
+            if "name" in src.attrib:
+                src.attrib["name"] = swap_prefix(src.attrib["name"], orig_fam, family_name)
+
+        for inst in root.findall("./instances/instance"):
+            for attr in ("name", "familyname", "stylemapfamilyname"):
+                if attr in inst.attrib:
+                    inst.attrib[attr] = swap_prefix(inst.attrib[attr], orig_fam, family_name)
+            if "filename" in inst.attrib:
+                inst.attrib["filename"] = inst.attrib["filename"].replace(old_compact, new_compact)
 
     tree.write(dst_ds, encoding="UTF-8", xml_declaration=True)
 

@@ -96,6 +96,7 @@ MARKS_CLOSEUP_TEXT = (
 
 PAIRS_CLOSEUP_TEXT = "ươ ưc ơc ưa ơi người được nước thương rn rm cl vv Il1 O0"
 ITALIC_COMPARE_TEXT = "người được nước thương — Thượng du, quyển truyện, Ấ Ẩ Ẫ Ắ Ẳ ẫ ẳ — rn rm cl vv; oe nc ao"
+GRAD_RAMP_TEXT = "người được nước thương — Thượng du, quyển truyện, Ấ Ẩ Ẫ ẳ"
 DISAMBIG_LINE = "Il1| O0o rn m cl d vv w"
 
 STRESS_LINES: List[List[Tuple[str, str]]] = [
@@ -462,6 +463,8 @@ def render_comparison(
     check_line_9pt: Optional[str] = None,
     dark_mode: bool = False,
     quantize_grey: bool = True,
+    fg_color: Optional[Tuple[int, int, int]] = None,
+    bg_color: Optional[Tuple[int, int, int]] = None,
 ) -> None:
     px_size = pt_size * ppi / 72.0
     col_w = int(round(3.55 * ppi))
@@ -470,19 +473,25 @@ def render_comparison(
     box_pad_x = max(10, int(round(0.08 * ppi)))
     text_w = col_w - 2 * box_pad_x
 
-    bg_col = (0, 0, 0) if dark_mode else (255, 255, 255)
-    fg_col = (0xE0, 0xE0, 0xE0) if dark_mode else (0, 0, 0)
-    sub_col = (165, 165, 165) if dark_mode else (68, 68, 68)
-    sec_col = (195, 195, 195) if dark_mode else (51, 51, 51)
-    rule_col = (70, 70, 70) if dark_mode else (170, 170, 170)
-    box_col = (55, 55, 55) if dark_mode else (204, 204, 204)
-    sep_col = (28, 28, 28) if dark_mode else (238, 238, 238)
+    bg_col = bg_color if bg_color is not None else ((0x1E, 0x1E, 0x1E) if dark_mode else (255, 255, 255))
+    fg_col = fg_color if fg_color is not None else ((0xE0, 0xDC, 0xD2) if dark_mode else (0, 0, 0))
+    sub_col = (168, 164, 156) if dark_mode else (68, 68, 68)
+    sec_col = (196, 192, 184) if dark_mode else (51, 51, 51)
+    rule_col = (80, 78, 74) if dark_mode else (170, 170, 170)
+    box_col = (68, 66, 62) if dark_mode else (204, 204, 204)
+    sep_col = (44, 43, 41) if dark_mode else (238, 238, 238)
 
     col_data = []
     for col in columns:
         r_reg = FontRenderer(Path(col["regular"]), variations=col.get("reg_var"))
         r_ita = FontRenderer(Path(col["italic"]), variations=col.get("ita_var"))
         r_bld = FontRenderer(Path(col["bold"]), variations=col.get("bld_var"))
+        if col.get("override_hhea"):
+            ov_asc, ov_desc = col["override_hhea"]
+            for rr in (r_reg, r_ita, r_bld):
+                rr.hhea_ascent = int(ov_asc)
+                rr.hhea_descent = int(ov_desc)
+                rr.hhea_line_gap = 0
         renderers = {"R": r_reg, "I": r_ita, "B": r_bld}
 
         vn_lines = wrap_styled_runs(VN_COMPARE_RUNS, renderers, px_size, text_w)
@@ -548,7 +557,9 @@ def render_comparison(
     draw = ImageDraw.Draw(canvas)
 
     backend_tag = "FreeType" if ui_font.use_freetype else "Pathops"
-    mode_tag = "Dark Mode (#E0E0E0 on #000000)" if dark_mode else ("16 grey levels" if quantize_grey else "RGB")
+    fg_hex = f"#{fg_col[0]:02X}{fg_col[1]:02X}{fg_col[2]:02X}"
+    bg_hex = f"#{bg_col[0]:02X}{bg_col[1]:02X}{bg_col[2]:02X}"
+    mode_tag = f"Dark Mode ({fg_hex} on {bg_hex})" if dark_mode else ("16 grey levels" if quantize_grey else "RGB")
     banner = f"{'OLED Dark Mode' if dark_mode else 'E-Ink'} Comparison — {pt_size:g} pt @ {ppi} ppi ({px_size:.1f} px/em, {mode_tag}, {backend_tag})"
     banner_sub = "Each column uses its own hhea line height (1.0x slider). Subtle border marks exact hhea text box (no artificial clipping)."
     max_banner_w = float(total_w - 2 * margin)
@@ -1065,12 +1076,199 @@ def render_v04_proofs(
     )
 
 
+def render_grad_ramp(
+    vf_path: Path,
+    out_path: Path,
+    px_size: int = 100,
+    opsz: float = 9.5,
+    wght: float = 430.0,
+) -> None:
+    """Render 100 px GRAD ramp (-50, -40, 0, +50, +100) with end-of-line alignment markers."""
+    grad_stops = [
+        ("GRAD -50", -50.0),
+        ("GRAD -40 (Dark)", -40.0),
+        ("GRAD 0 (Normal)", 0.0),
+        ("GRAD +50", 50.0),
+        ("GRAD +100", 100.0),
+    ]
+    rows: List[Tuple[str, float, FontRenderer, float, int]] = []
+    for lbl, gv in grad_stops:
+        r = FontRenderer(vf_path, variations={"opsz": opsz, "wght": wght, "GRAD": gv})
+        shaped = r.shape(GRAD_RAMP_TEXT)
+        adv_u = int(sum(pos.x_advance for _, pos in shaped))
+        adv_px = adv_u * (px_size / r.upm)
+        rows.append((lbl, gv, r, adv_px, adv_u))
+
+    ui_font = rows[2][2]  # GRAD 0
+    margin = 40
+    label_w = 270
+    row_step = int(px_size * 1.82)
+    header_h = 88
+
+    max_text_w = max(adv_px for _, _, _, adv_px, _ in rows)
+    width = int(math.ceil(margin * 2 + label_w + max_text_w + 80))
+    height = int(margin + header_h + len(rows) * row_step + margin)
+
+    canvas = Image.new("RGB", (width, height), (255, 255, 255))
+    draw = ImageDraw.Draw(canvas)
+
+    title = f"Cau Regular GRAD Ramp ({px_size} px, opsz={opsz:g}, wght={wght:g}) — Zero-Reflow Verification"
+    ui_font.draw_text(canvas, title, margin, margin + 32, 33, color=(0, 0, 0))
+    legend = "Red vertical rule at the exact end of each row confirms identical line length across GRAD -50 .. +100."
+    ui_font.draw_text(canvas, legend, margin, margin + 64, 21, color=(70, 75, 85))
+    draw.line([(margin, margin + header_h - 6), (width - margin, margin + header_h - 6)], fill=(195, 200, 210), width=1)
+
+    x_text = float(margin + label_w)
+    baseline_y = float(margin + header_h + int(px_size * 1.28))
+
+    # Faint vertical reference guides at start and end across all rows
+    ref_end_x = int(round(x_text + rows[2][3]))
+    top_guide_y = int(round(margin + header_h + 6))
+    bot_guide_y = int(round(height - margin))
+    draw.line([(int(round(x_text)), top_guide_y), (int(round(x_text)), bot_guide_y)], fill=(220, 228, 240), width=1)
+    draw.line([(ref_end_x, top_guide_y), (ref_end_x, bot_guide_y)], fill=(245, 205, 205), width=1)
+
+    for idx, (lbl, gv, r, adv_px, adv_u) in enumerate(rows):
+        scale = px_size / r.upm
+        gx0 = int(x_text - 10)
+        gx1 = width - margin
+
+        if idx % 2 == 1:
+            band_top = int(round(baseline_y - 1.22 * px_size))
+            band_bot = int(round(baseline_y + 0.36 * px_size))
+            draw.rectangle([(margin, band_top), (width - margin, band_bot)], fill=(248, 250, 253))
+
+        for gy_u, col in (
+            (0, (130, 165, 230)),
+            (r.x_h, (195, 195, 195)),
+            (r.cap_h, (230, 180, 120)),
+        ):
+            yy = int(round(baseline_y - gy_u * scale))
+            draw.line([(gx0, yy), (gx1, yy)], fill=col, width=1)
+
+        lbl_col = (15, 70, 145) if gv in (-40.0, 0.0) else (45, 50, 60)
+        ui_font.draw_text(canvas, lbl, margin + 6, baseline_y - 32, 24, color=lbl_col)
+        meta = f"adv={adv_u}u ({adv_px:.2f}px)"
+        ui_font.draw_text(canvas, meta, margin + 6, baseline_y - 4, 17, color=(105, 110, 120))
+
+        actual_adv = r.draw_text(canvas, GRAD_RAMP_TEXT, x_text, baseline_y, px_size, color=(12, 12, 12))
+        end_x = int(round(x_text + actual_adv))
+        line_top = int(round(baseline_y - 1.12 * px_size))
+        line_bot = int(round(baseline_y + 0.30 * px_size))
+        draw.line([(end_x, line_top), (end_x, line_bot)], fill=(205, 35, 35), width=2)
+
+        baseline_y += row_step
+
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    canvas.save(str(out_path))
+    print(f"Saved GRAD ramp: {out_path} ({width}x{height}px, {px_size}px)")
+
+
+def render_v05_proofs(
+    fonts_dir: Path,
+    var_dir: Path,
+    out_dir: Path,
+) -> None:
+    """Render the 3 v0.5 GRAD & Cau Dark proofs into out_dir."""
+    cau_vf = var_dir / "Cau-VF.ttf"
+    cau_it_vf = var_dir / "Cau-Italic-VF.ttf"
+
+    # 1. grad_ramp.png: Cau Regular, 100 px, rows GRAD -50, -40, 0, +50, +100
+    render_grad_ramp(cau_vf, out_dir / "grad_ramp.png", px_size=100, opsz=9.5, wght=430.0)
+
+    # 2. dark_500ppi.png: 9 pt, 500 ppi, #E0DCD2 on #1E1E1E, Cau (GRAD 0) | Cau Dark (GRAD -40) | Cau Comfort
+    cols_dark = [
+        {
+            "title": "Cau (GRAD 0)",
+            "subtitle": "opsz 9.5, w430/700, GRAD 0",
+            "regular": fonts_dir / "Cau/Cau-Regular.ttf",
+            "italic": fonts_dir / "Cau/Cau-Italic.ttf",
+            "bold": fonts_dir / "Cau/Cau-Bold.ttf",
+        },
+        {
+            "title": "Cau Dark (GRAD -40)",
+            "subtitle": "opsz 9.5, w430/700, GRAD -40",
+            "regular": fonts_dir / "CauDark/CauDark-Regular.ttf",
+            "italic": fonts_dir / "CauDark/CauDark-Italic.ttf",
+            "bold": fonts_dir / "CauDark/CauDark-Bold.ttf",
+        },
+        {
+            "title": "Cau Comfort",
+            "subtitle": "opsz 8.0, w470/730, GRAD 0",
+            "regular": fonts_dir / "CauComfort/CauComfort-Regular.ttf",
+            "italic": fonts_dir / "CauComfort/CauComfort-Italic.ttf",
+            "bold": fonts_dir / "CauComfort/CauComfort-Bold.ttf",
+        },
+    ]
+    render_comparison(
+        cols_dark,
+        out_dir / "dark_500ppi.png",
+        ppi=500,
+        pt_size=9.0,
+        extra_vn_lines=STRESS_LINES,
+        dark_mode=True,
+        quantize_grey=False,
+        fg_color=(0xE0, 0xDC, 0xD2),
+        bg_color=(0x1E, 0x1E, 0x1E),
+    )
+
+    # 3. eink_dim_300ppi.png: 10 pt, 300 ppi, 16 grey levels, Cau GRAD 0 | GRAD +50 | GRAD +100
+    cols_eink = [
+        {
+            "title": "Cau GRAD 0",
+            "subtitle": "opsz 9.5, w430/700, GRAD 0",
+            "regular": cau_vf,
+            "italic": cau_it_vf,
+            "bold": cau_vf,
+            "reg_var": {"opsz": 9.5, "wght": 430.0, "GRAD": 0.0},
+            "ita_var": {"opsz": 9.5, "wght": 430.0, "GRAD": 0.0},
+            "bld_var": {"opsz": 9.5, "wght": 700.0, "GRAD": 0.0},
+            "override_hhea": (980, -280),
+        },
+        {
+            "title": "Cau GRAD +50",
+            "subtitle": "opsz 9.5, w430/700, GRAD +50",
+            "regular": cau_vf,
+            "italic": cau_it_vf,
+            "bold": cau_vf,
+            "reg_var": {"opsz": 9.5, "wght": 430.0, "GRAD": 50.0},
+            "ita_var": {"opsz": 9.5, "wght": 430.0, "GRAD": 50.0},
+            "bld_var": {"opsz": 9.5, "wght": 700.0, "GRAD": 50.0},
+            "override_hhea": (980, -280),
+        },
+        {
+            "title": "Cau GRAD +100",
+            "subtitle": "opsz 9.5, w430/700, GRAD +100",
+            "regular": cau_vf,
+            "italic": cau_it_vf,
+            "bold": cau_vf,
+            "reg_var": {"opsz": 9.5, "wght": 430.0, "GRAD": 100.0},
+            "ita_var": {"opsz": 9.5, "wght": 430.0, "GRAD": 100.0},
+            "bld_var": {"opsz": 9.5, "wght": 700.0, "GRAD": 100.0},
+            "override_hhea": (980, -280),
+        },
+    ]
+    render_comparison(
+        cols_eink,
+        out_dir / "eink_dim_300ppi.png",
+        ppi=300,
+        pt_size=10.0,
+        extra_vn_lines=STRESS_LINES,
+        dark_mode=False,
+        quantize_grey=True,
+    )
+
+
 def render_proof_suite(
     fonts_dir: Path,
     out_dir: Path,
     baseline_dir: Optional[Path] = None,
+    var_dir: Optional[Path] = None,
 ) -> None:
-    """Render the full 4-image Cau proof suite."""
+    """Render the full Cau proof suite (including v0.5 GRAD proofs when var_dir is present)."""
+    if var_dir is not None and (var_dir / "Cau-VF.ttf").exists():
+        render_v05_proofs(fonts_dir, var_dir, out_dir)
+        return
     render_marks_closeup(fonts_dir, out_dir / "marks_closeup.png", px_size=120, baseline_dir=baseline_dir)
     render_pairs_closeup(fonts_dir, out_dir / "pairs_closeup.png", px_size=100, baseline_dir=baseline_dir)
 
@@ -1159,6 +1357,12 @@ def main(argv: Sequence[str] | None = None) -> int:
         help="Directory containing Cau/ and CauComfort/ static TTFs (default: build/ttf)",
     )
     parser.add_argument(
+        "--var-dir",
+        type=Path,
+        default=None,
+        help="Directory containing Variable Fonts (Cau-VF.ttf, Cau-Italic-VF.ttf) for GRAD proofs",
+    )
+    parser.add_argument(
         "--baseline-dir",
         type=Path,
         default=None,
@@ -1169,6 +1373,11 @@ def main(argv: Sequence[str] | None = None) -> int:
         type=Path,
         default=Path("build/proof"),
         help="Output directory for rendered PNG proofs (default: build/proof)",
+    )
+    parser.add_argument(
+        "--v05",
+        action="store_true",
+        help="Render the 3 v0.5 GRAD & Cau Dark proofs (grad_ramp.png, dark_500ppi.png, eink_dim_300ppi.png)",
     )
     parser.add_argument(
         "--sheet",
@@ -1198,7 +1407,12 @@ def main(argv: Sequence[str] | None = None) -> int:
         render_v04_proofs(args.v03_dir, args.it7_dir, args.it85_dir, args.out_dir)
         return 0
 
-    render_proof_suite(args.fonts_dir, args.out_dir, baseline_dir=args.baseline_dir)
+    if args.v05:
+        vdir = args.var_dir or Path("build/variable")
+        render_v05_proofs(args.fonts_dir, vdir, args.out_dir)
+        return 0
+
+    render_proof_suite(args.fonts_dir, args.out_dir, baseline_dir=args.baseline_dir, var_dir=args.var_dir)
 
     if args.all_sheets:
         for fp in sorted(args.fonts_dir.rglob("*.ttf")):

@@ -1,0 +1,15 @@
+{
+  "axis": {
+    "tag": "GRAD",
+    "name": "Grade",
+    "minimum": -50,
+    "default": 0,
+    "maximum": 100
+  },
+  "k": 1.0,
+  "weight_space": "user",
+  "end_behavior": "clamp",
+  "recenter_components": true,
+  "stacked_grad_plus_dy_pad": 2,
+  "stat_dark_mode_value": -40
+}

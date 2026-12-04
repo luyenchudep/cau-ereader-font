@@ -28,8 +28,10 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Dict, List, Optional, Sequence, Set, Tuple
 
+from fontTools.otlLib.builder import buildStatTable
 from fontTools.pens.boundsPen import BoundsPen
 from fontTools.ttLib import TTFont, newTable
+from fontTools.ttLib.tables._f_v_a_r import NamedInstance
 from fontTools.ttLib.tables._k_e_r_n import KernTable_format_0
 from fontTools.varLib.instancer import instantiateVariableFont
 
@@ -84,12 +86,13 @@ class StyleSpec:
     opsz: float
     wght: float
     us_weight_class: int
+    grad: float = 0.0
 
 
 @dataclass(frozen=True)
 class FamilySpec:
-    family_name: str     # Name ID 1, e.g. "Cau" or "Cau Comfort"
-    ps_prefix: str       # PostScript prefix & folder/file stem, e.g. "Cau", "CauComfort"
+    family_name: str     # Name ID 1, e.g. "Cau", "Cau Comfort", or "Cau Dark"
+    ps_prefix: str       # PostScript prefix & folder/file stem, e.g. "Cau", "CauComfort", "CauDark"
     ascent: int          # hhea.ascent == OS/2.sTypoAscender
     descent: int         # hhea.descent == OS/2.sTypoDescender (negative)
     styles: Tuple[StyleSpec, ...]
@@ -102,10 +105,10 @@ DEFAULT_FAMILIES: Tuple[FamilySpec, ...] = (
         ascent=980,
         descent=-280,
         styles=(
-            StyleSpec("Regular", "Regular", False, False, 9.5, 430.0, 400),
-            StyleSpec("Italic", "Italic", True, False, 9.5, 430.0, 400),
-            StyleSpec("Bold", "Bold", False, True, 9.5, 700.0, 700),
-            StyleSpec("Bold Italic", "BoldItalic", True, True, 9.5, 700.0, 700),
+            StyleSpec("Regular", "Regular", False, False, 9.5, 430.0, 400, 0.0),
+            StyleSpec("Italic", "Italic", True, False, 9.5, 430.0, 400, 0.0),
+            StyleSpec("Bold", "Bold", False, True, 9.5, 700.0, 700, 0.0),
+            StyleSpec("Bold Italic", "BoldItalic", True, True, 9.5, 700.0, 700, 0.0),
         ),
     ),
     FamilySpec(
@@ -114,10 +117,22 @@ DEFAULT_FAMILIES: Tuple[FamilySpec, ...] = (
         ascent=1010,
         descent=-300,
         styles=(
-            StyleSpec("Regular", "Regular", False, False, 8.0, 470.0, 400),
-            StyleSpec("Italic", "Italic", True, False, 8.0, 470.0, 400),
-            StyleSpec("Bold", "Bold", False, True, 8.0, 730.0, 700),
-            StyleSpec("Bold Italic", "BoldItalic", True, True, 8.0, 730.0, 700),
+            StyleSpec("Regular", "Regular", False, False, 8.0, 470.0, 400, 0.0),
+            StyleSpec("Italic", "Italic", True, False, 8.0, 470.0, 400, 0.0),
+            StyleSpec("Bold", "Bold", False, True, 8.0, 730.0, 700, 0.0),
+            StyleSpec("Bold Italic", "BoldItalic", True, True, 8.0, 730.0, 700, 0.0),
+        ),
+    ),
+    FamilySpec(
+        family_name="Cau Dark",
+        ps_prefix="CauDark",
+        ascent=980,
+        descent=-280,
+        styles=(
+            StyleSpec("Regular", "Regular", False, False, 9.5, 430.0, 400, -40.0),
+            StyleSpec("Italic", "Italic", True, False, 9.5, 430.0, 400, -40.0),
+            StyleSpec("Bold", "Bold", False, True, 9.5, 700.0, 700, -40.0),
+            StyleSpec("Bold Italic", "BoldItalic", True, True, 9.5, 700.0, 700, -40.0),
         ),
     ),
 )
@@ -165,7 +180,7 @@ def get_referenced_ot_name_ids(tt: TTFont) -> Set[int]:
     return refs
 
 
-def instantiate_static(src_path: Path, opsz: float, wght: float) -> TTFont:
+def instantiate_static(src_path: Path, opsz: float, wght: float, grad: float = 0.0) -> TTFont:
     """Create a static TTFont instance and strip all variable-font tables."""
     tt = TTFont(str(src_path))
     if "fvar" in tt:
@@ -175,6 +190,10 @@ def instantiate_static(src_path: Path, opsz: float, wght: float) -> TTFont:
             coords["opsz"] = opsz
         if "wght" in axes:
             coords["wght"] = wght
+        if "GRAD" in axes:
+            coords["GRAD"] = grad
+        elif grad != 0.0:
+            raise ValueError(f"Requested GRAD={grad} but {src_path} has no GRAD axis")
         instantiateVariableFont(tt, coords, inplace=True)
 
     for var_tag in ("fvar", "gvar", "STAT", "avar", "MVAR", "HVAR", "VVAR"):
@@ -216,20 +235,21 @@ def measure_font_y_extents(tt: TTFont) -> Tuple[int, int]:
     return max_y, abs(min_y)
 
 
-def update_names(tt: TTFont, family: FamilySpec, style: StyleSpec, version_str: str) -> None:
-    """Rebuild name table for clean 4-style RIBBI e-reader compatibility."""
-    name_tbl = tt["name"]
-
+def build_copyright_string(name_tbl) -> str:
+    """Preserve Literata copyright line and append Cau Project Authors credit."""
     orig_id0 = name_tbl.getName(0, 3, 1, 0x409)
     base_copy = orig_id0.toUnicode().strip() if orig_id0 else LITERATA_COPYRIGHT_FALLBACK
     if CAU_COPYRIGHT_APPEND in base_copy:
-        copyright_str = base_copy
-    else:
-        sep = " " if base_copy.endswith(".") else ". "
-        copyright_str = f"{base_copy}{sep}{CAU_COPYRIGHT_APPEND}"
+        return base_copy
+    sep = " " if base_copy.endswith(".") else ". "
+    return f"{base_copy}{sep}{CAU_COPYRIGHT_APPEND}"
 
+
+def collect_kept_ot_name_records(tt: TTFont) -> Dict[int, str]:
+    """Read name strings for nameIDs (>=256) referenced by GSUB/GPOS FeatureParams."""
+    name_tbl = tt["name"]
     keep_high_ids = get_referenced_ot_name_ids(tt)
-    kept_high_records: Dict[int, str] = {}
+    kept: Dict[int, str] = {}
     for nid in sorted(keep_high_ids):
         rec = name_tbl.getName(nid, 3, 1, 0x409)
         if rec is None:
@@ -238,7 +258,15 @@ def update_names(tt: TTFont, family: FamilySpec, style: StyleSpec, version_str: 
                     rec = r
                     break
         if rec is not None:
-            kept_high_records[nid] = rec.toUnicode()
+            kept[nid] = rec.toUnicode()
+    return kept
+
+
+def update_names(tt: TTFont, family: FamilySpec, style: StyleSpec, version_str: str) -> None:
+    """Rebuild name table for clean 4-style RIBBI e-reader compatibility."""
+    name_tbl = tt["name"]
+    copyright_str = build_copyright_string(name_tbl)
+    kept_high_records = collect_kept_ot_name_records(tt)
 
     ps_name = f"{family.ps_prefix}-{style.ps_suffix}"
     full_name = f"{family.family_name} {style.subfamily}"
@@ -268,6 +296,166 @@ def update_names(tt: TTFont, family: FamilySpec, style: StyleSpec, version_str: 
 
     tt["head"].fontRevision = float(version_str)
     tt["OS/2"].achVendID = "NONE"
+
+
+VF_WEIGHT_STOPS: Tuple[Tuple[float, str], ...] = (
+    (200.0, "ExtraLight"),
+    (300.0, "Light"),
+    (400.0, "Regular"),
+    (500.0, "Medium"),
+    (600.0, "SemiBold"),
+    (700.0, "Bold"),
+    (800.0, "ExtraBold"),
+    (900.0, "Black"),
+)
+
+AXIS_DISPLAY_NAMES: Dict[str, str] = {
+    "opsz": "Optical Size",
+    "wght": "Weight",
+    "GRAD": "Grade",
+}
+
+
+def fix_variable_font(
+    vf_path: Path,
+    family_name: str,
+    is_italic: bool,
+    version_str: str = "0.500",
+    include_dark_stat: bool = True,
+) -> Dict[str, object]:
+    """
+    Finalize a variable font's name table, version, fvar named instances, and STAT table.
+    Reuses the same copyright, license, credit, and naming conventions as static builds.
+    """
+    tt = TTFont(str(vf_path))
+    name_tbl = tt["name"]
+    copyright_str = build_copyright_string(name_tbl)
+    kept_high_records = collect_kept_ot_name_records(tt)
+
+    ps_prefix = family_name.replace(" ", "")
+    subfamily = "Italic" if is_italic else "Regular"
+    ps_name = f"{ps_prefix}-{subfamily}"
+    full_name = f"{family_name} {subfamily}"
+    unique_id = f"{version_str};NONE;{ps_name}"
+    version_name = f"Version {version_str}"
+    var_ps_prefix = f"{ps_prefix}Italic" if is_italic else ps_prefix
+
+    name_tbl.names = []
+    base_records: List[Tuple[int, str]] = [
+        (0, copyright_str),
+        (1, family_name),
+        (2, subfamily),
+        (3, unique_id),
+        (4, full_name),
+        (5, version_name),
+        (6, ps_name),
+        (8, "Cau Project"),
+        (9, "TypeTogether (Literata), Cau Project"),
+        (13, OFL_LICENSE_TEXT),
+        (14, OFL_LICENSE_URL),
+        (25, var_ps_prefix),
+    ]
+    for nid, text in sorted(kept_high_records.items()):
+        base_records.append((nid, text))
+    for nid, text in base_records:
+        name_tbl.setName(text, nid, 3, 1, 0x409)
+
+    tt["head"].fontRevision = float(version_str)
+    tt["OS/2"].achVendID = "NONE"
+    if "DSIG" in tt:
+        del tt["DSIG"]
+
+    fvar = tt["fvar"]
+    axis_tags = [a.axisTag for a in fvar.axes]
+    axis_defaults = {a.axisTag: float(a.defaultValue) for a in fvar.axes}
+
+    # Assign clean axis display names in fvar
+    for ax in fvar.axes:
+        label = AXIS_DISPLAY_NAMES.get(ax.axisTag, ax.axisTag)
+        ax.axisNameID = name_tbl.addName(label, platforms=((3, 1, 0x409),))
+
+    # Build canonical 8 weight named instances at default opsz and default GRAD (0)
+    new_instances: List[NamedInstance] = []
+    for w_val, w_label in VF_WEIGHT_STOPS:
+        if is_italic:
+            sub_lbl = "Italic" if w_label == "Regular" else f"{w_label} Italic"
+        else:
+            sub_lbl = w_label
+        inst = NamedInstance()
+        inst.subfamilyNameID = name_tbl.addName(sub_lbl, platforms=((3, 1, 0x409),))
+        inst.postscriptNameID = 0xFFFF
+        coords: Dict[str, float] = {}
+        for tag in axis_tags:
+            if tag == "wght":
+                coords[tag] = float(w_val)
+            else:
+                coords[tag] = axis_defaults[tag]
+        inst.coordinates = coords
+        new_instances.append(inst)
+    fvar.instances = new_instances
+
+    # Build full STAT table covering opsz, wght, GRAD (if present), and ital
+    stat_axes: List[Dict[str, object]] = []
+    if "opsz" in axis_tags:
+        stat_axes.append(
+            {
+                "tag": "opsz",
+                "name": "Optical Size",
+                "values": [
+                    {"name": "7pt", "value": 7},
+                    {"name": "12pt", "value": 12},
+                    {"name": "36pt", "value": 36},
+                    {"name": "72pt", "value": 72},
+                ],
+            }
+        )
+    if "wght" in axis_tags:
+        wght_values = []
+        for w_val, w_label in VF_WEIGHT_STOPS:
+            entry: Dict[str, object] = {"name": w_label, "value": int(w_val)}
+            if w_val == 400.0:
+                entry["linkedValue"] = 700
+                entry["flags"] = 0x2  # ELIDABLE_AXIS_VALUE_NAME
+            wght_values.append(entry)
+        stat_axes.append({"tag": "wght", "name": "Weight", "values": wght_values})
+    if "GRAD" in axis_tags:
+        grad_values: List[Dict[str, object]] = []
+        if include_dark_stat:
+            grad_values.append({"name": "Dark mode", "value": -40, "flags": 0})
+        grad_values.append({"name": "Normal", "value": 0, "flags": 0x2})  # ELIDABLE
+        stat_axes.append({"tag": "GRAD", "name": "Grade", "values": grad_values})
+
+    if is_italic:
+        stat_axes.append(
+            {
+                "tag": "ital",
+                "name": "Italic",
+                "values": [{"name": "Italic", "value": 1, "flags": 0}],
+            }
+        )
+    else:
+        stat_axes.append(
+            {
+                "tag": "ital",
+                "name": "Italic",
+                "values": [{"name": "Roman", "value": 0, "linkedValue": 1, "flags": 0x2}],
+            }
+        )
+
+    buildStatTable(tt, stat_axes, elidedFallbackName=2)
+    # Keep Windows Unicode BMP name records only (consistent with static e-reader builds)
+    name_tbl.names = [r for r in name_tbl.names if r.platformID == 3]
+
+    tt.save(str(vf_path))
+    return {
+        "path": vf_path,
+        "family": family_name,
+        "subfamily": subfamily,
+        "ps_name": ps_name,
+        "axes": [(a.axisTag, a.minValue, a.defaultValue, a.maxValue) for a in fvar.axes],
+        "instances": len(fvar.instances),
+        "size": vf_path.stat().st_size,
+    }
 
 
 def update_style_flags(tt: TTFont, style: StyleSpec) -> None:
@@ -622,7 +810,7 @@ def build_family(
 
     for style in family.styles:
         src = italic_vf if style.is_italic else roman_vf
-        tt = instantiate_static(src, opsz=style.opsz, wght=style.wght)
+        tt = instantiate_static(src, opsz=style.opsz, wght=style.wght, grad=style.grad)
         y_max, abs_y_min = measure_font_y_extents(tt)
         fam_max_y = max(fam_max_y, y_max)
         fam_max_abs_ymin = max(fam_max_abs_ymin, abs_y_min)
@@ -661,6 +849,7 @@ def build_family(
                 "style": style.subfamily,
                 "opsz": style.opsz,
                 "wght": style.wght,
+                "grad": style.grad,
                 "usWeightClass": style.us_weight_class,
                 "ascent": family.ascent,
                 "descent": family.descent,
@@ -718,8 +907,13 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     )
     parser.add_argument(
         "--version",
-        default="0.400",
-        help="Font version string (default: 0.400)",
+        default="0.500",
+        help="Font version string (default: 0.500)",
+    )
+    parser.add_argument(
+        "--fix-vf",
+        action="store_true",
+        help="Finalize VF metadata (name IDs, version, fvar instances, STAT) in place instead of building statics",
     )
     args = parser.parse_args(argv)
     if hasattr(sys.stdout, "reconfigure"):
@@ -734,6 +928,25 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         default_ci if (args.italic == Path("build/variable/Cau-Italic-VF.ttf") and default_ci.exists()) else args.italic
     )
 
+    if args.fix_vf:
+        vf_targets = [
+            (args.roman, "Cau", False),
+            (args.italic, "Cau", True),
+            (comfort_roman, "Cau Comfort", False),
+            (comfort_italic, "Cau Comfort", True),
+        ]
+        print(f"Finalizing Variable Fonts (Version {args.version}):")
+        for vp, fam_name, is_it in vf_targets:
+            if not vp.exists():
+                continue
+            info = fix_variable_font(vp, fam_name, is_it, version_str=args.version)
+            ax_str = ", ".join(f"{t}[{mn:g}..{df:g}..{mx:g}]" for t, mn, df, mx in info["axes"])
+            print(
+                f"  {info['path']} | family={info['family']!r} ps={info['ps_name']} | "
+                f"axes={ax_str} | instances={info['instances']} | {info['size']:,} B"
+            )
+        return 0
+
     all_results: List[Dict[str, object]] = []
     for fam in DEFAULT_FAMILIES:
         if fam.family_name == "Cau Comfort":
@@ -747,7 +960,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     for r in all_results:
         cr, cu, co = r["caret"]
         print(
-            f"  {r['path']} | opsz={r['opsz']} wght={int(r['wght'])} (usW={r['usWeightClass']}) | "
+            f"  {r['path']} | opsz={r['opsz']} wght={int(r['wght'])} grad={r['grad']:+g} (usW={r['usWeightClass']}) | "
             f"ital={r['italicAngle']:.1f} caret={cr}/{cu}/{co} | "
             f"typo={r['ascent']}/{r['descent']} win={r['usWinAscent']}/{r['usWinDescent']} | "
             f"kern={r['kern_kept']}/{r['kern_total']} | cpsp_rm={r['cpsp_removed']} | "

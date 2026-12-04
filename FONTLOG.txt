@@ -4,10 +4,22 @@ FONTLOG for Cau
 Cau is a long-form reading typeface for e-ink readers and phone/tablet reading
 apps, with full Vietnamese support and a "Comfort" cut for readers aged 45+.
 It is a derivative of Literata 3.103 (TypeTogether, SIL OFL 1.1).
-Families: "Cau" (Book) and "Cau Comfort".
+Families: "Cau" (Book), "Cau Comfort" and "Cau Dark".
 
 Changes from Literata 3.103
 ---------------------------
+
+0.500
+- New GRAD (grade) axis, -50 to +100, in all 4 variable fonts. Grade changes
+  stroke weight only: advance widths and kerning are identical at every grade
+  (no HVAR/phantom deltas), so text never reflows. GRAD masters are generated
+  at build time by tools/make_grad.py (sources/config/grad.json, k = 1.0).
+- New static family "Cau Dark" (Regular, Italic, Bold, Bold Italic) at
+  GRAD -40, for light text on dark OLED screens. Same widths and metrics as Cau.
+- Variable-font naming fixed at the source (UFOs, designspaces, build step);
+  check_book.py now fails on any inherited "Literata" name outside the
+  copyright and credit records.
+- Cau and Cau Comfort statics are unchanged from 0.400 apart from naming.
 
 0.400
 - Italic slant increased from Literata's ~2.3° to 8.5° (shear around half
@@ -46,5 +58,6 @@ Changes from Literata 3.103
 
 Acknowledgements
 ----------------
-Literata was designed by TypeTogether for Google.
+Literata was designed by TypeTogether for Google (Latin by Veronika Burian
+and José Scaglione; Greek by Irene Vlachou; Cyrillic by Vera Evstafieva).
 https://github.com/googlefonts/literata

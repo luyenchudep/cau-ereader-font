@@ -2,125 +2,125 @@
 <designspace format="5.0">
   <axes>
     <axis tag="opsz" name="Optical size" minimum="7" maximum="72" default="12">
-      <map input="7" output="6"/>
-      <map input="12" output="10"/>
-      <map input="36" output="55"/>
-      <map input="72" output="144"/>
+      <map input="7" output="6" />
+      <map input="12" output="10" />
+      <map input="36" output="55" />
+      <map input="72" output="144" />
     </axis>
     <axis tag="wght" name="Weight" minimum="200" maximum="900" default="400">
-      <map input="200" output="200"/>
-      <map input="300" output="300"/>
-      <map input="400" output="400"/>
-      <map input="500" output="480"/>
-      <map input="600" output="550"/>
-      <map input="700" output="650"/>
-      <map input="800" output="800"/>
-      <map input="900" output="900"/>
+      <map input="200" output="200" />
+      <map input="300" output="300" />
+      <map input="400" output="400" />
+      <map input="500" output="480" />
+      <map input="600" output="550" />
+      <map input="700" output="650" />
+      <map input="800" output="800" />
+      <map input="900" output="900" />
     </axis>
   </axes>
   <rules>
     <rule name="BRACKET.Optical size_6_120.Weight_600_900">
       <conditionset>
-        <condition name="Optical size" minimum="6" maximum="120"/>
-        <condition name="Weight" minimum="600" maximum="900"/>
+        <condition name="Optical size" minimum="6" maximum="120" />
+        <condition name="Weight" minimum="600" maximum="900" />
       </conditionset>
-      <sub name="won.osf" with="won.osf.BRACKET.varAlt01"/>
-      <sub name="peso.osf" with="peso.osf.BRACKET.varAlt01"/>
-      <sub name="naira.osf" with="naira.osf.BRACKET.varAlt01"/>
-      <sub name="hryvnia.osf" with="hryvnia.osf.BRACKET.varAlt01"/>
-      <sub name="guarani.osf" with="guarani.osf.BRACKET.varAlt01"/>
-      <sub name="dong.osf" with="dong.osf.BRACKET.varAlt01"/>
-      <sub name="dollar.osf" with="dollar.osf.BRACKET.varAlt01"/>
-      <sub name="colonsign.osf" with="colonsign.osf.BRACKET.varAlt01"/>
-      <sub name="cent.osf" with="cent.osf.BRACKET.varAlt01"/>
-      <sub name="cedi.osf" with="cedi.osf.BRACKET.varAlt01"/>
-      <sub name="won" with="won.BRACKET.varAlt01"/>
-      <sub name="peso" with="peso.BRACKET.varAlt01"/>
-      <sub name="naira" with="naira.BRACKET.varAlt01"/>
-      <sub name="hryvnia" with="hryvnia.BRACKET.varAlt01"/>
-      <sub name="guarani" with="guarani.BRACKET.varAlt01"/>
-      <sub name="dong" with="dong.BRACKET.varAlt01"/>
-      <sub name="dollar" with="dollar.BRACKET.varAlt01"/>
-      <sub name="colonsign" with="colonsign.BRACKET.varAlt01"/>
-      <sub name="cent" with="cent.BRACKET.varAlt01"/>
-      <sub name="cedi" with="cedi.BRACKET.varAlt01"/>
-      <sub name="tshe-cy" with="tshe-cy.BRACKET.varAlt01"/>
-      <sub name="thorn.sc" with="thorn.sc.BRACKET.varAlt01"/>
-      <sub name="hbar" with="hbar.BRACKET.varAlt01"/>
-      <sub name="dcroat" with="dcroat.BRACKET.varAlt01"/>
+      <sub name="won.osf" with="won.osf.BRACKET.varAlt01" />
+      <sub name="peso.osf" with="peso.osf.BRACKET.varAlt01" />
+      <sub name="naira.osf" with="naira.osf.BRACKET.varAlt01" />
+      <sub name="hryvnia.osf" with="hryvnia.osf.BRACKET.varAlt01" />
+      <sub name="guarani.osf" with="guarani.osf.BRACKET.varAlt01" />
+      <sub name="dong.osf" with="dong.osf.BRACKET.varAlt01" />
+      <sub name="dollar.osf" with="dollar.osf.BRACKET.varAlt01" />
+      <sub name="colonsign.osf" with="colonsign.osf.BRACKET.varAlt01" />
+      <sub name="cent.osf" with="cent.osf.BRACKET.varAlt01" />
+      <sub name="cedi.osf" with="cedi.osf.BRACKET.varAlt01" />
+      <sub name="won" with="won.BRACKET.varAlt01" />
+      <sub name="peso" with="peso.BRACKET.varAlt01" />
+      <sub name="naira" with="naira.BRACKET.varAlt01" />
+      <sub name="hryvnia" with="hryvnia.BRACKET.varAlt01" />
+      <sub name="guarani" with="guarani.BRACKET.varAlt01" />
+      <sub name="dong" with="dong.BRACKET.varAlt01" />
+      <sub name="dollar" with="dollar.BRACKET.varAlt01" />
+      <sub name="colonsign" with="colonsign.BRACKET.varAlt01" />
+      <sub name="cent" with="cent.BRACKET.varAlt01" />
+      <sub name="cedi" with="cedi.BRACKET.varAlt01" />
+      <sub name="tshe-cy" with="tshe-cy.BRACKET.varAlt01" />
+      <sub name="thorn.sc" with="thorn.sc.BRACKET.varAlt01" />
+      <sub name="hbar" with="hbar.BRACKET.varAlt01" />
+      <sub name="dcroat" with="dcroat.BRACKET.varAlt01" />
     </rule>
   </rules>
   <sources>
-    <source filename="Literata-Regular.ufo" name="Literata Regular" familyname="Literata" stylename="Regular">
-      <lib copy="1"/>
-      <groups copy="1"/>
-      <features copy="1"/>
-      <info copy="1"/>
+    <source filename="Literata-Regular.ufo" name="Cau Regular" familyname="Cau" stylename="Regular">
+      <lib copy="1" />
+      <groups copy="1" />
+      <features copy="1" />
+      <info copy="1" />
       <location>
-        <dimension name="Optical size" xvalue="10"/>
-        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical size" xvalue="10" />
+        <dimension name="Weight" xvalue="400" />
       </location>
     </source>
-    <source filename="Literata-M1.ufo" name="Literata M1" familyname="Literata" stylename="M1">
+    <source filename="Literata-M1.ufo" name="Cau M1" familyname="Cau" stylename="M1">
       <location>
-        <dimension name="Optical size" xvalue="6"/>
-        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical size" xvalue="6" />
+        <dimension name="Weight" xvalue="400" />
       </location>
     </source>
-    <source filename="Literata-M2.ufo" name="Literata M2" familyname="Literata" stylename="M2">
+    <source filename="Literata-M2.ufo" name="Cau M2" familyname="Cau" stylename="M2">
       <location>
-        <dimension name="Optical size" xvalue="144"/>
-        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical size" xvalue="144" />
+        <dimension name="Weight" xvalue="400" />
       </location>
     </source>
-    <source filename="Literata-M3.ufo" name="Literata M3" familyname="Literata" stylename="M3">
+    <source filename="Literata-M3.ufo" name="Cau M3" familyname="Cau" stylename="M3">
       <location>
-        <dimension name="Optical size" xvalue="10"/>
-        <dimension name="Weight" xvalue="200"/>
+        <dimension name="Optical size" xvalue="10" />
+        <dimension name="Weight" xvalue="200" />
       </location>
     </source>
-    <source filename="Literata-M4.ufo" name="Literata M4" familyname="Literata" stylename="M4">
+    <source filename="Literata-M4.ufo" name="Cau M4" familyname="Cau" stylename="M4">
       <location>
-        <dimension name="Optical size" xvalue="10"/>
-        <dimension name="Weight" xvalue="900"/>
+        <dimension name="Optical size" xvalue="10" />
+        <dimension name="Weight" xvalue="900" />
       </location>
     </source>
-    <source filename="Literata-M5.ufo" name="Literata M5" familyname="Literata" stylename="M5">
+    <source filename="Literata-M5.ufo" name="Cau M5" familyname="Cau" stylename="M5">
       <location>
-        <dimension name="Optical size" xvalue="144"/>
-        <dimension name="Weight" xvalue="200"/>
+        <dimension name="Optical size" xvalue="144" />
+        <dimension name="Weight" xvalue="200" />
       </location>
     </source>
-    <source filename="Literata-M6.ufo" name="Literata M6" familyname="Literata" stylename="M6">
+    <source filename="Literata-M6.ufo" name="Cau M6" familyname="Cau" stylename="M6">
       <location>
-        <dimension name="Optical size" xvalue="144"/>
-        <dimension name="Weight" xvalue="900"/>
+        <dimension name="Optical size" xvalue="144" />
+        <dimension name="Weight" xvalue="900" />
       </location>
     </source>
-    <source filename="Literata-M7.ufo" name="Literata M7" familyname="Literata" stylename="M7">
+    <source filename="Literata-M7.ufo" name="Cau M7" familyname="Cau" stylename="M7">
       <location>
-        <dimension name="Optical size" xvalue="6"/>
-        <dimension name="Weight" xvalue="900"/>
+        <dimension name="Optical size" xvalue="6" />
+        <dimension name="Weight" xvalue="900" />
       </location>
     </source>
   </sources>
   <instances>
-    <instance name="Literata ExtraLight" familyname="Literata" stylename="ExtraLight" filename="instance_ufos/Literata-ExtraLight.ufo">
+    <instance name="Cau ExtraLight" familyname="Cau" stylename="ExtraLight" filename="instance_ufos/Cau-ExtraLight.ufo">
       <location>
-        <dimension name="Optical size" xvalue="10"/>
-        <dimension name="Weight" xvalue="200"/>
+        <dimension name="Optical size" xvalue="10" />
+        <dimension name="Weight" xvalue="200" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master04</key>
             <integer>1</integer>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>200</integer>
           <key>com.schriftgestaltung.width</key>
@@ -128,15 +128,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata Light" familyname="Literata" stylename="Light" filename="instance_ufos/Literata-Light.ufo">
+    <instance name="Cau Light" familyname="Cau" stylename="Light" filename="instance_ufos/Cau-Light.ufo">
       <location>
-        <dimension name="Optical size" xvalue="10"/>
-        <dimension name="Weight" xvalue="300"/>
+        <dimension name="Optical size" xvalue="10" />
+        <dimension name="Weight" xvalue="300" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master01</key>
@@ -145,7 +145,7 @@
             <real>0.5</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>300</integer>
           <key>com.schriftgestaltung.width</key>
@@ -153,22 +153,22 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata Regular" familyname="Literata" stylename="Regular" filename="instance_ufos/Literata-Regular.ufo">
+    <instance name="Cau Regular" familyname="Cau" stylename="Regular" filename="instance_ufos/Cau-Regular.ufo">
       <location>
-        <dimension name="Optical size" xvalue="10"/>
-        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical size" xvalue="10" />
+        <dimension name="Weight" xvalue="400" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master01</key>
             <integer>1</integer>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <string>Regular</string>
           <key>com.schriftgestaltung.width</key>
@@ -176,15 +176,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata Medium" familyname="Literata" stylename="Medium" filename="instance_ufos/Literata-Medium.ufo">
+    <instance name="Cau Medium" familyname="Cau" stylename="Medium" filename="instance_ufos/Cau-Medium.ufo">
       <location>
-        <dimension name="Optical size" xvalue="10"/>
-        <dimension name="Weight" xvalue="480"/>
+        <dimension name="Optical size" xvalue="10" />
+        <dimension name="Weight" xvalue="480" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master01</key>
@@ -193,7 +193,7 @@
             <real>0.16</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>500</integer>
           <key>com.schriftgestaltung.width</key>
@@ -201,15 +201,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata SemiBold" familyname="Literata" stylename="SemiBold" filename="instance_ufos/Literata-SemiBold.ufo">
+    <instance name="Cau SemiBold" familyname="Cau" stylename="SemiBold" filename="instance_ufos/Cau-SemiBold.ufo">
       <location>
-        <dimension name="Optical size" xvalue="10"/>
-        <dimension name="Weight" xvalue="550"/>
+        <dimension name="Optical size" xvalue="10" />
+        <dimension name="Weight" xvalue="550" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master01</key>
@@ -218,7 +218,7 @@
             <real>0.3</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>600</integer>
           <key>com.schriftgestaltung.width</key>
@@ -226,15 +226,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata Bold" familyname="Literata" stylename="Bold" filename="instance_ufos/Literata-Bold.ufo">
+    <instance name="Cau Bold" familyname="Cau" stylename="Bold" filename="instance_ufos/Cau-Bold.ufo">
       <location>
-        <dimension name="Optical size" xvalue="10"/>
-        <dimension name="Weight" xvalue="650"/>
+        <dimension name="Optical size" xvalue="10" />
+        <dimension name="Weight" xvalue="650" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master01</key>
@@ -243,7 +243,7 @@
             <real>0.5</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>700</integer>
           <key>com.schriftgestaltung.width</key>
@@ -251,15 +251,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata ExtraBold" familyname="Literata" stylename="ExtraBold" filename="instance_ufos/Literata-ExtraBold.ufo">
+    <instance name="Cau ExtraBold" familyname="Cau" stylename="ExtraBold" filename="instance_ufos/Cau-ExtraBold.ufo">
       <location>
-        <dimension name="Optical size" xvalue="10"/>
-        <dimension name="Weight" xvalue="800"/>
+        <dimension name="Optical size" xvalue="10" />
+        <dimension name="Weight" xvalue="800" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master01</key>
@@ -268,7 +268,7 @@
             <real>0.8</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>800</integer>
           <key>com.schriftgestaltung.width</key>
@@ -276,22 +276,22 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata Black" familyname="Literata" stylename="Black" filename="instance_ufos/Literata-Black.ufo">
+    <instance name="Cau Black" familyname="Cau" stylename="Black" filename="instance_ufos/Cau-Black.ufo">
       <location>
-        <dimension name="Optical size" xvalue="10"/>
-        <dimension name="Weight" xvalue="900"/>
+        <dimension name="Optical size" xvalue="10" />
+        <dimension name="Weight" xvalue="900" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master05</key>
             <integer>1</integer>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>900</integer>
           <key>com.schriftgestaltung.width</key>
@@ -299,15 +299,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 7pt ExtraLight" familyname="Literata 7pt" stylename="ExtraLight" filename="instance_ufos/Literata7pt-ExtraLight.ufo">
+    <instance name="Cau 7pt ExtraLight" familyname="Cau 7pt" stylename="ExtraLight" filename="instance_ufos/Cau7pt-ExtraLight.ufo">
       <location>
-        <dimension name="Optical size" xvalue="6"/>
-        <dimension name="Weight" xvalue="200"/>
+        <dimension name="Optical size" xvalue="6" />
+        <dimension name="Weight" xvalue="200" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master04</key>
@@ -316,7 +316,7 @@
             <real>-0.02985</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>200</integer>
           <key>com.schriftgestaltung.width</key>
@@ -324,15 +324,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 7pt Light" familyname="Literata 7pt" stylename="Light" filename="instance_ufos/Literata7pt-Light.ufo">
+    <instance name="Cau 7pt Light" familyname="Cau 7pt" stylename="Light" filename="instance_ufos/Cau7pt-Light.ufo">
       <location>
-        <dimension name="Optical size" xvalue="6"/>
-        <dimension name="Weight" xvalue="300"/>
+        <dimension name="Optical size" xvalue="6" />
+        <dimension name="Weight" xvalue="300" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master02</key>
@@ -341,7 +341,7 @@
             <real>-0.2</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>300</integer>
           <key>com.schriftgestaltung.width</key>
@@ -349,22 +349,22 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 7pt Regular" familyname="Literata 7pt" stylename="Regular" filename="instance_ufos/Literata7pt-Regular.ufo">
+    <instance name="Cau 7pt Regular" familyname="Cau 7pt" stylename="Regular" filename="instance_ufos/Cau7pt-Regular.ufo">
       <location>
-        <dimension name="Optical size" xvalue="6"/>
-        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical size" xvalue="6" />
+        <dimension name="Weight" xvalue="400" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master02</key>
             <integer>1</integer>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <string>Regular</string>
           <key>com.schriftgestaltung.width</key>
@@ -372,15 +372,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 7pt Medium" familyname="Literata 7pt" stylename="Medium" filename="instance_ufos/Literata7pt-Medium.ufo">
+    <instance name="Cau 7pt Medium" familyname="Cau 7pt" stylename="Medium" filename="instance_ufos/Cau7pt-Medium.ufo">
       <location>
-        <dimension name="Optical size" xvalue="6"/>
-        <dimension name="Weight" xvalue="480"/>
+        <dimension name="Optical size" xvalue="6" />
+        <dimension name="Weight" xvalue="480" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master02</key>
@@ -389,7 +389,7 @@
             <real>0.16</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>500</integer>
           <key>com.schriftgestaltung.width</key>
@@ -397,15 +397,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 7pt SemiBold" familyname="Literata 7pt" stylename="SemiBold" filename="instance_ufos/Literata7pt-SemiBold.ufo">
+    <instance name="Cau 7pt SemiBold" familyname="Cau 7pt" stylename="SemiBold" filename="instance_ufos/Cau7pt-SemiBold.ufo">
       <location>
-        <dimension name="Optical size" xvalue="6"/>
-        <dimension name="Weight" xvalue="550"/>
+        <dimension name="Optical size" xvalue="6" />
+        <dimension name="Weight" xvalue="550" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master02</key>
@@ -414,7 +414,7 @@
             <real>0.3</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>600</integer>
           <key>com.schriftgestaltung.width</key>
@@ -422,15 +422,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 7pt Bold" familyname="Literata 7pt" stylename="Bold" filename="instance_ufos/Literata7pt-Bold.ufo">
+    <instance name="Cau 7pt Bold" familyname="Cau 7pt" stylename="Bold" filename="instance_ufos/Cau7pt-Bold.ufo">
       <location>
-        <dimension name="Optical size" xvalue="6"/>
-        <dimension name="Weight" xvalue="650"/>
+        <dimension name="Optical size" xvalue="6" />
+        <dimension name="Weight" xvalue="650" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master02</key>
@@ -439,7 +439,7 @@
             <real>0.5</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>700</integer>
           <key>com.schriftgestaltung.width</key>
@@ -447,15 +447,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 7pt ExtraBold" familyname="Literata 7pt" stylename="ExtraBold" filename="instance_ufos/Literata7pt-ExtraBold.ufo">
+    <instance name="Cau 7pt ExtraBold" familyname="Cau 7pt" stylename="ExtraBold" filename="instance_ufos/Cau7pt-ExtraBold.ufo">
       <location>
-        <dimension name="Optical size" xvalue="6"/>
-        <dimension name="Weight" xvalue="800"/>
+        <dimension name="Optical size" xvalue="6" />
+        <dimension name="Weight" xvalue="800" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master02</key>
@@ -464,7 +464,7 @@
             <real>0.8</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>800</integer>
           <key>com.schriftgestaltung.width</key>
@@ -472,22 +472,22 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 7pt Black" familyname="Literata 7pt" stylename="Black" filename="instance_ufos/Literata7pt-Black.ufo">
+    <instance name="Cau 7pt Black" familyname="Cau 7pt" stylename="Black" filename="instance_ufos/Cau7pt-Black.ufo">
       <location>
-        <dimension name="Optical size" xvalue="6"/>
-        <dimension name="Weight" xvalue="900"/>
+        <dimension name="Optical size" xvalue="6" />
+        <dimension name="Weight" xvalue="900" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master08</key>
             <integer>1</integer>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>900</integer>
           <key>com.schriftgestaltung.width</key>
@@ -495,15 +495,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 36pt ExtraLight" familyname="Literata 36pt" stylename="ExtraLight" filename="instance_ufos/Literata36pt-ExtraLight.ufo">
+    <instance name="Cau 36pt ExtraLight" familyname="Cau 36pt" stylename="ExtraLight" filename="instance_ufos/Cau36pt-ExtraLight.ufo">
       <location>
-        <dimension name="Optical size" xvalue="55"/>
-        <dimension name="Weight" xvalue="200"/>
+        <dimension name="Optical size" xvalue="55" />
+        <dimension name="Weight" xvalue="200" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master04</key>
@@ -512,7 +512,7 @@
             <real>0.33582</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>200</integer>
           <key>com.schriftgestaltung.width</key>
@@ -520,15 +520,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 36pt Light" familyname="Literata 36pt" stylename="Light" filename="instance_ufos/Literata36pt-Light.ufo">
+    <instance name="Cau 36pt Light" familyname="Cau 36pt" stylename="Light" filename="instance_ufos/Cau36pt-Light.ufo">
       <location>
-        <dimension name="Optical size" xvalue="55"/>
-        <dimension name="Weight" xvalue="300"/>
+        <dimension name="Optical size" xvalue="55" />
+        <dimension name="Weight" xvalue="300" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master01</key>
@@ -541,7 +541,7 @@
             <real>0.16791</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>300</integer>
           <key>com.schriftgestaltung.width</key>
@@ -549,15 +549,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 36pt Regular" familyname="Literata 36pt" stylename="Regular" filename="instance_ufos/Literata36pt-Regular.ufo">
+    <instance name="Cau 36pt Regular" familyname="Cau 36pt" stylename="Regular" filename="instance_ufos/Cau36pt-Regular.ufo">
       <location>
-        <dimension name="Optical size" xvalue="55"/>
-        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical size" xvalue="55" />
+        <dimension name="Weight" xvalue="400" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master01</key>
@@ -566,7 +566,7 @@
             <real>0.33582</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <string>Regular</string>
           <key>com.schriftgestaltung.width</key>
@@ -574,15 +574,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 36pt Medium" familyname="Literata 36pt" stylename="Medium" filename="instance_ufos/Literata36pt-Medium.ufo">
+    <instance name="Cau 36pt Medium" familyname="Cau 36pt" stylename="Medium" filename="instance_ufos/Cau36pt-Medium.ufo">
       <location>
-        <dimension name="Optical size" xvalue="55"/>
-        <dimension name="Weight" xvalue="480"/>
+        <dimension name="Optical size" xvalue="55" />
+        <dimension name="Weight" xvalue="480" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master01</key>
@@ -595,7 +595,7 @@
             <real>0.05373</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>500</integer>
           <key>com.schriftgestaltung.width</key>
@@ -603,15 +603,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 36pt SemiBold" familyname="Literata 36pt" stylename="SemiBold" filename="instance_ufos/Literata36pt-SemiBold.ufo">
+    <instance name="Cau 36pt SemiBold" familyname="Cau 36pt" stylename="SemiBold" filename="instance_ufos/Cau36pt-SemiBold.ufo">
       <location>
-        <dimension name="Optical size" xvalue="55"/>
-        <dimension name="Weight" xvalue="550"/>
+        <dimension name="Optical size" xvalue="55" />
+        <dimension name="Weight" xvalue="550" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master01</key>
@@ -624,7 +624,7 @@
             <real>0.10075</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>600</integer>
           <key>com.schriftgestaltung.width</key>
@@ -632,15 +632,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 36pt Bold" familyname="Literata 36pt" stylename="Bold" filename="instance_ufos/Literata36pt-Bold.ufo">
+    <instance name="Cau 36pt Bold" familyname="Cau 36pt" stylename="Bold" filename="instance_ufos/Cau36pt-Bold.ufo">
       <location>
-        <dimension name="Optical size" xvalue="55"/>
-        <dimension name="Weight" xvalue="650"/>
+        <dimension name="Optical size" xvalue="55" />
+        <dimension name="Weight" xvalue="650" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master01</key>
@@ -653,7 +653,7 @@
             <real>0.16791</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>700</integer>
           <key>com.schriftgestaltung.width</key>
@@ -661,15 +661,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 36pt ExtraBold" familyname="Literata 36pt" stylename="ExtraBold" filename="instance_ufos/Literata36pt-ExtraBold.ufo">
+    <instance name="Cau 36pt ExtraBold" familyname="Cau 36pt" stylename="ExtraBold" filename="instance_ufos/Cau36pt-ExtraBold.ufo">
       <location>
-        <dimension name="Optical size" xvalue="55"/>
-        <dimension name="Weight" xvalue="800"/>
+        <dimension name="Optical size" xvalue="55" />
+        <dimension name="Weight" xvalue="800" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master01</key>
@@ -682,7 +682,7 @@
             <real>0.26866</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>800</integer>
           <key>com.schriftgestaltung.width</key>
@@ -690,15 +690,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 36pt Black" familyname="Literata 36pt" stylename="Black" filename="instance_ufos/Literata36pt-Black.ufo">
+    <instance name="Cau 36pt Black" familyname="Cau 36pt" stylename="Black" filename="instance_ufos/Cau36pt-Black.ufo">
       <location>
-        <dimension name="Optical size" xvalue="55"/>
-        <dimension name="Weight" xvalue="900"/>
+        <dimension name="Optical size" xvalue="55" />
+        <dimension name="Weight" xvalue="900" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master05</key>
@@ -707,7 +707,7 @@
             <real>0.33582</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>900</integer>
           <key>com.schriftgestaltung.width</key>
@@ -715,22 +715,22 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 72pt ExtraLight" familyname="Literata 72pt" stylename="ExtraLight" filename="instance_ufos/Literata72pt-ExtraLight.ufo">
+    <instance name="Cau 72pt ExtraLight" familyname="Cau 72pt" stylename="ExtraLight" filename="instance_ufos/Cau72pt-ExtraLight.ufo">
       <location>
-        <dimension name="Optical size" xvalue="144"/>
-        <dimension name="Weight" xvalue="200"/>
+        <dimension name="Optical size" xvalue="144" />
+        <dimension name="Weight" xvalue="200" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master06</key>
             <integer>1</integer>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>200</integer>
           <key>com.schriftgestaltung.width</key>
@@ -738,15 +738,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 72pt Light" familyname="Literata 72pt" stylename="Light" filename="instance_ufos/Literata72pt-Light.ufo">
+    <instance name="Cau 72pt Light" familyname="Cau 72pt" stylename="Light" filename="instance_ufos/Cau72pt-Light.ufo">
       <location>
-        <dimension name="Optical size" xvalue="144"/>
-        <dimension name="Weight" xvalue="300"/>
+        <dimension name="Optical size" xvalue="144" />
+        <dimension name="Weight" xvalue="300" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master03</key>
@@ -755,7 +755,7 @@
             <real>0.5</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>300</integer>
           <key>com.schriftgestaltung.width</key>
@@ -763,22 +763,22 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 72pt Regular" familyname="Literata 72pt" stylename="Regular" filename="instance_ufos/Literata72pt-Regular.ufo">
+    <instance name="Cau 72pt Regular" familyname="Cau 72pt" stylename="Regular" filename="instance_ufos/Cau72pt-Regular.ufo">
       <location>
-        <dimension name="Optical size" xvalue="144"/>
-        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical size" xvalue="144" />
+        <dimension name="Weight" xvalue="400" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master03</key>
             <integer>1</integer>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <string>Regular</string>
           <key>com.schriftgestaltung.width</key>
@@ -786,15 +786,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 72pt Medium" familyname="Literata 72pt" stylename="Medium" filename="instance_ufos/Literata72pt-Medium.ufo">
+    <instance name="Cau 72pt Medium" familyname="Cau 72pt" stylename="Medium" filename="instance_ufos/Cau72pt-Medium.ufo">
       <location>
-        <dimension name="Optical size" xvalue="144"/>
-        <dimension name="Weight" xvalue="480"/>
+        <dimension name="Optical size" xvalue="144" />
+        <dimension name="Weight" xvalue="480" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master03</key>
@@ -803,7 +803,7 @@
             <real>0.16</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>500</integer>
           <key>com.schriftgestaltung.width</key>
@@ -811,15 +811,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 72pt SemiBold" familyname="Literata 72pt" stylename="SemiBold" filename="instance_ufos/Literata72pt-SemiBold.ufo">
+    <instance name="Cau 72pt SemiBold" familyname="Cau 72pt" stylename="SemiBold" filename="instance_ufos/Cau72pt-SemiBold.ufo">
       <location>
-        <dimension name="Optical size" xvalue="144"/>
-        <dimension name="Weight" xvalue="550"/>
+        <dimension name="Optical size" xvalue="144" />
+        <dimension name="Weight" xvalue="550" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master03</key>
@@ -828,7 +828,7 @@
             <real>0.3</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>600</integer>
           <key>com.schriftgestaltung.width</key>
@@ -836,15 +836,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 72pt Bold" familyname="Literata 72pt" stylename="Bold" filename="instance_ufos/Literata72pt-Bold.ufo">
+    <instance name="Cau 72pt Bold" familyname="Cau 72pt" stylename="Bold" filename="instance_ufos/Cau72pt-Bold.ufo">
       <location>
-        <dimension name="Optical size" xvalue="144"/>
-        <dimension name="Weight" xvalue="650"/>
+        <dimension name="Optical size" xvalue="144" />
+        <dimension name="Weight" xvalue="650" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master03</key>
@@ -853,7 +853,7 @@
             <real>0.5</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>700</integer>
           <key>com.schriftgestaltung.width</key>
@@ -861,15 +861,15 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 72pt ExtraBold" familyname="Literata 72pt" stylename="ExtraBold" filename="instance_ufos/Literata72pt-ExtraBold.ufo">
+    <instance name="Cau 72pt ExtraBold" familyname="Cau 72pt" stylename="ExtraBold" filename="instance_ufos/Cau72pt-ExtraBold.ufo">
       <location>
-        <dimension name="Optical size" xvalue="144"/>
-        <dimension name="Weight" xvalue="800"/>
+        <dimension name="Optical size" xvalue="144" />
+        <dimension name="Weight" xvalue="800" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master03</key>
@@ -878,7 +878,7 @@
             <real>0.8</real>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>800</integer>
           <key>com.schriftgestaltung.width</key>
@@ -886,22 +886,22 @@
         </dict>
       </lib>
     </instance>
-    <instance name="Literata 72pt Black" familyname="Literata 72pt" stylename="Black" filename="instance_ufos/Literata72pt-Black.ufo">
+    <instance name="Cau 72pt Black" familyname="Cau 72pt" stylename="Black" filename="instance_ufos/Cau72pt-Black.ufo">
       <location>
-        <dimension name="Optical size" xvalue="144"/>
-        <dimension name="Weight" xvalue="900"/>
+        <dimension name="Optical size" xvalue="144" />
+        <dimension name="Weight" xvalue="900" />
       </location>
       <lib>
         <dict>
           <key>com.schriftgestaltung.export</key>
-          <true/>
+          <true />
           <key>com.schriftgestaltung.intanceInterpolations</key>
           <dict>
             <key>master07</key>
             <integer>1</integer>
           </dict>
           <key>com.schriftgestaltung.manualInterpolation</key>
-          <false/>
+          <false />
           <key>com.schriftgestaltung.weight</key>
           <integer>900</integer>
           <key>com.schriftgestaltung.width</key>

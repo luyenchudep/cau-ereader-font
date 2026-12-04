@@ -23,6 +23,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import io
 import math
 import sys
 import unicodedata
@@ -36,6 +37,7 @@ from fontTools.pens.basePen import BasePen
 from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.recordingPen import DecomposingRecordingPen
 from fontTools.ttLib import TTFont
+from fontTools.varLib.instancer import instantiateVariableFont
 
 
 # 134 Vietnamese precomposed letters
@@ -124,9 +126,13 @@ SC_SIDE_BY_SIDE_MAP: List[Tuple[str, str]] = [
 HEIGHT_TARGETS: Dict[Tuple[str, bool], Dict[str, Optional[int]]] = {
     ("Cau", False): {"cap_side": 1000, "cap_stack": 1060, "lc_side": 860, "lc_stack": 940},
     ("Cau", True): {"cap_side": 1030, "cap_stack": 1090, "lc_side": 890, "lc_stack": 975},
+    ("Cau Dark", False): {"cap_side": 1000, "cap_stack": 1060, "lc_side": 860, "lc_stack": 940},
+    ("Cau Dark", True): {"cap_side": 1030, "cap_stack": 1090, "lc_side": 890, "lc_stack": 975},
     ("Cau Comfort", False): {"cap_side": 1050, "cap_stack": 1110, "lc_side": None, "lc_stack": 990},
     ("Cau Comfort", True): {"cap_side": 1050, "cap_stack": 1110, "lc_side": None, "lc_stack": 990},
 }
+
+GRAD_TEST_VALUES: Tuple[float, ...] = (-50.0, -40.0, 0.0, 50.0, 100.0)
 
 STACKED_BASE_MAP: Dict[str, str] = {
     "Ẫ": "A", "Ễ": "E", "Ỗ": "O",
@@ -584,6 +590,348 @@ def get_name_str(tt: TTFont, name_id: int) -> str:
     return tt["name"].getDebugName(name_id) or ""
 
 
+def check_no_literata_names(tt: TTFont) -> List[str]:
+    """Fail if 'Literata' appears in any name record other than ID 0 (copyright) and ID 9/10 (credits)."""
+    bad: List[str] = []
+    for rec in tt["name"].names:
+        if rec.nameID in (0, 9, 10):
+            continue
+        try:
+            txt = rec.toUnicode()
+        except Exception:
+            continue
+        if "literata" in txt.lower():
+            bad.append(f"literata_in_nameID_{rec.nameID}({txt!r})")
+    return bad
+
+
+def _horiz_intersections(gset, gn: str, y_target: float) -> List[float]:
+    fp = _FlattenPen(gset, steps=24)
+    gset[gn].draw(fp)
+    xs: List[float] = []
+    for c in fp.contours:
+        n = len(c)
+        for i in range(n):
+            x0, y0 = c[i]
+            x1, y1 = c[(i + 1) % n]
+            if (y0 <= y_target < y1) or (y1 <= y_target < y0):
+                xs.append(x0 + (y_target - y0) / (y1 - y0) * (x1 - x0))
+    xs.sort()
+    return xs
+
+
+def measure_n_stem_and_o_counter(tt: TTFont) -> Tuple[float, float]:
+    """Measure horizontal stem width of `n` and counter width of `o` at y = x-height / 2."""
+    gset = tt.getGlyphSet()
+    xh = float(getattr(tt["OS/2"], "sxHeight", 0) or 0)
+    if xh <= 0:
+        bp = BoundsPen(gset)
+        gset["x"].draw(bp)
+        xh = float(bp.bounds[3]) if bp.bounds else 500.0
+    ymid = xh / 2.0
+
+    xn = _horiz_intersections(gset, "n", ymid)
+    if len(xn) >= 4:
+        n_stem = float(xn[1] - xn[0])
+    elif len(xn) >= 2:
+        n_stem = float(xn[1] - xn[0])
+    else:
+        n_stem = 0.0
+
+    xo = _horiz_intersections(gset, "o", ymid)
+    if len(xo) >= 4:
+        o_counter = float(xo[2] - xo[1])
+    else:
+        o_counter = 0.0
+
+    return n_stem, o_counter
+
+
+def _val_record_tuple(vr) -> Tuple[int, int, int, int]:
+    if vr is None:
+        return (0, 0, 0, 0)
+    return (
+        int(getattr(vr, "XPlacement", 0) or 0),
+        int(getattr(vr, "YPlacement", 0) or 0),
+        int(getattr(vr, "XAdvance", 0) or 0),
+        int(getattr(vr, "YAdvance", 0) or 0),
+    )
+
+
+def extract_gpos_kern_snapshot(tt: TTFont) -> Tuple[tuple, ...]:
+    """Extract an exhaustive canonical snapshot of every GPOS `kern` PairPos value in the font."""
+    if "GPOS" not in tt:
+        return ()
+    gpos = tt["GPOS"].table
+    if not gpos.FeatureList or not gpos.LookupList:
+        return ()
+
+    lk_idxs: List[int] = []
+    seen = set()
+    for fr in gpos.FeatureList.FeatureRecord:
+        if fr.FeatureTag == "kern":
+            for idx in fr.Feature.LookupListIndex:
+                if idx not in seen:
+                    seen.add(idx)
+                    lk_idxs.append(idx)
+    lk_idxs.sort()
+
+    snap: List[tuple] = []
+    for lidx in lk_idxs:
+        lk = gpos.LookupList.Lookup[lidx]
+        for sidx, raw_st in enumerate(lk.SubTable):
+            st = raw_st.ExtSubTable if lk.LookupType == 9 else raw_st
+            if type(st).__name__ != "PairPos":
+                continue
+            cov = tuple(st.Coverage.glyphs) if st.Coverage else ()
+            if st.Format == 1:
+                p_list = []
+                for g1, pset in zip(cov, st.PairSet):
+                    for pvr in pset.PairValueRecord:
+                        p_list.append(
+                            (
+                                g1,
+                                pvr.SecondGlyph,
+                                _val_record_tuple(getattr(pvr, "Value1", None)),
+                                _val_record_tuple(getattr(pvr, "Value2", None)),
+                            )
+                        )
+                snap.append((lidx, sidx, 1, tuple(p_list)))
+            elif st.Format == 2:
+                cd1 = tuple(sorted((st.ClassDef1.classDefs if st.ClassDef1 else {}).items()))
+                cd2 = tuple(sorted((st.ClassDef2.classDefs if st.ClassDef2 else {}).items()))
+                mat = []
+                for c1, c1r in enumerate(st.Class1Record):
+                    for c2, c2r in enumerate(c1r.Class2Record):
+                        v1 = _val_record_tuple(getattr(c2r, "Value1", None))
+                        v2 = _val_record_tuple(getattr(c2r, "Value2", None))
+                        if v1 != (0, 0, 0, 0) or v2 != (0, 0, 0, 0):
+                            mat.append((c1, c2, v1, v2))
+                snap.append((lidx, sidx, 2, cov, cd1, cd2, tuple(mat)))
+    return tuple(snap)
+
+
+def check_vf_hvar_and_gvar_grad(tt: TTFont) -> Tuple[int, int]:
+    """
+    Directly inspect HVAR and gvar tables for any nonzero GRAD advance / phantom-point deltas.
+    Returns (hvar_grad_nonzero_count, gvar_phantom_nonzero_count).
+    """
+    axes = [a.axisTag for a in tt["fvar"].axes]
+    if "GRAD" not in axes:
+        return 0, 0
+    grad_idx = axes.index("GRAD")
+
+    hvar_nonzero = 0
+    if "HVAR" in tt:
+        vs = tt["HVAR"].table.VarStore
+        regions = vs.VarRegionList.Region
+        grad_region_idxs = {
+            ri
+            for ri, reg in enumerate(regions)
+            if abs(float(reg.VarRegionAxis[grad_idx].PeakCoord)) > 1e-6
+        }
+        if grad_region_idxs:
+            for vd in vs.VarData:
+                grad_cols = [ci for ci, ri in enumerate(vd.VarRegionIndex) if ri in grad_region_idxs]
+                if not grad_cols:
+                    continue
+                for row in vd.Item:
+                    for ci in grad_cols:
+                        if row[ci] != 0:
+                            hvar_nonzero += 1
+
+    gvar_phantom_nonzero = 0
+    if "gvar" in tt:
+        for _gn, tv_list in tt["gvar"].variations.items():
+            for tv in tv_list:
+                grad_tent = tv.axes.get("GRAD")
+                if not grad_tent or abs(float(grad_tent[1])) <= 1e-6:
+                    continue
+                coords = tv.coordinates
+                if len(coords) >= 4:
+                    # Phantom points: [-4] = lsb origin, [-3] = advance width
+                    for pp in (coords[-4], coords[-3]):
+                        if pp is not None and (pp[0] != 0 or pp[1] != 0):
+                            gvar_phantom_nonzero += 1
+                            break
+
+    return hvar_nonzero, gvar_phantom_nonzero
+
+
+def check_variable_font(path: Path) -> Dict[str, object]:
+    """Validate a Cau / Cau Comfort Variable Font (naming, STAT, HVAR/gvar, and GRAD checks)."""
+    raw_bytes = path.read_bytes()
+    tt = TTFont(io.BytesIO(raw_bytes))
+    errors: List[str] = []
+
+    errors.extend(check_no_literata_names(tt))
+
+    cmap = tt.getBestCmap() or {}
+    missing = [ch for ch in VN_REQUIRED_ALL if ord(ch) not in cmap]
+    if missing:
+        errors.append(f"missing_vn={len(missing)}({''.join(missing[:8])})")
+
+    fam_id1 = get_name_str(tt, 1)
+    sub_id2 = get_name_str(tt, 2)
+    ps_id6 = get_name_str(tt, 6)
+    ver_id5 = get_name_str(tt, 5)
+    is_italic = "Italic" in sub_id2 or "Italic" in path.stem
+    is_comfort = "Comfort" in fam_id1 or "Comfort" in path.stem
+
+    fvar_axes = {a.axisTag: (float(a.minValue), float(a.defaultValue), float(a.maxValue)) for a in tt["fvar"].axes}
+    if "GRAD" not in fvar_axes:
+        errors.append("missing_GRAD_axis")
+    else:
+        gmin, gdef, gmax = fvar_axes["GRAD"]
+        if (gmin, gdef, gmax) != (-50.0, 0.0, 100.0):
+            errors.append(f"GRAD_range=({gmin:g},{gdef:g},{gmax:g})_exp=(-50,0,100)")
+
+    # Verify STAT has GRAD axis with elidable "Normal" at 0
+    has_stat_grad_normal = False
+    if "STAT" not in tt:
+        errors.append("missing_STAT")
+    else:
+        st = tt["STAT"].table
+        stat_axes = [a.AxisTag for a in st.DesignAxisRecord.Axis] if st.DesignAxisRecord else []
+        if "GRAD" in stat_axes and st.AxisValueArray:
+            g_ax_idx = stat_axes.index("GRAD")
+            for av in st.AxisValueArray.AxisValue:
+                if getattr(av, "AxisIndex", None) == g_ax_idx:
+                    val = getattr(av, "Value", getattr(av, "NominalValue", None))
+                    lbl = get_name_str(tt, av.ValueNameID)
+                    if val == 0.0 and lbl == "Normal" and (av.Flags & 0x2):
+                        has_stat_grad_normal = True
+        if not has_stat_grad_normal:
+            errors.append("STAT_missing_elidable_GRAD_Normal_0")
+
+    hvar_nz, gvar_pp_nz = check_vf_hvar_and_gvar_grad(tt)
+    if hvar_nz:
+        errors.append(f"HVAR_grad_nonzero={hvar_nz}")
+    if gvar_pp_nz:
+        errors.append(f"gvar_phantom_grad_nonzero={gvar_pp_nz}")
+
+    # Test coordinates for this VF
+    if is_comfort:
+        style_coords = [
+            ("Comfort Italic" if is_italic else "Comfort Regular", 8.0, 470.0, False),
+            ("Comfort BoldItalic" if is_italic else "Comfort Bold", 8.0, 730.0, True),
+        ]
+    else:
+        style_coords = [
+            ("Cau Italic" if is_italic else "Cau Regular", 9.5, 430.0, False),
+            ("Cau BoldItalic" if is_italic else "Cau Bold", 9.5, 700.0, True),
+        ]
+
+    glyph_order = tt.getGlyphOrder()
+    upm = int(tt["head"].unitsPerEm)
+    coord_reports: List[Dict[str, object]] = []
+
+    if "GRAD" in fvar_axes:
+        for label, opsz_v, wght_v, is_bold in style_coords:
+            adv_by_grad: Dict[float, List[int]] = {}
+            kern_by_grad: Dict[float, Tuple[tuple, ...]] = {}
+            stems: Dict[float, float] = {}
+            counters: Dict[float, float] = {}
+            inst_100: Optional[TTFont] = None
+            inst_100_bytes: Optional[bytes] = None
+
+            for gv in GRAD_TEST_VALUES:
+                inst = TTFont(io.BytesIO(raw_bytes))
+                instantiateVariableFont(
+                    inst,
+                    {"opsz": opsz_v, "wght": wght_v, "GRAD": gv},
+                    inplace=True,
+                )
+                buf = io.BytesIO()
+                inst.save(buf)
+                ibytes = buf.getvalue()
+                inst = TTFont(io.BytesIO(ibytes))
+
+                adv_by_grad[gv] = [int(inst["hmtx"][gn][0]) for gn in glyph_order]
+                kern_by_grad[gv] = extract_gpos_kern_snapshot(inst)
+                n_stem, o_cnt = measure_n_stem_and_o_counter(inst)
+                stems[gv] = n_stem
+                counters[gv] = o_cnt
+                if gv == 100.0:
+                    inst_100 = inst
+                    inst_100_bytes = ibytes
+
+            adv_mismatches = 0
+            kern_mismatches = 0
+            for gv in GRAD_TEST_VALUES:
+                if gv == 0.0:
+                    continue
+                if adv_by_grad[gv] != adv_by_grad[0.0]:
+                    diff_cnt = sum(1 for a, b in zip(adv_by_grad[gv], adv_by_grad[0.0]) if a != b)
+                    adv_mismatches += diff_cnt
+                    errors.append(f"{label}@GRAD{gv:+g}:adv_mismatch={diff_cnt}")
+                if kern_by_grad[gv] != kern_by_grad[0.0]:
+                    kern_mismatches += 1
+                    errors.append(f"{label}@GRAD{gv:+g}:gpos_kern_mismatch")
+
+            stem_seq = [stems[gv] for gv in GRAD_TEST_VALUES]
+            monotonic = all(stem_seq[i] < stem_seq[i + 1] for i in range(len(stem_seq) - 1))
+            if not monotonic:
+                errors.append(f"{label}:n_stem_not_monotonic({[round(x, 1) for x in stem_seq]})")
+
+            # Check ink gaps (side-by-side marks >= 25, stacked marks >= 25, horn gaps) at GRAD +100
+            assert inst_100 is not None and inst_100_bytes is not None
+            icmap = inst_100.getBestCmap() or {}
+            igset = inst_100.getGlyphSet()
+            sbs_min, sbs_errs = check_side_by_side_ink_gaps(inst_100, icmap, igset)
+            stk_min, stk_errs = check_stacked_ink_gaps(icmap, igset)
+            if sbs_errs:
+                errors.append(f"{label}@GRAD+100:sbs={','.join(sbs_errs[:4])}")
+            if stk_errs:
+                errors.append(f"{label}@GRAD+100:stk={','.join(stk_errs[:4])}")
+
+            hb_blob = hb.Blob(inst_100_bytes)
+            hb_face = hb.Face(hb_blob)
+            hb_font = hb.Font(hb_face)
+            hb_font.scale = (upm, upm)
+            sub_tag = ("Bold Italic" if is_bold else "Italic") if is_italic else ("Bold" if is_bold else "Regular")
+            gap_info, gap_over = check_spacing_gaps(hb_font, igset, inst_100.getGlyphOrder(), sub_tag)
+            lc_horn_min = gap_info["lc_horn_min"]
+            cap_horn_min = gap_info["cap_horn_min"]
+            if lc_horn_min[0] <= 0.0:
+                errors.append(f"{label}@GRAD+100:horn_lc_collision({lc_horn_min[1]}={lc_horn_min[0]:.1f})")
+            if cap_horn_min[0] <= 0.0:
+                errors.append(f"{label}@GRAD+100:horn_cap_collision({cap_horn_min[1]}={cap_horn_min[0]:.1f})")
+
+            coord_reports.append(
+                {
+                    "label": label,
+                    "opsz": opsz_v,
+                    "wght": wght_v,
+                    "stems": stems,
+                    "counters": counters,
+                    "monotonic": monotonic,
+                    "adv_ok": adv_mismatches == 0,
+                    "kern_ok": kern_mismatches == 0,
+                    "sbs_min_100": sbs_min,
+                    "stk_min_100": stk_min,
+                    "gap_info_100": gap_info,
+                    "gap_over_100": gap_over,
+                }
+            )
+
+    return {
+        "is_vf": True,
+        "path": path,
+        "family": fam_id1,
+        "subfamily": sub_id2,
+        "ps_name": ps_id6,
+        "version": ver_id5,
+        "missing_vn": len(missing),
+        "axes": fvar_axes,
+        "hvar_nz": hvar_nz,
+        "gvar_pp_nz": gvar_pp_nz,
+        "stat_grad_ok": has_stat_grad_normal,
+        "coord_reports": coord_reports,
+        "errors": errors,
+    }
+
+
 def shape_advances(hb_font: hb.Font, text: str) -> List[int]:
     buf = hb.Buffer()
     buf.add_str(text)
@@ -594,7 +942,11 @@ def shape_advances(hb_font: hb.Font, text: str) -> List[int]:
 
 def check_font(path: Path) -> Dict[str, object]:
     tt = TTFont(str(path))
+    if "fvar" in tt:
+        return check_variable_font(path)
+
     errors: List[str] = []
+    errors.extend(check_no_literata_names(tt))
 
     cmap = tt.getBestCmap() or {}
     missing = [ch for ch in VN_REQUIRED_ALL if ord(ch) not in cmap]
@@ -753,6 +1105,7 @@ def check_font(path: Path) -> Dict[str, object]:
             errors.append(f"comfort_xh={sx_height}/x={x_ymax}_not_in_526..530")
 
     return {
+        "is_vf": False,
         "path": path,
         "family": fam_id1,
         "subfamily": sub_id2,
@@ -819,43 +1172,59 @@ def check_family_consistency(results: Sequence[Dict[str, object]]) -> List[str]:
     return fam_errors
 
 
-def collect_fonts(target: Path) -> List[Path]:
-    if target.is_file():
-        return [target]
-    fonts = sorted(
-        p for p in target.rglob("*") if p.is_file() and p.suffix.lower() in (".ttf", ".otf")
-    )
+def collect_fonts(targets: Sequence[Path]) -> List[Path]:
+    fonts: List[Path] = []
+    seen = set()
+    for target in targets:
+        if target.is_file():
+            rp = target.resolve()
+            if rp not in seen:
+                seen.add(rp)
+                fonts.append(target)
+        elif target.is_dir():
+            for p in sorted(target.rglob("*")):
+                if p.is_file() and p.suffix.lower() in (".ttf", ".otf"):
+                    rp = p.resolve()
+                    if rp not in seen:
+                        seen.add(rp)
+                        fonts.append(p)
     return fonts
 
 
 def main(argv: Sequence[str] | None = None) -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
-    parser = argparse.ArgumentParser(description="Check Vietnamese & e-reader compliance of TTF/OTF fonts.")
+    parser = argparse.ArgumentParser(description="Check Vietnamese & e-reader compliance of static and variable TTF/OTF fonts.")
     parser.add_argument(
-        "target",
-        nargs="?",
+        "targets",
+        nargs="*",
         type=Path,
-        default=Path("build/ttf"),
-        help="Folder (searched recursively) or single font file (default: build/ttf)",
+        default=[Path("build/ttf")],
+        help="Folder(s) (searched recursively) or font file(s) (default: build/ttf)",
     )
     args = parser.parse_args(argv)
+    targets = args.targets if args.targets else [Path("build/ttf")]
 
-    fonts = collect_fonts(args.target)
+    fonts = collect_fonts(targets)
     if not fonts:
-        print(f"No .ttf/.otf fonts found in {args.target}", file=sys.stderr)
+        print(f"No .ttf/.otf fonts found in {', '.join(str(t) for t in targets)}", file=sys.stderr)
         return 2
 
     results = [check_font(p) for p in fonts]
-    fam_errors = check_family_consistency(results)
+    static_results = [r for r in results if not r.get("is_vf")]
+    vf_results = [r for r in results if r.get("is_vf")]
+    fam_errors = check_family_consistency(static_results) if static_results else []
 
-    for r in results:
+    for r in static_results:
         status = "PASS" if not r["errors"] else "FAIL"
-        rel = r["path"]
-        try:
-            rel = Path(r["path"]).relative_to(args.target) if args.target.is_dir() else Path(r["path"]).name
-        except ValueError:
-            pass
+        rel = Path(r["path"]).name
+        for t in targets:
+            if t.is_dir():
+                try:
+                    rel = str(Path(r["path"]).relative_to(t))
+                    break
+                except ValueError:
+                    pass
         hs = r["height_summary"]
         def fmt_h(k: str) -> str:
             y, _ch, lim = hs[k]
@@ -889,21 +1258,63 @@ def main(argv: Sequence[str] | None = None) -> int:
         if r["gap_over"]:
             print(f"       Gap over-target:    {' | '.join(r['gap_over'])}")
 
+    for r in vf_results:
+        status = "PASS" if not r["errors"] else "FAIL"
+        ax_str = ",".join(f"{t}[{mn:g}..{df:g}..{mx:g}]" for t, (mn, df, mx) in r["axes"].items())
+        err_str = f" | ERR: {'; '.join(r['errors'])}" if r["errors"] else ""
+        print(
+            f"[{status}] [VF] {Path(r['path']).name:28s} | fam={r['family']!r} ps={r['ps_name']} | "
+            f"{r['version']} | vn={r['missing_vn']} | HVAR_grad_nz={r['hvar_nz']} gvar_pp_nz={r['gvar_pp_nz']} | "
+            f"STAT_GRAD={'OK' if r['stat_grad_ok'] else 'BAD'} | {ax_str}{err_str}"
+        )
+        for cr in r["coord_reports"]:
+            st_s = " ".join(f"{gv:+g}:{cr['stems'][gv]:.1f}" for gv in GRAD_TEST_VALUES)
+            cn_s = " ".join(f"{gv:+g}:{cr['counters'][gv]:.1f}" for gv in GRAD_TEST_VALUES)
+            gi = cr["gap_info_100"]
+            lc_g, lc_p = gi["lc_horn_min"]
+            uc_g, uc_p = gi["cap_horn_min"]
+            kp = gi["key_pairs"]
+            print(
+                f"       {cr['label']:18s} (opsz={cr['opsz']}, wght={int(cr['wght'])}) | "
+                f"adv={'OK' if cr['adv_ok'] else 'BAD'} kern={'OK' if cr['kern_ok'] else 'BAD'} mono={'OK' if cr['monotonic'] else 'BAD'}"
+            )
+            print(f"         n_stem:    {st_s}")
+            print(f"         o_counter: {cn_s}")
+            print(
+                f"         @GRAD+100: sbs={cr['sbs_min_100']:.1f}u stk={cr['stk_min_100']:.1f}u "
+                f"[{gi['method']}] h_lc={lc_g:.0f}({lc_p}) h_uc={uc_g:.0f}({uc_p}) "
+                f"ươ={kp['ươ'][0]:.0f} ưc={kp['ưc'][0]:.0f} ơc={kp['ơc'][0]:.0f}"
+            )
+            if cr["gap_over_100"]:
+                print(f"         @GRAD+100 gap notes: {' | '.join(cr['gap_over_100'])}")
+
     for fe in fam_errors:
         print(f"[FAIL] FAMILY: {fe}")
 
     n_pass = sum(1 for r in results if not r["errors"])
     n_fail = len(results) - n_pass
-    n_h_fonts = sum(1 for r in results if r["height_over"])
-    n_g_fonts = sum(1 for r in results if r["gap_over"])
-    min_sbs_all = min(r["sbs_min_gap"] for r in results)
-    min_stk_all = min(r["stk_min_gap"] for r in results)
-    print(
-        f"Summary: {n_pass}/{len(results)} fonts passed core+mark-gap+xh checks ({n_fail} failures, "
-        f"{len(fam_errors)} family RIBBI errors, min sbs/stk gap={min_sbs_all:.1f}/{min_stk_all:.1f}u, "
-        f"{n_h_fonts}/{len(results)} fonts with height target overages, "
-        f"{n_g_fonts}/{len(results)} fonts with spacing gap target notes)."
-    )
+    parts = [f"{n_pass}/{len(results)} fonts passed ({len(static_results)} static, {len(vf_results)} VF, {n_fail} failures, {len(fam_errors)} family RIBBI errors)"]
+    if static_results:
+        min_sbs_all = min(r["sbs_min_gap"] for r in static_results)
+        min_stk_all = min(r["stk_min_gap"] for r in static_results)
+        n_h_fonts = sum(1 for r in static_results if r["height_over"])
+        n_g_fonts = sum(1 for r in static_results if r["gap_over"])
+        parts.append(
+            f"static min sbs/stk={min_sbs_all:.1f}/{min_stk_all:.1f}u, "
+            f"height notes={n_h_fonts}/{len(static_results)}, gap notes={n_g_fonts}/{len(static_results)}"
+        )
+    if vf_results:
+        all_cr = [cr for r in vf_results for cr in r["coord_reports"]]
+        if all_cr:
+            vf_sbs = min(cr["sbs_min_100"] for cr in all_cr)
+            vf_stk = min(cr["stk_min_100"] for cr in all_cr)
+            vf_hlc = min((cr["gap_info_100"]["lc_horn_min"][0], cr["gap_info_100"]["lc_horn_min"][1], cr["label"]) for cr in all_cr)
+            vf_huc = min((cr["gap_info_100"]["cap_horn_min"][0], cr["gap_info_100"]["cap_horn_min"][1], cr["label"]) for cr in all_cr)
+            parts.append(
+                f"VF@GRAD+100 min sbs/stk={vf_sbs:.1f}/{vf_stk:.1f}u, "
+                f"worst horn lc={vf_hlc[0]:.0f}({vf_hlc[1]}@{vf_hlc[2]}) uc={vf_huc[0]:.0f}({vf_huc[1]}@{vf_huc[2]})"
+            )
+    print("Summary: " + "; ".join(parts) + ".")
     return 0 if (n_fail == 0 and not fam_errors) else 1
 
 
