@@ -9,6 +9,32 @@ Families: "Cau" (Book), "Cau Comfort" and "Cau Dark".
 Changes from Literata 3.103
 ---------------------------
 
+0.502
+- Latin + Vietnamese subsetting (smaller files, UFO sources unchanged):
+  - Added sources/config/subset.json and tools/subset_font.py, integrated into
+    build.py for both variable and static TTFs.
+  - Kept Latin (English, Western/Central European), Vietnamese, combining
+    marks, punctuation, currency, math/arrow symbols, ligatures, and all
+    GSUB-reachable alternates (small caps, figures, .case, .stack); removed
+    Greek (U+0370-03FF, U+1F00-1FFF) and Cyrillic (U+0400-052F).
+  - Preserved all layout features (*), GDEF, name table, post format 2 glyph
+    names, .notdef outline, and VF fvar/STAT/avar tables; recalculated
+    OS/2.ulUnicodeRange and ulCodePageRange; rebuilt static Format 0 kern
+    tables for kept glyphs (<= 10,920 pairs).
+  - Static TTFs shrank from 345-359 KB to 227-233 KB (~35% smaller); removed
+    Greek U+03D7 also cleared all 16 fontbakery case_mapping FAILs.
+- Leaner GRAD axis in variable fonts (sources/config/grad.json, make_grad.py):
+  - Replaced the 16 sparse GRAD masters (across all 8 base masters) with 4
+    reading-calibrated GRAD masters at default opsz (wght 400 and 900 x
+    GRAD -50 and +100; calibrated at opsz 9.5 for Cau and opsz 8.0 for Cau
+    Comfort, with wght 900 GRAD +100 clamped to 0).
+  - Reduced pre-subset VF size from ~2.0 MB to 1.15-1.23 MiB (gvar cut by
+    nearly half), and final subsetted VFs to 766-782 KB (~62% smaller than
+    0.501), while keeping outlines within <= 1.9 u at all reading coordinates
+    and <= 2.0 u on Cau Dark statics, with 0 HVAR/phantom/kern GRAD deltas.
+- Added Latin/Vietnamese/ASCII completeness and no-Greek/Cyrillic checks to
+  tools/check_book.py.
+
 0.501
 - Fontbakery release hygiene (no visible design changes):
   - Flattened nested components in all static and variable TTFs via fontmake

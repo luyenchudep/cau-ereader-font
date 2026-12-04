@@ -321,13 +321,20 @@ def fix_variable_font(
     vf_path: Path,
     family_name: str,
     is_italic: bool,
-    version_str: str = "0.501",
-    include_dark_stat: bool = True,
+    version_str: str = "0.502",
+    include_dark_stat: Optional[bool] = None,
 ) -> Dict[str, object]:
     """
     Finalize a variable font's name table, version, fvar named instances, and STAT table.
     Reuses the same copyright, license, credit, and naming conventions as static builds.
+
+    The STAT "Dark" (GRAD -40) label is left out of Cau Comfort by default:
+    "Cau Comfort 72pt ExtraLight Dark" is 32 chars, over the 31-char limit,
+    and there is no static "Cau Comfort Dark" family it would name. GRAD -40
+    itself still works in Comfort; only the label is omitted.
     """
+    if include_dark_stat is None:
+        include_dark_stat = "Comfort" not in family_name
     tt = TTFont(str(vf_path))
     name_tbl = tt["name"]
     copyright_str = build_copyright_string(name_tbl)
@@ -841,7 +848,7 @@ def build_family(
     roman_vf: Path,
     italic_vf: Path,
     out_dir: Path,
-    version_str: str = "0.501",
+    version_str: str = "0.502",
 ) -> List[Dict[str, object]]:
     """Build all 4 static RIBBI TTF files for one family."""
     instances: List[Tuple[StyleSpec, TTFont]] = []
@@ -947,8 +954,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     )
     parser.add_argument(
         "--version",
-        default="0.501",
-        help="Font version string (default: 0.501)",
+        default="0.502",
+        help="Font version string (default: 0.502)",
     )
     parser.add_argument(
         "--fix-vf",

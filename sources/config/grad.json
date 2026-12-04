@@ -12,5 +12,11 @@
   "recenter_components": true,
   "stacked_grad_plus_dy_pad": 2,
   "stat_dark_mode_value": -40,
-  "fix_uni02bb_from": "quoteleft"
+  "fix_uni02bb_from": "quoteleft",
+  "mode": "reading_lean",
+  "calibration_opsz_norm": {
+    "cau": -0.5,
+    "comfort": -0.8
+  },
+  "sparse_wght_tolerance": 0.0
 }

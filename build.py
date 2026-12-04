@@ -9,10 +9,12 @@ Steps (all paths relative to repository root):
   4. tools/make_comfort.py  (derive Comfort UFOs into build/sources_comfort/)
   5. tools/make_grad.py     (generate 3-axis opsz/wght/GRAD sources into build/sources_grad/)
   6. fontmake               (compile 4 Variable Fonts into build/variable/)
-  7. tools/ereader_fix.py   (--fix-vf: finalize VF naming, version, fvar instances, and STAT)
-  8. tools/ereader_fix.py   (instantiate & optimize 12 static e-reader TTFs: Cau, CauComfort, CauDark)
-  9. tools/check_book.py    (validate all 12 static TTFs and 4 Variable Fonts)
- 10. tools/proof_book.py    (optional, with --proof, renders PNG proofs into build/proof/)
+  7. tools/subset_font.py   (subset 4 Variable Fonts to Latin + Vietnamese per sources/config/subset.json)
+  8. tools/ereader_fix.py   (--fix-vf: finalize VF naming, version, fvar instances, and STAT)
+  9. tools/ereader_fix.py   (instantiate & optimize 12 static e-reader TTFs from subset VFs)
+ 10. tools/subset_font.py   (subset 12 static TTFs, rebuild legacy Format 0 kern <= 10,920 pairs)
+ 11. tools/check_book.py    (validate all 12 static TTFs and 4 Variable Fonts)
+ 12. tools/proof_book.py    (optional, with --proof, renders PNG proofs into build/proof/)
 
 Usage:
   python build.py
@@ -70,13 +72,15 @@ def build_variable_font(ds_rel: Path, out_rel: Path) -> Tuple[str, float]:
         sys.stderr.write(res.stdout)
         sys.stderr.write(res.stderr)
         raise RuntimeError(f"fontmake failed for {ds_rel} -> {out_rel} (exit {res.returncode})")
-    return f"{out_rel} ({dt:.1f}s)", dt
+    return f"{out_rel} ({dt:.1f}s, {out_abs.stat().st_size:,} B pre-subset)", dt
 
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
     parser = argparse.ArgumentParser(description="Build Cau, Cau Comfort, and Cau Dark variable & static e-reader fonts.")
-    parser.add_argument("--version", default="0.501", help="Font version string (default: 0.501)")
+    parser.add_argument("--version", default="0.502", help="Font version string (default: 0.502)")
     parser.add_argument("--slant", type=float, default=None, help="Override italic target slant angle (degrees)")
+    parser.add_argument("--subset-config", default="sources/config/subset.json", help="Path to subset.json")
+    parser.add_argument("--no-subset", action="store_true", help="Skip Latin + Vietnamese subsetting")
     parser.add_argument("--proof", action="store_true", help="Also render PNG proofs into build/proof/")
     parser.add_argument("--skip-check", action="store_true", help="Skip check_book.py validation")
     parser.add_argument("--jobs", type=int, default=4, help="Parallel fontmake VF builds (default: 4)")
@@ -84,7 +88,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
 
     t_all = time.perf_counter()
     py = sys.executable
-    total_steps = 10 if args.proof else 9
+    total_steps = 12 if args.proof else 11
 
     # 1. Parametric italic slant (idempotent on already-slanted sources)
     slant_cmd = [
@@ -168,9 +172,24 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                 print(f"  Built {msg}", flush=True)
     print(f"Completed [6/{total_steps}] fontmake in {time.perf_counter() - t_vf:.1f}s.", flush=True)
 
-    # 7. Finalize VF naming, version, fvar instances, and STAT table
+    # 7. Subset Variable Fonts to Latin + Vietnamese (before VF naming so dropped Greek-only ss01 nameIDs are excluded)
+    if not args.no_subset:
+        run_step(
+            f"[7/{total_steps}] subset_font.py (VFs)",
+            [
+                py,
+                "tools/subset_font.py",
+                "--config", args.subset_config,
+                "build/variable/Cau-VF.ttf",
+                "build/variable/Cau-Italic-VF.ttf",
+                "build/variable/CauComfort-VF.ttf",
+                "build/variable/CauComfort-Italic-VF.ttf",
+            ],
+        )
+
+    # 8. Finalize VF naming, version, fvar instances, and STAT table
     run_step(
-        f"[7/{total_steps}] ereader_fix.py --fix-vf",
+        f"[8/{total_steps}] ereader_fix.py --fix-vf",
         [
             py,
             "tools/ereader_fix.py",
@@ -183,9 +202,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         ],
     )
 
-    # 8. Build 12 static e-reader TTFs (Cau, CauComfort, CauDark) into build/ttf/
+    # 9. Build 12 static e-reader TTFs (Cau, CauComfort, CauDark) into build/ttf/ from the subset VFs
     run_step(
-        f"[8/{total_steps}] ereader_fix.py (statics)",
+        f"[9/{total_steps}] ereader_fix.py (statics)",
         [
             py,
             "tools/ereader_fix.py",
@@ -198,17 +217,29 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         ],
     )
 
-    # 9. Validate all static TTFs and Variable Fonts
+    # 10. Subset static TTFs after ereader_fix (prunes unused VF-bracket alternates & rebuilds legacy kern)
+    if not args.no_subset:
+        run_step(
+            f"[10/{total_steps}] subset_font.py (statics)",
+            [
+                py,
+                "tools/subset_font.py",
+                "--config", args.subset_config,
+                "build/ttf",
+            ],
+        )
+
+    # 11. Validate all static TTFs and Variable Fonts
     if not args.skip_check:
         run_step(
-            f"[9/{total_steps}] check_book.py",
+            f"[11/{total_steps}] check_book.py",
             [py, "tools/check_book.py", "build/ttf", "build/variable"],
         )
 
-    # 10. Optional PNG proofs
+    # 12. Optional PNG proofs
     if args.proof:
         run_step(
-            f"[10/{total_steps}] proof_book.py",
+            f"[12/{total_steps}] proof_book.py",
             [
                 py,
                 "tools/proof_book.py",

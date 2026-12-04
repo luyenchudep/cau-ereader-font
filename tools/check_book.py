@@ -65,6 +65,42 @@ VN_COMBINING_8: Tuple[str, ...] = (
 )
 
 VN_REQUIRED_ALL: Tuple[str, ...] = VN_LETTERS_134 + VN_COMBINING_8 + ("\u20AB",)
+PRINTABLE_ASCII: Tuple[int, ...] = tuple(range(0x0020, 0x007F))
+DISALLOWED_SCRIPT_RANGES: Tuple[Tuple[str, int, int], ...] = (
+    ("Greek", 0x0370, 0x03FF),
+    ("Cyrillic", 0x0400, 0x052F),
+    ("GreekExt", 0x1F00, 0x1FFF),
+)
+# OS/2 ulUnicodeRange bits: 7=Greek&Coptic, 9=Cyrillic, 30=GreekExt
+DISALLOWED_OS2_UR_BITS: Tuple[int, ...] = (7, 9, 30)
+# OS/2 ulCodePageRange bits: 2=Cyrillic(1251), 3=Greek(1253)
+DISALLOWED_OS2_CP_BITS: Tuple[int, ...] = (2, 3)
+
+
+def check_latin_vn_charset(tt: TTFont, cmap: Dict[int, str]) -> List[str]:
+    """Verify all 134 VN letters (incl. đ/Đ), printable ASCII, and zero Greek/Cyrillic codepoints."""
+    errs: List[str] = []
+    missing_ascii = [cp for cp in PRINTABLE_ASCII if cp not in cmap]
+    if missing_ascii:
+        errs.append(f"missing_ascii={len(missing_ascii)}({','.join(hex(c) for c in missing_ascii[:6])})")
+    for ch in ("đ", "Đ"):
+        if ord(ch) not in cmap:
+            errs.append(f"missing_{hex(ord(ch))}")
+    for script_name, lo, hi in DISALLOWED_SCRIPT_RANGES:
+        found = [cp for cp in cmap if lo <= cp <= hi]
+        if found:
+            errs.append(f"remaining_{script_name}={len(found)}({hex(min(found))}..{hex(max(found))})")
+    if "OS/2" in tt:
+        os2 = tt["OS/2"]
+        ur_bits = set(os2.getUnicodeRanges())
+        bad_ur = [b for b in DISALLOWED_OS2_UR_BITS if b in ur_bits]
+        if bad_ur:
+            errs.append(f"os2_unicode_range_greek_cyr={bad_ur}")
+        cp_bits = set(os2.getCodePageRanges())
+        bad_cp = [b for b in DISALLOWED_OS2_CP_BITS if b in cp_bits]
+        if bad_cp:
+            errs.append(f"os2_codepage_range_greek_cyr={bad_cp}")
+    return errs
 
 NFD_TEST_STRINGS: Tuple[str, ...] = (
     "Người Việt Nam đẹp lắm, được Thượng đế ban quyển sử ký ngữ âm.",
@@ -770,6 +806,7 @@ def check_variable_font(path: Path) -> Dict[str, object]:
     missing = [ch for ch in VN_REQUIRED_ALL if ord(ch) not in cmap]
     if missing:
         errors.append(f"missing_vn={len(missing)}({''.join(missing[:8])})")
+    errors.extend(check_latin_vn_charset(tt, cmap))
 
     fam_id1 = get_name_str(tt, 1)
     sub_id2 = get_name_str(tt, 2)
@@ -952,6 +989,7 @@ def check_font(path: Path) -> Dict[str, object]:
     missing = [ch for ch in VN_REQUIRED_ALL if ord(ch) not in cmap]
     if missing:
         errors.append(f"missing_vn={len(missing)}({''.join(missing[:8])})")
+    errors.extend(check_latin_vn_charset(tt, cmap))
 
     os2 = tt["OS/2"]
     win_asc = int(os2.usWinAscent)

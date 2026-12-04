@@ -3,13 +3,15 @@
 **Phông chữ đọc sách dài cho máy đọc e-ink và điện thoại, đầy đủ tiếng Việt.**
 *A long-form reading typeface for e-ink readers and phones, with full Vietnamese.*
 
-> Trạng thái: **beta 0.5.1** — đang phát triển.
+> Trạng thái: **beta 0.5.2** — đang phát triển.
 
 ![Dấu tiếng Việt](proof/marks_closeup.png)
 
 ## Tiếng Việt
 
 Cau dựa trên [Literata](https://github.com/googlefonts/literata) 3.103, chỉnh cho việc đọc lâu trên màn hình e-ink 300 ppi và điện thoại: nét chắc hơn, dòng gọn hơn, dấu tiếng Việt đặt kiểu Việt (dấu sắc/huyền/hỏi nằm bên phải dấu mũ), ư/ơ không còn dính vào chữ bên cạnh.
+
+Phạm vi ký tự: **chữ Latin (tiếng Anh, Tây Âu/Trung Âu) và tiếng Việt**. Từ bản 0.5.2, bộ ký tự Hy Lạp và Kirin đã được gỡ bỏ để giảm dung lượng file (cần đọc tiếng Hy Lạp/Kirin có thể dùng [Literata](https://github.com/googlefonts/literata)).
 
 Ba họ chữ, mỗi họ 4 kiểu (Regular, Italic, Bold, Bold Italic):
 
@@ -49,6 +51,8 @@ Chi tiết và cơ sở: [docs/r11_actions.md](docs/r11_actions.md).
 
 Cau is based on Literata 3.103 and tuned for long reading on 300 ppi e-ink and phone screens: sturdier strokes, tighter line spacing, Vietnamese-style tone marks beside the circumflex, and horn letters (ư ơ) that no longer collide with their neighbours. **Cau Comfort** adds a taller x-height, looser spacing and larger marks for readers with early presbyopia. **Cau Dark** is a slightly lighter grade for light text on dark OLED screens, with exactly the same widths as Cau. The variable fonts add a **GRAD** axis (−50 … +100) that changes stroke weight without reflowing text.
 
+Character coverage: **Latin (English, Western/Central European) and Vietnamese**. Greek and Cyrillic were removed in 0.5.2 to make the files smaller; readers who need them can use [Literata](https://github.com/googlefonts/literata).
+
 Install: copy the TTFs from `fonts/ttf/` into the `fonts` folder of your Kindle, Kobo or Boox, or pick them in KOReader / Moon+ Reader / ReadEra.
 
 ## Changes from Literata
@@ -59,6 +63,7 @@ Install: copy the TTFs from `fonts/ttf/` into the `fonts` folder of your Kindle,
 - Cau Comfort: own derived source with taller x-height and larger marks.
 - Italic slant 8.5° (Literata ~2°).
 - GRAD axis in the variable fonts; Cau Dark statics at GRAD −40.
+- Latin + Vietnamese subsetting and leaner reading-calibrated GRAD masters (smaller static and variable files).
 
 See [FONTLOG.txt](FONTLOG.txt) for details, and [docs/](docs/) for the research and plan.
 

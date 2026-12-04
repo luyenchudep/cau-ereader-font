@@ -1,0 +1,50 @@
+{
+  "description": "Latin (English, Western/Central European) + Vietnamese subset for Cau v0.5.2+",
+  "unicode_ranges": [
+    "U+0000-024F",
+    "U+0259",
+    "U+02B0-02FF",
+    "U+0300-036F",
+    "U+1E00-1EFF",
+    "U+2000-206F",
+    "U+20A0-20CF",
+    "U+2100-218F",
+    "U+2190-21FF",
+    "U+2200-22FF",
+    "U+25CA",
+    "U+FB00-FB06"
+  ],
+  "drop_scripts": {
+    "greek": [
+      "U+0370-03FF",
+      "U+1F00-1FFF"
+    ],
+    "cyrillic": [
+      "U+0400-052F"
+    ]
+  },
+  "fonttools_options": {
+    "layout_features": ["*"],
+    "layout_scripts": ["*"],
+    "layout_closure": true,
+    "name_IDs": ["*"],
+    "name_legacy": true,
+    "name_languages": ["*"],
+    "glyph_names": true,
+    "notdef_glyph": true,
+    "notdef_outline": true,
+    "recalc_bounds": true,
+    "recalc_timestamp": false,
+    "recalc_max_context": true,
+    "prune_unicode_ranges": true,
+    "prune_codepage_ranges": true,
+    "drop_tables": ["DSIG"],
+    "hinting": true,
+    "legacy_kern": false,
+    "retain_gids": false,
+    "desubroutinize": false
+  },
+  "recalc_os2_ranges": true,
+  "prune_meta_scripts": ["Grek", "Cyrl"],
+  "static_legacy_kern_max_pairs": 10920
+}
