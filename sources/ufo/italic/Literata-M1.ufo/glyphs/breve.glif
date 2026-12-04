@@ -2,23 +2,23 @@
 <glyph name="breve" format="2">
   <advance height="1485" width="495"/>
   <unicode hex="02D8"/>
-  <anchor x="266" y="550" name="_top"/>
+  <anchor x="298" y="550" name="_top"/>
   <outline>
     <contour>
-      <point x="266" y="593" type="curve" smooth="yes"/>
-      <point x="369" y="593"/>
-      <point x="424" y="688"/>
-      <point x="431" y="769" type="curve"/>
-      <point x="387" y="779" type="line"/>
-      <point x="371" y="717"/>
-      <point x="335" y="677"/>
-      <point x="270" y="677" type="curve" smooth="yes"/>
-      <point x="206" y="677"/>
-      <point x="183" y="711"/>
-      <point x="165" y="780" type="curve"/>
-      <point x="118" y="768" type="line"/>
-      <point x="126" y="676"/>
-      <point x="165" y="593"/>
+      <point x="303" y="593" type="curve" smooth="yes"/>
+      <point x="406" y="593"/>
+      <point x="471" y="688"/>
+      <point x="488" y="769" type="curve"/>
+      <point x="445" y="779" type="line"/>
+      <point x="421" y="717"/>
+      <point x="381" y="677"/>
+      <point x="316" y="677" type="curve" smooth="yes"/>
+      <point x="252" y="677"/>
+      <point x="233" y="711"/>
+      <point x="223" y="780" type="curve"/>
+      <point x="175" y="768" type="line"/>
+      <point x="172" y="676"/>
+      <point x="202" y="593"/>
     </contour>
   </outline>
   <lib>

@@ -2,8 +2,8 @@
 <glyph name="Es-cy" format="2">
   <advance height="1485" width="614"/>
   <unicode hex="0421"/>
-  <anchor x="340" y="-30" name="bottom"/>
-  <anchor x="372" y="730" name="top"/>
+  <anchor x="308" y="-30" name="bottom"/>
+  <anchor x="424" y="730" name="top"/>
   <outline>
     <component base="C"/>
   </outline>

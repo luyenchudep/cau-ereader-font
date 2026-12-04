@@ -2,29 +2,29 @@
 <glyph name="hungarumlaut" format="2">
   <advance height="1485" width="510"/>
   <unicode hex="02DD"/>
-  <anchor x="266" y="550" name="_top"/>
+  <anchor x="298" y="550" name="_top"/>
   <outline>
     <contour>
-      <point x="451" y="779" type="curve" smooth="yes"/>
-      <point x="331" y="598" type="line"/>
-      <point x="342" y="587" type="line"/>
-      <point x="574" y="706" type="line"/>
-      <point x="582" y="772"/>
-      <point x="553" y="818"/>
-      <point x="510" y="818" type="curve" smooth="yes"/>
-      <point x="488" y="818"/>
-      <point x="465" y="801"/>
+      <point x="507" y="779" type="curve" smooth="yes"/>
+      <point x="367" y="598" type="line"/>
+      <point x="378" y="587" type="line"/>
+      <point x="622" y="706" type="line"/>
+      <point x="638" y="772"/>
+      <point x="613" y="818"/>
+      <point x="570" y="818" type="curve" smooth="yes"/>
+      <point x="548" y="818"/>
+      <point x="523" y="801"/>
     </contour>
     <contour>
-      <point x="220" y="788" type="curve" smooth="yes"/>
-      <point x="130" y="598" type="line"/>
-      <point x="140" y="587" type="line"/>
-      <point x="353" y="730" type="line"/>
-      <point x="359" y="794"/>
-      <point x="327" y="832"/>
-      <point x="284" y="832" type="curve" smooth="yes"/>
-      <point x="250" y="832"/>
-      <point x="232" y="814"/>
+      <point x="277" y="788" type="curve" smooth="yes"/>
+      <point x="166" y="598" type="line"/>
+      <point x="176" y="587" type="line"/>
+      <point x="403" y="730" type="line"/>
+      <point x="416" y="794"/>
+      <point x="389" y="832"/>
+      <point x="346" y="832" type="curve" smooth="yes"/>
+      <point x="312" y="832"/>
+      <point x="292" y="814"/>
     </contour>
   </outline>
   <lib>

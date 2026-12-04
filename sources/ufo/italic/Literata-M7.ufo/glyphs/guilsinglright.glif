@@ -4,21 +4,21 @@
   <unicode hex="203A"/>
   <outline>
     <contour>
-      <point x="71" y="85" type="curve"/>
-      <point x="123" y="45" type="line"/>
-      <point x="171" y="92"/>
-      <point x="260" y="151"/>
-      <point x="378" y="198" type="curve"/>
-      <point x="393" y="295" type="line"/>
-      <point x="312" y="337"/>
-      <point x="209" y="404"/>
-      <point x="126" y="488" type="curve"/>
-      <point x="72" y="450" type="line"/>
-      <point x="108" y="354"/>
-      <point x="164" y="302"/>
+      <point x="52" y="85" type="curve"/>
+      <point x="100" y="45" type="line"/>
+      <point x="153" y="92"/>
+      <point x="248" y="151"/>
+      <point x="371" y="198" type="curve"/>
+      <point x="396" y="295" type="line"/>
+      <point x="320" y="337"/>
+      <point x="224" y="404"/>
+      <point x="149" y="488" type="curve"/>
+      <point x="91" y="450" type="line"/>
+      <point x="117" y="354"/>
+      <point x="168" y="302"/>
       <point x="201" y="260" type="curve"/>
-      <point x="164" y="215"/>
-      <point x="99" y="145"/>
+      <point x="159" y="215"/>
+      <point x="87" y="145"/>
     </contour>
   </outline>
   <lib>

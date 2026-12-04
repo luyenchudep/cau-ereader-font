@@ -2,30 +2,30 @@
 <glyph name="N" format="2">
   <advance height="1485" width="684"/>
   <unicode hex="004E"/>
-  <anchor x="332" y="-30" name="bottom"/>
-  <anchor x="370" y="730" name="top"/>
+  <anchor x="301" y="-30" name="bottom"/>
+  <anchor x="422" y="730" name="top"/>
   <outline>
     <contour>
-      <point x="543" y="77" type="line"/>
-      <point x="207" y="730" type="line"/>
-      <point x="80" y="730" type="line"/>
-      <point x="79" y="718" type="line"/>
-      <point x="164" y="707" type="line"/>
-      <point x="137" y="23" type="line"/>
-      <point x="52" y="10" type="line"/>
-      <point x="51" y="0" type="line"/>
-      <point x="252" y="0" type="line"/>
-      <point x="253" y="10" type="line"/>
-      <point x="156" y="22" type="line"/>
-      <point x="181" y="681" type="line"/>
-      <point x="535" y="-9" type="line"/>
-      <point x="558" y="0" type="line"/>
-      <point x="586" y="707" type="line"/>
-      <point x="671" y="720" type="line"/>
-      <point x="671" y="730" type="line"/>
-      <point x="483" y="730" type="line"/>
-      <point x="482" y="720" type="line"/>
-      <point x="567" y="707" type="line"/>
+      <point x="524" y="77" type="line"/>
+      <point x="259" y="730" type="line"/>
+      <point x="132" y="730" type="line"/>
+      <point x="129" y="718" type="line"/>
+      <point x="213" y="707" type="line"/>
+      <point x="112" y="23" type="line"/>
+      <point x="25" y="10" type="line"/>
+      <point x="23" y="0" type="line"/>
+      <point x="224" y="0" type="line"/>
+      <point x="226" y="10" type="line"/>
+      <point x="131" y="22" type="line"/>
+      <point x="227" y="681" type="line"/>
+      <point x="507" y="-9" type="line"/>
+      <point x="530" y="0" type="line"/>
+      <point x="635" y="707" type="line"/>
+      <point x="721" y="720" type="line"/>
+      <point x="723" y="730" type="line"/>
+      <point x="535" y="730" type="line"/>
+      <point x="532" y="720" type="line"/>
+      <point x="616" y="707" type="line"/>
     </contour>
   </outline>
   <lib>

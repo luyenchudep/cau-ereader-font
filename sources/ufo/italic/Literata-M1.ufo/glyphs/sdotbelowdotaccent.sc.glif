@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="sdotbelowdotaccent.sc" format="2">
   <advance height="1485" width="489"/>
-  <anchor x="230" y="-30" name="bottom"/>
-  <anchor x="263" y="583" name="top"/>
+  <anchor x="198" y="-30" name="bottom"/>
+  <anchor x="299" y="583" name="top"/>
   <outline>
     <component base="s.sc"/>
     <component base="dotbelowcomb" xOffset="240"/>
-    <component base="dotaccentcomb" xOffset="248" yOffset="33"/>
+    <component base="dotaccentcomb" xOffset="252" yOffset="33"/>
   </outline>
   <lib>
     <dict>

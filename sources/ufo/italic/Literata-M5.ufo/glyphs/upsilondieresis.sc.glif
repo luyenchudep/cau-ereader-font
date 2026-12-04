@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="upsilondieresis.sc" format="2">
   <advance height="1485" width="487"/>
-  <anchor x="250" y="-31" name="bottom"/>
-  <anchor x="280" y="583" name="top"/>
+  <anchor x="219" y="-31" name="bottom"/>
+  <anchor x="316" y="583" name="top"/>
   <outline>
     <component base="ydieresis.sc"/>
   </outline>

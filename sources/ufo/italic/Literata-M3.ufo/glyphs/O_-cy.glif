@@ -2,8 +2,8 @@
 <glyph name="O-cy" format="2">
   <advance height="1485" width="693"/>
   <unicode hex="041E"/>
-  <anchor x="344" y="-30" name="bottom"/>
-  <anchor x="372" y="730" name="top"/>
+  <anchor x="313" y="-30" name="bottom"/>
+  <anchor x="425" y="730" name="top"/>
   <outline>
     <component base="O"/>
   </outline>

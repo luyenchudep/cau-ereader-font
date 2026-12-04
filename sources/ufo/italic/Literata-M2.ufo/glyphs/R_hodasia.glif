@@ -2,7 +2,7 @@
 <glyph name="Rhodasia" format="2">
   <advance height="1485" width="591"/>
   <unicode hex="1FEC"/>
-  <anchor x="15" y="730" name="topleft"/>
+  <anchor x="67" y="730" name="topleft"/>
   <outline>
     <component base="Rho"/>
     <component base="dasia.case" xOffset="-339"/>

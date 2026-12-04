@@ -2,12 +2,12 @@
 <glyph name="ecircumflexacute" format="2">
   <advance height="1485" width="615"/>
   <unicode hex="1EBF"/>
-  <anchor x="307" y="-31" name="bottom"/>
-  <anchor x="338" y="945" name="top"/>
+  <anchor x="276" y="-31" name="bottom"/>
+  <anchor x="399" y="945" name="top"/>
   <outline>
     <component base="e"/>
-    <component base="circumflex" xOffset="-62" yOffset="11"/>
-    <component base="acute.case" xOffset="226" yOffset="-45"/>
+    <component base="circumflex" xOffset="-48" yOffset="11"/>
+    <component base="acute.case" xOffset="232" yOffset="-45"/>
   </outline>
   <lib>
     <dict>

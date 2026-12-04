@@ -2,7 +2,7 @@
 <glyph name="circumflexcomb_hookabovecomb" format="2">
   <anchor x="0" y="550" name="_top"/>
   <outline>
-    <component base="circumflex" xOffset="-323"/>
-    <component base="hook.case" xOffset="-158" yOffset="-143"/>
+    <component base="circumflex" xOffset="-362"/>
+    <component base="hook.case" xOffset="-214" yOffset="-143"/>
   </outline>
 </glyph>

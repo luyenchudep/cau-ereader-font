@@ -1,22 +1,22 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="i.sc" format="2">
   <advance height="1485" width="398"/>
-  <anchor x="183" y="-30" name="bottom"/>
-  <anchor x="205" y="583" name="top"/>
+  <anchor x="151" y="-30" name="bottom"/>
+  <anchor x="240" y="583" name="top"/>
   <outline>
     <contour>
-      <point x="100" y="552" type="line"/>
-      <point x="78" y="23" type="line"/>
-      <point x="12" y="16" type="line"/>
-      <point x="11" y="0" type="line"/>
-      <point x="368" y="0" type="line"/>
-      <point x="369" y="16" type="line"/>
-      <point x="297" y="24" type="line"/>
-      <point x="318" y="552" type="line"/>
-      <point x="379" y="561" type="line"/>
-      <point x="382" y="578" type="line"/>
-      <point x="34" y="578" type="line"/>
-      <point x="31" y="561" type="line"/>
+      <point x="132" y="552" type="line"/>
+      <point x="53" y="23" type="line"/>
+      <point x="-15" y="16" type="line"/>
+      <point x="-17" y="0" type="line"/>
+      <point x="340" y="0" type="line"/>
+      <point x="342" y="16" type="line"/>
+      <point x="272" y="24" type="line"/>
+      <point x="350" y="552" type="line"/>
+      <point x="411" y="561" type="line"/>
+      <point x="416" y="578" type="line"/>
+      <point x="68" y="578" type="line"/>
+      <point x="63" y="561" type="line"/>
     </contour>
   </outline>
   <lib>

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Ereversed_acutecomb-cy" format="2">
   <advance height="1485" width="694"/>
-  <anchor x="354" y="730" name="top"/>
+  <anchor x="406" y="730" name="top"/>
   <outline>
     <component base="Ereversed-cy"/>
     <component base="acute.case" xOffset="79"/>

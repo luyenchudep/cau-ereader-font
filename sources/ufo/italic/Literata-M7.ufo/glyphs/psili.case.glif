@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="psili.case" format="2">
   <advance height="1485" width="481"/>
-  <anchor x="342" y="700" name="_topleft"/>
+  <anchor x="387" y="700" name="_topleft"/>
   <outline>
-    <component base="psili" xOffset="-4" yOffset="-116"/>
+    <component base="psili" xOffset="-16" yOffset="-116"/>
   </outline>
   <lib>
     <dict>

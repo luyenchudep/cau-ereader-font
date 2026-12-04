@@ -2,11 +2,11 @@
 <glyph name="lcaron" format="2">
   <advance height="1485" width="500"/>
   <unicode hex="013E"/>
-  <anchor x="177" y="-30" name="bottom"/>
-  <anchor x="151" y="760" name="top"/>
+  <anchor x="145" y="-30" name="bottom"/>
+  <anchor x="205" y="760" name="top"/>
   <outline>
     <component base="l"/>
-    <component base="caron.alt" xOffset="151" yOffset="-41"/>
+    <component base="caron.alt" xOffset="147" yOffset="-41"/>
   </outline>
   <lib>
     <dict>

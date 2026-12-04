@@ -2,8 +2,8 @@
 <glyph name="Gdotaccent" format="2">
   <advance height="1485" width="642"/>
   <unicode hex="0120"/>
-  <anchor x="357" y="-30" name="bottom"/>
-  <anchor x="379" y="730" name="top"/>
+  <anchor x="325" y="-30" name="bottom"/>
+  <anchor x="432" y="730" name="top"/>
   <outline>
     <component base="G"/>
     <component base="dotaccent.case" xOffset="104"/>

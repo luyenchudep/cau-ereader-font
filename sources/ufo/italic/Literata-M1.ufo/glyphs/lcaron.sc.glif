@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="lcaron.sc" format="2">
   <advance height="1485" width="1033"/>
-  <anchor x="272" y="-30" name="bottom"/>
-  <anchor x="196" y="583" name="top"/>
+  <anchor x="240" y="-30" name="bottom"/>
+  <anchor x="232" y="583" name="top"/>
   <outline>
     <component base="l.sc"/>
     <component base="caron.alt" xOffset="543"/>

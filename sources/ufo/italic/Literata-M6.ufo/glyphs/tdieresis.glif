@@ -2,11 +2,11 @@
 <glyph name="tdieresis" format="2">
   <advance height="1485" width="437"/>
   <unicode hex="1E97"/>
-  <anchor x="237" y="-30" name="bottom"/>
-  <anchor x="226" y="650" name="top"/>
+  <anchor x="205" y="-30" name="bottom"/>
+  <anchor x="268" y="650" name="top"/>
   <outline>
     <component base="t"/>
-    <component base="dieresis" xOffset="-40" yOffset="100"/>
+    <component base="dieresis" xOffset="-29" yOffset="100"/>
   </outline>
   <lib>
     <dict>

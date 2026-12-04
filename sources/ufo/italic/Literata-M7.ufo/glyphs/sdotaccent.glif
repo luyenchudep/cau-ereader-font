@@ -2,11 +2,11 @@
 <glyph name="sdotaccent" format="2">
   <advance height="1485" width="594"/>
   <unicode hex="1E61"/>
-  <anchor x="275" y="-31" name="bottom"/>
-  <anchor x="306" y="561" name="top"/>
+  <anchor x="244" y="-31" name="bottom"/>
+  <anchor x="337" y="561" name="top"/>
   <outline>
     <component base="s"/>
-    <component base="dotaccent" xOffset="38" yOffset="11"/>
+    <component base="dotaccent" xOffset="39" yOffset="11"/>
   </outline>
   <lib>
     <dict>

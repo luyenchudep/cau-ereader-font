@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="abrevegrave.sc" format="2">
   <advance height="1485" width="618"/>
-  <anchor x="294" y="-30" name="bottom"/>
-  <anchor x="340" y="978" name="top"/>
+  <anchor x="262" y="-30" name="bottom"/>
+  <anchor x="402" y="973" name="top"/>
   <outline>
     <component base="a.sc"/>
-    <component base="brevecomb" xOffset="326" yOffset="33"/>
-    <component base="grave.case" xOffset="43" yOffset="23"/>
+    <component base="brevecomb" xOffset="330" yOffset="33"/>
+    <component base="grave.case" xOffset="55" yOffset="18"/>
   </outline>
   <lib>
     <dict>

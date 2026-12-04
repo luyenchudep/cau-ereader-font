@@ -2,7 +2,7 @@
 <glyph name="bullet.case" format="2">
   <advance height="1485" width="414"/>
   <outline>
-    <component base="bullet" xOffset="3" yOffset="69"/>
+    <component base="bullet" xOffset="11" yOffset="69"/>
   </outline>
   <lib>
     <dict>

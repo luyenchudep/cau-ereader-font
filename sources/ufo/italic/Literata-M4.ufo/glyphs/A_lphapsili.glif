@@ -2,9 +2,9 @@
 <glyph name="Alphapsili" format="2">
   <advance height="1485" width="786"/>
   <unicode hex="1F08"/>
-  <anchor x="423" y="730" name="top"/>
-  <anchor x="805" y="217" name="side"/>
-  <anchor x="224" y="700" name="topleft"/>
+  <anchor x="473" y="730" name="top"/>
+  <anchor x="801" y="217" name="side"/>
+  <anchor x="270" y="700" name="topleft"/>
   <outline>
     <component base="Alpha" xOffset="12"/>
     <component base="psili.case" xOffset="-118"/>

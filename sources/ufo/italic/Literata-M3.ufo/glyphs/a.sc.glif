@@ -1,32 +1,32 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="a.sc" format="2">
   <advance height="1485" width="578"/>
-  <anchor x="279" y="-30" name="bottom"/>
-  <anchor x="312" y="583" name="top"/>
+  <anchor x="248" y="-30" name="bottom"/>
+  <anchor x="348" y="583" name="top"/>
   <outline>
     <contour>
-      <point x="332" y="555" type="line"/>
-      <point x="283" y="551" type="line"/>
-      <point x="88" y="39" type="line"/>
-      <point x="21" y="30" type="line"/>
-      <point x="17" y="0" type="line"/>
-      <point x="202" y="0" type="line"/>
-      <point x="206" y="30" type="line"/>
-      <point x="129" y="39" type="line"/>
-      <point x="186" y="187" type="line"/>
-      <point x="396" y="187" type="line"/>
-      <point x="441" y="39" type="line"/>
-      <point x="371" y="30" type="line"/>
-      <point x="366" y="0" type="line"/>
-      <point x="561" y="0" type="line"/>
-      <point x="565" y="30" type="line"/>
-      <point x="494" y="39" type="line"/>
+      <point x="365" y="555" type="line"/>
+      <point x="316" y="551" type="line"/>
+      <point x="64" y="39" type="line"/>
+      <point x="-3" y="30" type="line"/>
+      <point x="-11" y="0" type="line"/>
+      <point x="174" y="0" type="line"/>
+      <point x="182" y="30" type="line"/>
+      <point x="105" y="39" type="line"/>
+      <point x="179" y="187" type="line"/>
+      <point x="389" y="187" type="line"/>
+      <point x="417" y="39" type="line"/>
+      <point x="347" y="30" type="line"/>
+      <point x="338" y="0" type="line"/>
+      <point x="533" y="0" type="line"/>
+      <point x="541" y="30" type="line"/>
+      <point x="470" y="39" type="line"/>
     </contour>
     <contour>
-      <point x="198" y="222" type="line"/>
-      <point x="301" y="498" type="line"/>
-      <point x="302" y="498" type="line"/>
-      <point x="386" y="222" type="line"/>
+      <point x="195" y="222" type="line"/>
+      <point x="328" y="498" type="line"/>
+      <point x="329" y="498" type="line"/>
+      <point x="383" y="222" type="line"/>
     </contour>
   </outline>
   <lib>

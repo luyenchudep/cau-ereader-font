@@ -2,8 +2,8 @@
 <glyph name="NJ" format="2">
   <advance height="1485" width="1258"/>
   <unicode hex="01CA"/>
-  <anchor x="383" y="-30" name="bottom"/>
-  <anchor x="1050" y="730" name="top"/>
+  <anchor x="353" y="-30" name="bottom"/>
+  <anchor x="1100" y="730" name="top"/>
   <outline>
     <component base="N"/>
     <component base="J" xOffset="795"/>

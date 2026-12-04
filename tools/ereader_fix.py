@@ -666,6 +666,12 @@ def build_family(
                 "descent": family.descent,
                 "usWinAscent": win_ascent,
                 "usWinDescent": win_descent,
+                "italicAngle": float(tt["post"].italicAngle),
+                "caret": (
+                    int(tt["hhea"].caretSlopeRise),
+                    int(tt["hhea"].caretSlopeRun),
+                    int(tt["hhea"].caretOffset),
+                ),
                 "kern_total": total_kern,
                 "kern_kept": kept_kern,
                 "cpsp_removed": (rm_feats, rm_lookups),
@@ -712,8 +718,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     )
     parser.add_argument(
         "--version",
-        default="0.300",
-        help="Font version string (default: 0.300)",
+        default="0.400",
+        help="Font version string (default: 0.400)",
     )
     args = parser.parse_args(argv)
     if hasattr(sys.stdout, "reconfigure"):
@@ -739,8 +745,10 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
 
     print(f"Built Cau static e-reader fonts (Version {args.version}):")
     for r in all_results:
+        cr, cu, co = r["caret"]
         print(
             f"  {r['path']} | opsz={r['opsz']} wght={int(r['wght'])} (usW={r['usWeightClass']}) | "
+            f"ital={r['italicAngle']:.1f} caret={cr}/{cu}/{co} | "
             f"typo={r['ascent']}/{r['descent']} win={r['usWinAscent']}/{r['usWinDescent']} | "
             f"kern={r['kern_kept']}/{r['kern_total']} | cpsp_rm={r['cpsp_removed']} | "
             f"PANOSE={list(r['panose'])} | prep={r['has_prep']}"

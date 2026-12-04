@@ -2,9 +2,9 @@
 <glyph name="Iotadasia" format="2">
   <advance height="1485" width="431"/>
   <unicode hex="1F39"/>
-  <anchor x="201" y="-30" name="bottom"/>
-  <anchor x="234" y="730" name="top"/>
-  <anchor x="15" y="730" name="topleft"/>
+  <anchor x="169" y="-30" name="bottom"/>
+  <anchor x="284" y="730" name="top"/>
+  <anchor x="65" y="730" name="topleft"/>
   <outline>
     <component base="Iota"/>
     <component base="dasia.case" xOffset="-336"/>

@@ -2,8 +2,8 @@
 <glyph name="lcommaaccent" format="2">
   <advance height="1485" width="358"/>
   <unicode hex="013C"/>
-  <anchor x="177" y="-30" name="bottom"/>
-  <anchor x="151" y="760" name="top"/>
+  <anchor x="145" y="-30" name="bottom"/>
+  <anchor x="205" y="760" name="top"/>
   <outline>
     <component base="l"/>
     <component base="commaaccentcomb" xOffset="187"/>

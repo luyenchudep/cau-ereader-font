@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="yeru_acutecomb-cy.sc" format="2">
   <advance height="1485" width="703"/>
-  <anchor x="401" y="587" name="top"/>
+  <anchor x="437" y="587" name="top"/>
   <outline>
     <component base="yeru-cy.sc"/>
-    <component base="acute" xOffset="131" yOffset="37"/>
+    <component base="acute" xOffset="135" yOffset="37"/>
   </outline>
   <lib>
     <dict>

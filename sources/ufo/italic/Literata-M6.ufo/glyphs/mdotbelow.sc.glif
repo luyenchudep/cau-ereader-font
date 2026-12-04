@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="mdotbelow.sc" format="2">
   <advance height="1485" width="915"/>
-  <anchor x="413" y="-30" name="bottom"/>
+  <anchor x="381" y="-30" name="bottom"/>
   <outline>
     <component base="m.sc"/>
     <component base="dotbelowcomb" xOffset="423"/>

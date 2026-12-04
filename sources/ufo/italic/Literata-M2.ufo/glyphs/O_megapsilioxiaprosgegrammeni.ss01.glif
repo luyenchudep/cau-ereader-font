@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Omegapsilioxiaprosgegrammeni.ss01" format="2">
   <advance height="1485" width="1308"/>
-  <anchor x="629" y="-45" name="bottom"/>
-  <anchor x="1017" y="217" name="side"/>
-  <anchor x="318" y="730" name="topleft"/>
+  <anchor x="596" y="-45" name="bottom"/>
+  <anchor x="1013" y="217" name="side"/>
+  <anchor x="370" y="730" name="topleft"/>
   <outline>
     <component base="Omega" xOffset="268"/>
     <component base="psilioxia.case" xOffset="-160"/>

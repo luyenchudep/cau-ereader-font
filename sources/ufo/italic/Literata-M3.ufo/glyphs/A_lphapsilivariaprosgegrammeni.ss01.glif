@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Alphapsilivariaprosgegrammeni.ss01" format="2">
   <advance height="1485" width="1102"/>
-  <anchor x="509" y="730" name="top"/>
-  <anchor x="835" y="217" name="side"/>
-  <anchor x="360" y="700" name="topleft"/>
+  <anchor x="562" y="730" name="top"/>
+  <anchor x="831" y="217" name="side"/>
+  <anchor x="409" y="700" name="topleft"/>
   <outline>
     <component base="Alpha" xOffset="148"/>
     <component base="psilivaria.case" xOffset="-165"/>

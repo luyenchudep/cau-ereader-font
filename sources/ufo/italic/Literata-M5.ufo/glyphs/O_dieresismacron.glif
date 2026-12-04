@@ -2,12 +2,12 @@
 <glyph name="Odieresismacron" format="2">
   <advance height="1485" width="675"/>
   <unicode hex="022A"/>
-  <anchor x="341" y="-30" name="bottom"/>
-  <anchor x="359" y="730" name="top"/>
+  <anchor x="310" y="-30" name="bottom"/>
+  <anchor x="411" y="730" name="top"/>
   <outline>
     <component base="O"/>
     <component base="dieresis.case" xOffset="84"/>
-    <component base="macron.case" xOffset="82" yOffset="140"/>
+    <component base="macron.case" xOffset="97" yOffset="140"/>
   </outline>
   <lib>
     <dict>

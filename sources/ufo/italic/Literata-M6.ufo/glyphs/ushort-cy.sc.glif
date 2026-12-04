@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ushort-cy.sc" format="2">
   <advance height="1485" width="649"/>
-  <anchor x="400" y="587" name="top"/>
+  <anchor x="436" y="587" name="top"/>
   <outline>
     <component base="u-cy.sc"/>
-    <component base="brevecomb-cy" xOffset="390" yOffset="37"/>
+    <component base="brevecomb-cy" xOffset="394" yOffset="37"/>
   </outline>
   <lib>
     <dict>

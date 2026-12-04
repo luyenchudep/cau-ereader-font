@@ -2,11 +2,11 @@
 <glyph name="Ecircumflextilde" format="2">
   <advance height="1485" width="583"/>
   <unicode hex="1EC4"/>
-  <anchor x="312" y="-30" name="bottom"/>
-  <anchor x="328" y="1053" name="top"/>
+  <anchor x="280" y="-30" name="bottom"/>
+  <anchor x="395" y="1054" name="top"/>
   <outline>
     <component base="E"/>
-    <component base="tilde.case.stack" xOffset="53" yOffset="143"/>
+    <component base="tilde.case.stack" xOffset="64" yOffset="144"/>
     <component base="circumflex.case" xOffset="47" yOffset="-9"/>
   </outline>
   <lib>

@@ -2,7 +2,7 @@
 <glyph name="iotaperispomeni" format="2">
   <advance height="1485" width="266"/>
   <unicode hex="1FD6"/>
-  <anchor x="109" y="550" name="top"/>
+  <anchor x="142" y="550" name="top"/>
   <outline>
     <component base="iota"/>
     <component base="perispomeni" xOffset="-159"/>

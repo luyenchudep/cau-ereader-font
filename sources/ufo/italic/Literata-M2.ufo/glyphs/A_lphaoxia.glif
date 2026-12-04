@@ -2,9 +2,9 @@
 <glyph name="Alphaoxia" format="2">
   <advance height="1485" width="686"/>
   <unicode hex="1FBB"/>
-  <anchor x="376" y="730" name="top"/>
-  <anchor x="705" y="217" name="side"/>
-  <anchor x="207" y="730" name="topleft"/>
+  <anchor x="428" y="730" name="top"/>
+  <anchor x="701" y="217" name="side"/>
+  <anchor x="259" y="730" name="topleft"/>
   <outline>
     <component base="Alpha" xOffset="-5"/>
     <component base="oxia.case" xOffset="-156"/>

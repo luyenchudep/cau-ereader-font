@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ecircumflexgrave.sc" format="2">
   <advance height="1485" width="575"/>
-  <anchor x="313" y="-30" name="bottom"/>
-  <anchor x="328" y="959" name="top"/>
+  <anchor x="281" y="-30" name="bottom"/>
+  <anchor x="368" y="959" name="top"/>
   <outline>
     <component base="e.sc"/>
     <component base="circumflexcomb" xOffset="220" yOffset="33"/>
-    <component base="grave.case" xOffset="238" yOffset="-70"/>
+    <component base="grave.case" xOffset="225" yOffset="-70"/>
   </outline>
   <lib>
     <dict>

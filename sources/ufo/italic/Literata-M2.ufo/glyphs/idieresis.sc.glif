@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="idieresis.sc" format="2">
   <advance height="1485" width="311"/>
-  <anchor x="154" y="-30" name="bottom"/>
-  <anchor x="177" y="583" name="top"/>
+  <anchor x="122" y="-30" name="bottom"/>
+  <anchor x="213" y="583" name="top"/>
   <outline>
     <component base="i.sc"/>
-    <component base="dieresiscomb" xOffset="167" yOffset="33"/>
+    <component base="dieresiscomb" xOffset="171" yOffset="33"/>
   </outline>
   <lib>
     <dict>

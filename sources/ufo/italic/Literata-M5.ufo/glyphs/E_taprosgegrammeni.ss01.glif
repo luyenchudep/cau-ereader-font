@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Etaprosgegrammeni.ss01" format="2">
   <advance height="1485" width="987"/>
-  <anchor x="358" y="-30" name="bottom"/>
-  <anchor x="387" y="730" name="top"/>
-  <anchor x="708" y="217" name="side"/>
-  <anchor x="14" y="730" name="topleft"/>
+  <anchor x="327" y="-30" name="bottom"/>
+  <anchor x="439" y="730" name="top"/>
+  <anchor x="704" y="217" name="side"/>
+  <anchor x="66" y="730" name="topleft"/>
   <outline>
     <component base="Eta"/>
     <component base="prosgegrammeni" xOffset="709"/>

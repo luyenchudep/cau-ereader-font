@@ -2,7 +2,7 @@
 <glyph name="uhorngrave" format="2">
   <advance height="1485" width="850"/>
   <unicode hex="1EEB"/>
-  <anchor x="347" y="550" name="top"/>
+  <anchor x="379" y="550" name="top"/>
   <outline>
     <component base="uhorn"/>
     <component base="grave" xOffset="79"/>

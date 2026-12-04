@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="adblgrave.sc" format="2">
   <advance height="1485" width="749"/>
-  <anchor x="315" y="-30" name="bottom"/>
-  <anchor x="392" y="583" name="top"/>
+  <anchor x="284" y="-30" name="bottom"/>
+  <anchor x="424" y="583" name="top"/>
   <outline>
     <component base="a.sc"/>
-    <component base="dblgravecomb" xOffset="382" yOffset="33"/>
+    <component base="dblgravecomb" xOffset="386" yOffset="33"/>
   </outline>
   <lib>
     <dict>

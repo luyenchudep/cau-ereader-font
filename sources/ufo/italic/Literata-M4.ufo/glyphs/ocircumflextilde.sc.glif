@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ocircumflextilde.sc" format="2">
   <advance height="1485" width="717"/>
-  <anchor x="350" y="-30" name="bottom"/>
-  <anchor x="382" y="1042" name="top"/>
+  <anchor x="320" y="-30" name="bottom"/>
+  <anchor x="437" y="1043" name="top"/>
   <outline>
     <component base="o.sc"/>
-    <component base="circumflexcomb" xOffset="361" yOffset="33"/>
-    <component base="tilde.case.stack" xOffset="103" yOffset="111"/>
+    <component base="circumflexcomb" xOffset="364" yOffset="33"/>
+    <component base="tilde.case.stack" xOffset="110" yOffset="112"/>
   </outline>
   <lib>
     <dict>

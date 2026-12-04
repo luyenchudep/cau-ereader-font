@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="gdotaccent.sc" format="2">
   <advance height="1485" width="687"/>
-  <anchor x="347" y="-30" name="bottom"/>
-  <anchor x="374" y="583" name="top"/>
+  <anchor x="317" y="-30" name="bottom"/>
+  <anchor x="408" y="583" name="top"/>
   <outline>
     <component base="g.sc"/>
-    <component base="dotaccentcomb" xOffset="364" yOffset="33"/>
+    <component base="dotaccentcomb" xOffset="368" yOffset="33"/>
   </outline>
   <lib>
     <dict>

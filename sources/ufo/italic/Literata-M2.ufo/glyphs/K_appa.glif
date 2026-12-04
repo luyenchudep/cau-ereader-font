@@ -2,8 +2,8 @@
 <glyph name="Kappa" format="2">
   <advance height="1485" width="682"/>
   <unicode hex="039A"/>
-  <anchor x="356" y="-30" name="bottom"/>
-  <anchor x="394" y="730" name="top"/>
+  <anchor x="324" y="-30" name="bottom"/>
+  <anchor x="446" y="730" name="top"/>
   <outline>
     <component base="K"/>
   </outline>

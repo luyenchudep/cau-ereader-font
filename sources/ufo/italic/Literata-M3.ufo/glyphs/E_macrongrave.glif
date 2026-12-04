@@ -2,12 +2,12 @@
 <glyph name="Emacrongrave" format="2">
   <advance height="1485" width="569"/>
   <unicode hex="1E14"/>
-  <anchor x="285" y="-30" name="bottom"/>
-  <anchor x="315" y="730" name="top"/>
+  <anchor x="254" y="-30" name="bottom"/>
+  <anchor x="368" y="730" name="top"/>
   <outline>
     <component base="E"/>
     <component base="macron.case" xOffset="40"/>
-    <component base="grave.case" xOffset="71" yOffset="177"/>
+    <component base="grave.case" xOffset="91" yOffset="177"/>
   </outline>
   <lib>
     <dict>

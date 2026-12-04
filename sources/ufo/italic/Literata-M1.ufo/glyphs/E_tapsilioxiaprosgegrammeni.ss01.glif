@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Etapsilioxiaprosgegrammeni.ss01" format="2">
   <advance height="1485" width="1501"/>
-  <anchor x="782" y="-30" name="bottom"/>
-  <anchor x="807" y="730" name="top"/>
-  <anchor x="1186" y="217" name="side"/>
-  <anchor x="369" y="700" name="topleft"/>
+  <anchor x="750" y="-30" name="bottom"/>
+  <anchor x="859" y="730" name="top"/>
+  <anchor x="1181" y="217" name="side"/>
+  <anchor x="418" y="700" name="topleft"/>
   <outline>
     <component base="Eta" xOffset="355"/>
     <component base="psilioxia.case" xOffset="-176"/>

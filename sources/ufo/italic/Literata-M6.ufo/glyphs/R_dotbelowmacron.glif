@@ -2,8 +2,8 @@
 <glyph name="Rdotbelowmacron" format="2">
   <advance height="1485" width="829"/>
   <unicode hex="1E5C"/>
-  <anchor x="402" y="-30" name="bottom"/>
-  <anchor x="379" y="730" name="top"/>
+  <anchor x="370" y="-30" name="bottom"/>
+  <anchor x="429" y="730" name="top"/>
   <outline>
     <component base="R"/>
     <component base="macron.case" xOffset="104"/>

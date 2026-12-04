@@ -2,11 +2,11 @@
 <glyph name="lacute" format="2">
   <advance height="1485" width="254"/>
   <unicode hex="013A"/>
-  <anchor x="152" y="-30" name="bottom"/>
-  <anchor x="108" y="780" name="top"/>
+  <anchor x="121" y="-30" name="bottom"/>
+  <anchor x="165" y="780" name="top"/>
   <outline>
     <component base="l"/>
-    <component base="acute.case" xOffset="-165" yOffset="50"/>
+    <component base="acute.case" xOffset="-160" yOffset="50"/>
   </outline>
   <lib>
     <dict>

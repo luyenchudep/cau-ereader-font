@@ -2,7 +2,7 @@
 <glyph name="gcommaaccent" format="2">
   <advance height="1485" width="604"/>
   <unicode hex="0123"/>
-  <anchor x="309" y="550" name="top"/>
+  <anchor x="341" y="550" name="top"/>
   <outline>
     <component base="g"/>
     <component base="commaturnedabovecomb" xOffset="299"/>

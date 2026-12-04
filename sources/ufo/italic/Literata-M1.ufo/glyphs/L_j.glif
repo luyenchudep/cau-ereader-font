@@ -2,8 +2,8 @@
 <glyph name="Lj" format="2">
   <advance height="1485" width="961"/>
   <unicode hex="01C8"/>
-  <anchor x="341" y="-30" name="bottom"/>
-  <anchor x="233" y="730" name="top"/>
+  <anchor x="309" y="-30" name="bottom"/>
+  <anchor x="285" y="730" name="top"/>
   <outline>
     <component base="L"/>
     <component base="j" xOffset="628"/>

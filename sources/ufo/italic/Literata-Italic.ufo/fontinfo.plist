@@ -13,11 +13,17 @@
     <key>familyName</key>
     <string>Literata</string>
     <key>italicAngle</key>
-    <integer>-2</integer>
+    <real>-8.5</real>
     <key>openTypeHeadCreated</key>
     <string>2019/03/28 12:56:37</string>
     <key>openTypeHheaAscender</key>
     <integer>1177</integer>
+    <key>openTypeHheaCaretOffset</key>
+    <integer>0</integer>
+    <key>openTypeHheaCaretSlopeRise</key>
+    <integer>1000</integer>
+    <key>openTypeHheaCaretSlopeRun</key>
+    <integer>149</integer>
     <key>openTypeHheaDescender</key>
     <integer>-308</integer>
     <key>openTypeHheaLineGap</key>

@@ -2,8 +2,8 @@
 <glyph name="Ntilde" format="2">
   <advance height="1485" width="713"/>
   <unicode hex="00D1"/>
-  <anchor x="354" y="-30" name="bottom"/>
-  <anchor x="387" y="730" name="top"/>
+  <anchor x="322" y="-30" name="bottom"/>
+  <anchor x="439" y="730" name="top"/>
   <outline>
     <component base="N"/>
     <component base="tilde.case" xOffset="112"/>

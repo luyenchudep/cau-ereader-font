@@ -3,7 +3,7 @@
   <advance height="1485" width="599"/>
   <outline>
     <component base="oslash.sc"/>
-    <component base="acutecomb" xOffset="295" yOffset="33"/>
+    <component base="acutecomb" xOffset="299" yOffset="33"/>
   </outline>
   <lib>
     <dict>

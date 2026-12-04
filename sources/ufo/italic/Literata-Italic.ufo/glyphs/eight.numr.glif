@@ -2,7 +2,7 @@
 <glyph name="eight.numr" format="2">
   <advance height="1485" width="428"/>
   <outline>
-    <component base="eightsuperior" xOffset="-4" yOffset="-127"/>
+    <component base="eightsuperior" xOffset="-18" yOffset="-127"/>
   </outline>
   <lib>
     <dict>

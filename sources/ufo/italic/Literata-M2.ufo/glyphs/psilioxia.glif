@@ -2,7 +2,7 @@
 <glyph name="psilioxia" format="2">
   <advance height="1485" width="586"/>
   <unicode hex="1FCE"/>
-  <anchor x="297" y="550" name="_top"/>
+  <anchor x="329" y="550" name="_top"/>
   <outline>
     <component base="psili"/>
     <component base="oxia" xOffset="115" yOffset="-1"/>

@@ -2,9 +2,9 @@
 <glyph name="Epsilonpsilioxia" format="2">
   <advance height="1485" width="640"/>
   <unicode hex="1F1C"/>
-  <anchor x="322" y="-30" name="bottom"/>
-  <anchor x="346" y="730" name="top"/>
-  <anchor x="15" y="730" name="topleft"/>
+  <anchor x="290" y="-30" name="bottom"/>
+  <anchor x="396" y="730" name="top"/>
+  <anchor x="65" y="730" name="topleft"/>
   <outline>
     <component base="Epsilon"/>
     <component base="psilioxia.case" xOffset="-560"/>

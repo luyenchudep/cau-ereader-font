@@ -2,8 +2,8 @@
 <glyph name="napostrophe" format="2">
   <advance height="1485" width="722"/>
   <unicode hex="0149"/>
-  <anchor x="408" y="-30" name="bottom"/>
-  <anchor x="425" y="550" name="top"/>
+  <anchor x="376" y="-30" name="bottom"/>
+  <anchor x="458" y="550" name="top"/>
   <outline>
     <component base="n" xOffset="126"/>
     <component base="apostrophemod" xOffset="-64"/>

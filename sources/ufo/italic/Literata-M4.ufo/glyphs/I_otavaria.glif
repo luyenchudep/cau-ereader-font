@@ -2,9 +2,9 @@
 <glyph name="Iotavaria" format="2">
   <advance height="1485" width="445"/>
   <unicode hex="1FDA"/>
-  <anchor x="214" y="-30" name="bottom"/>
-  <anchor x="242" y="730" name="top"/>
-  <anchor x="15" y="700" name="topleft"/>
+  <anchor x="184" y="-30" name="bottom"/>
+  <anchor x="292" y="730" name="top"/>
+  <anchor x="61" y="700" name="topleft"/>
   <outline>
     <component base="Iota"/>
     <component base="varia.case" xOffset="-297"/>

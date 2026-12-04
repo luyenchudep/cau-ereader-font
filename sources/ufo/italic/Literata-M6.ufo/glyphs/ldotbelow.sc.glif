@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ldotbelow.sc" format="2">
   <advance height="1485" width="584"/>
-  <anchor x="311" y="-30" name="bottom"/>
-  <anchor x="218" y="583" name="top"/>
+  <anchor x="279" y="-30" name="bottom"/>
+  <anchor x="253" y="583" name="top"/>
   <outline>
     <component base="l.sc"/>
     <component base="dotbelowcomb" xOffset="321"/>

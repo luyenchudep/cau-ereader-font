@@ -2,9 +2,9 @@
 <glyph name="dieresisbelowcomb" format="2">
   <advance height="1485"/>
   <unicode hex="0324"/>
-  <anchor x="-9" y="-30" name="_bottom"/>
+  <anchor x="-41" y="-30" name="_bottom"/>
   <outline>
-    <component base="dieresis" xOffset="-289" yOffset="-810"/>
+    <component base="dieresis" xOffset="-378" yOffset="-810"/>
   </outline>
   <lib>
     <dict>

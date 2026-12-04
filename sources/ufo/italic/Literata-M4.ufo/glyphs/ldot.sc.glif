@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ldot.sc" format="2">
   <advance height="1485" width="618"/>
-  <anchor x="292" y="-30" name="bottom"/>
-  <anchor x="220" y="583" name="top"/>
+  <anchor x="262" y="-30" name="bottom"/>
+  <anchor x="254" y="583" name="top"/>
   <outline>
     <component base="l.sc"/>
-    <component base="dotaccentcomb" xScale="0.9665" yScale="0.9665" xOffset="495" yOffset="-316"/>
+    <component base="dotaccentcomb" xScale="0.9665" yScale="0.9665" xOffset="461" yOffset="-316"/>
   </outline>
   <lib>
     <dict>

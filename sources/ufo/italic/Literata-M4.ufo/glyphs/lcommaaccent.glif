@@ -2,11 +2,11 @@
 <glyph name="lcommaaccent" format="2">
   <advance height="1485" width="354"/>
   <unicode hex="013C"/>
-  <anchor x="183" y="-30" name="bottom"/>
-  <anchor x="150" y="780" name="top"/>
+  <anchor x="153" y="-30" name="bottom"/>
+  <anchor x="205" y="780" name="top"/>
   <outline>
     <component base="l"/>
-    <component base="commaaccentcomb" xOffset="177" yOffset="10"/>
+    <component base="commaaccentcomb" xOffset="178" yOffset="10"/>
   </outline>
   <lib>
     <dict>

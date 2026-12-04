@@ -4,10 +4,10 @@
   <unicode hex="2013"/>
   <outline>
     <contour>
-      <point x="26" y="235" type="line"/>
-      <point x="521" y="235" type="line"/>
-      <point x="524" y="323" type="line"/>
-      <point x="29" y="323" type="line"/>
+      <point x="23" y="235" type="line"/>
+      <point x="518" y="235" type="line"/>
+      <point x="531" y="323" type="line"/>
+      <point x="36" y="323" type="line"/>
     </contour>
   </outline>
   <lib>

@@ -2,7 +2,7 @@
 <glyph name="zero.numr" format="2">
   <advance height="1485" width="441"/>
   <outline>
-    <component base="zerosuperior" xOffset="-4" yOffset="-127"/>
+    <component base="zerosuperior" xOffset="-17" yOffset="-127"/>
   </outline>
   <lib>
     <dict>

@@ -2,11 +2,11 @@
 <glyph name="scarondotaccent" format="2">
   <advance height="1485" width="546.5"/>
   <unicode hex="1E67"/>
-  <anchor x="247" y="-30" name="bottom"/>
-  <anchor x="292" y="550" name="top"/>
+  <anchor x="215" y="-30" name="bottom"/>
+  <anchor x="324" y="550" name="top"/>
   <outline>
     <component base="s"/>
-    <component base="dotaccent.case" xOffset="21" yOffset="20"/>
+    <component base="dotaccent.case" xOffset="24" yOffset="20"/>
     <component base="caron" xOffset="26"/>
   </outline>
   <lib>

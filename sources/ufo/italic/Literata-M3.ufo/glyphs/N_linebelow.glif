@@ -2,8 +2,8 @@
 <glyph name="Nlinebelow" format="2">
   <advance height="1485" width="721"/>
   <unicode hex="1E48"/>
-  <anchor x="348" y="-30" name="bottom"/>
-  <anchor x="377" y="730" name="top"/>
+  <anchor x="317" y="-30" name="bottom"/>
+  <anchor x="430" y="730" name="top"/>
   <outline>
     <component base="N"/>
     <component base="macronbelowcomb" xOffset="358"/>

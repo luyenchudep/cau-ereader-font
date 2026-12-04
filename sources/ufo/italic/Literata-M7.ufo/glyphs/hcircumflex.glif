@@ -2,11 +2,11 @@
 <glyph name="hcircumflex" format="2">
   <advance height="1485" width="735"/>
   <unicode hex="0125"/>
-  <anchor x="362" y="-31" name="bottom"/>
-  <anchor x="161" y="796" name="top"/>
+  <anchor x="331" y="-31" name="bottom"/>
+  <anchor x="216" y="796" name="top"/>
   <outline>
     <component base="h"/>
-    <component base="circumflex.case" xOffset="-117" yOffset="49"/>
+    <component base="circumflex.case" xOffset="-112" yOffset="49"/>
   </outline>
   <lib>
     <dict>

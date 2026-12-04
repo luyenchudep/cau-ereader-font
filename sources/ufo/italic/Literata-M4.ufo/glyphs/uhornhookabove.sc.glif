@@ -3,7 +3,7 @@
   <advance height="1485" width="953"/>
   <outline>
     <component base="uhorn.sc"/>
-    <component base="hookabovecomb" xOffset="386" yOffset="33"/>
+    <component base="hookabovecomb" xOffset="390" yOffset="33"/>
   </outline>
   <lib>
     <dict>

@@ -2,7 +2,7 @@
 <glyph name="idotbelow" format="2">
   <advance height="1485" width="266"/>
   <unicode hex="1ECB"/>
-  <anchor x="152" y="-30" name="bottom"/>
+  <anchor x="121" y="-30" name="bottom"/>
   <outline>
     <component base="i"/>
     <component base="dotbelowcomb" xOffset="162"/>

@@ -2,10 +2,10 @@
 <glyph name="Acircumflextilde" format="2">
   <advance height="1485" width="668"/>
   <unicode hex="1EAA"/>
-  <anchor x="363" y="1011" name="top"/>
+  <anchor x="428" y="1012" name="top"/>
   <outline>
     <component base="A"/>
-    <component base="tilde.case.stack" xOffset="85" yOffset="123"/>
+    <component base="tilde.case.stack" xOffset="95" yOffset="124"/>
     <component base="circumflex.case" xOffset="86" yOffset="-25"/>
   </outline>
   <lib>

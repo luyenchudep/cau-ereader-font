@@ -2,8 +2,8 @@
 <glyph name="ugrave" format="2">
   <advance height="1485" width="675"/>
   <unicode hex="00F9"/>
-  <anchor x="336" y="-30" name="bottom"/>
-  <anchor x="325" y="550" name="top"/>
+  <anchor x="306" y="-30" name="bottom"/>
+  <anchor x="356" y="550" name="top"/>
   <outline>
     <component base="u"/>
     <component base="grave" xOffset="57"/>

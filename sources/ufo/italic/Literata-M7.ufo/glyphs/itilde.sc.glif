@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="itilde.sc" format="2">
   <advance height="1485" width="451"/>
-  <anchor x="215" y="-30" name="bottom"/>
-  <anchor x="238" y="583" name="top"/>
+  <anchor x="184" y="-30" name="bottom"/>
+  <anchor x="270" y="583" name="top"/>
   <outline>
     <component base="i.sc"/>
-    <component base="tildecomb" xOffset="228" yOffset="33"/>
+    <component base="tildecomb" xOffset="232" yOffset="33"/>
   </outline>
   <lib>
     <dict>

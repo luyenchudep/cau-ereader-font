@@ -2,10 +2,10 @@
 <glyph name="dialytikaperispomeni" format="2">
   <advance height="1485" width="484"/>
   <unicode hex="1FC1"/>
-  <anchor x="254" y="550" name="_top"/>
+  <anchor x="286" y="550" name="_top"/>
   <outline>
-    <component base="dieresis" xOffset="6" yOffset="-46"/>
-    <component base="perispomeni" xOffset="5" yOffset="110"/>
+    <component base="dieresis" xOffset="1" yOffset="-46"/>
+    <component base="perispomeni" xOffset="17" yOffset="110"/>
   </outline>
   <lib>
     <dict>

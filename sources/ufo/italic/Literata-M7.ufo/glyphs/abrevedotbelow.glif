@@ -2,11 +2,11 @@
 <glyph name="abrevedotbelow" format="2">
   <advance height="1485" width="751"/>
   <unicode hex="1EB7"/>
-  <anchor x="356" y="-31" name="bottom"/>
-  <anchor x="379" y="561" name="top"/>
+  <anchor x="325" y="-31" name="bottom"/>
+  <anchor x="410" y="561" name="top"/>
   <outline>
     <component base="a"/>
-    <component base="breve" xOffset="111" yOffset="11"/>
+    <component base="breve" xOffset="112" yOffset="11"/>
     <component base="dotbelowcomb" xOffset="366" yOffset="-1"/>
   </outline>
   <lib>

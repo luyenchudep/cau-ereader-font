@@ -15,8 +15,10 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import json
 import math
+import os
 import re
 import shutil
 import sys
@@ -436,25 +438,33 @@ def solve_stacked_pair(
     cx1 = 0.5 * (b1[0] + b1[2])
     cy1 = 0.5 * (b1[1] + b1[3])
 
-    # Horizontal alignment rule per combination
+    # Horizontal alignment rule per combination, plus the exact Y coordinate
+    # (y_ref2_local) on p_tone where that horizontal anchor point is measured.
+    cy2 = 0.5 * (b2[1] + b2[3])
     if base_mark_kind == "breve" and tone_kind in ("acute", "grave"):
         # Blend bbox center and narrow bottom tip so the mark sits centered in the breve bowl
-        tip_cx = bottom_band_cx(p_tone, float(stcfg["breve_tip_band_frac"]))
+        tip_frac = float(stcfg["breve_tip_band_frac"])
+        tip_cx = bottom_band_cx(p_tone, tip_frac)
         bbox_cx = 0.5 * (b2[0] + b2[2])
         w_tip = float(stcfg.get("breve_tip_align_weight", 0.45))
         dx_upright = cx1 - ((1.0 - w_tip) * bbox_cx + w_tip * tip_cx)
+        y_tip = b2[1] + 0.5 * tip_frac * (b2[3] - b2[1])
+        y_ref2_local = (1.0 - w_tip) * cy2 + w_tip * y_tip
     elif base_mark_kind == "breve" and tone_kind == "hook":
         # Align hook's lower stem into the breve bowl with optional small optical right nudge
-        stem_cx = bottom_band_cx(p_tone, float(stcfg["breve_hook_stem_band_frac"]))
+        stem_frac = float(stcfg["breve_hook_stem_band_frac"])
+        stem_cx = bottom_band_cx(p_tone, stem_frac)
         dx_upright = (cx1 - stem_cx) + float(stcfg["breve_hook_x_nudge"])
+        y_ref2_local = b2[1] + 0.5 * stem_frac * (b2[3] - b2[1])
     else:
         # Center tilde over circumflex or breve
         dx_upright = cx1 - 0.5 * (b2[0] + b2[2])
+        y_ref2_local = cy2
 
-    # Estimate vertical center offset for italic slant follow-through (matters for italic shear)
+    # Estimate vertical offset of the aligned reference point for italic slant follow-through
     approx_dy = (b1[3] + target_gap) - b2[1]
-    approx_cy2 = 0.5 * (b2[1] + b2[3]) + approx_dy
-    slant_dx = slant_tan * (approx_cy2 - cy1)
+    approx_yref2 = y_ref2_local + approx_dy
+    slant_dx = slant_tan * (approx_yref2 - cy1)
     rel_dx = float(round(dx_upright + slant_dx))
 
     # Scan downward from clearly separated height until ink distance < target_gap
@@ -477,8 +487,8 @@ def solve_stacked_pair(
     # Refine slant_dx once with actual dy if slant is significant (> 1 deg)
     rel_dy = float(math.ceil(hi))
     if abs(slant_tan) > 0.02:
-        actual_cy2 = 0.5 * (b2[1] + b2[3]) + rel_dy
-        rel_dx2 = float(round(dx_upright + slant_tan * (actual_cy2 - cy1)))
+        actual_yref2 = y_ref2_local + rel_dy
+        rel_dx2 = float(round(dx_upright + slant_tan * (actual_yref2 - cy1)))
         if rel_dx2 != rel_dx:
             rel_dx = rel_dx2
             hi2 = rel_dy + 40.0
@@ -861,11 +871,13 @@ def process_master(
             dx_l = float(round(bx - lig_top[0]))
             dy_l = float(round(by - lig_top[1]))
 
-            # Enforce right-edge overhang <= advance_width + 60 u
+            # Enforce right-edge overhang <= slanted advance_width + 60 u
             p_lig = glyph_to_path(ufo, lig_name, Transform(*lmat, dx_l, dy_l))
             bl = path_bounds(p_lig)
-            if bl[2] > adv_w + max_right_ovh:
-                extra_left = math.ceil(bl[2] - (adv_w + max_right_ovh))
+            yc = 0.5 * float(ufo.info.xHeight or 507.0)
+            slant_ovh = max(0.0, slant_tan * (0.5 * (bl[1] + bl[3]) - yc))
+            if bl[2] > adv_w + slant_ovh + max_right_ovh:
+                extra_left = math.ceil(bl[2] - (adv_w + slant_ovh + max_right_ovh))
                 dx_l -= extra_left
                 p_lig = glyph_to_path(ufo, lig_name, Transform(*lmat, dx_l, dy_l))
                 bl = path_bounds(p_lig)
@@ -921,13 +933,16 @@ def process_master(
         dx2 = float(round(dx1 + rel_dx))
         dy2 = float(round(dy1 + rel_dy))
 
-        # Check right-edge overhang <= advance_width + 60 u
+        # Check right-edge overhang <= slanted advance_width + 60 u
         p1_placed = glyph_to_path(ufo, m1_name, Transform(*mat1, dx1, dy1))
         p2_placed = glyph_to_path(ufo, m2_name, Transform(*mat2, dx2, dy2))
         b1p = path_bounds(p1_placed)
         b2p = path_bounds(p2_placed)
         grp_xmax = max(b1p[2], b2p[2])
-        lim = adv_w + (max_right_ovh if is_side else max_right_ovh_st)
+        yc = 0.5 * float(ufo.info.xHeight or 507.0)
+        grp_cy = 0.5 * (min(b1p[1], b2p[1]) + max(b1p[3], b2p[3]))
+        slant_ovh = max(0.0, slant_tan * (grp_cy - yc))
+        lim = adv_w + slant_ovh + (max_right_ovh if is_side else max_right_ovh_st)
         if grp_xmax > lim:
             extra_left = float(math.ceil(grp_xmax - lim))
             dx1 -= extra_left
@@ -985,6 +1000,12 @@ def process_master(
     return report_rows, edited_glyphs
 
 
+def _worker_process_master(args_tuple):
+    up, family_sub, cfg = args_tuple
+    rows, n_edited = process_master(up, family_sub, cfg)
+    return f"{family_sub}/{up.name}", rows, n_edited
+
+
 def main(argv: Optional[Sequence[str]] = None) -> int:
     parser = argparse.ArgumentParser(description="Reposition Vietnamese marks in Cau UFO masters.")
     parser.add_argument("--config", type=Path, default=Path("sources/config/vn_marks.json"), help="Rule JSON config")
@@ -992,6 +1013,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser.add_argument("--backup-root", type=Path, default=None, help="Optional one-time backup dir")
     parser.add_argument("--no-backup", action="store_true", help="Skip one-time backup")
     parser.add_argument("--quiet-table", action="store_true", help="Print summary instead of full table")
+    parser.add_argument("--workers", type=int, default=min(4, os.cpu_count() or 4), help="Parallel workers")
     args = parser.parse_args(argv)
 
     cfg = json.loads(args.config.read_text(encoding="utf-8"))
@@ -999,6 +1021,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     all_rows: List[dict] = []
     backed_up = 0
     master_counts: Dict[str, int] = {}
+    fam_ufos: Dict[str, List[Path]] = {}
+    jobs = []
 
     for family_sub in ("roman", "italic"):
         fam_dir = args.ufo_root / family_sub
@@ -1006,14 +1030,23 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         if not ufos:
             print(f"No UFOs found in {fam_dir}", file=sys.stderr)
             return 2
-
+        fam_ufos[family_sub] = ufos
         for up in ufos:
             if args.backup_root and (not args.no_backup) and backup_ufo_once(up, args.backup_root, family_sub):
                 backed_up += 1
-            rows, n_edited = process_master(up, family_sub, cfg)
-            all_rows.extend(rows)
-            master_counts[f"{family_sub}/{up.name}"] = n_edited
+            jobs.append((up, family_sub, cfg))
 
+    if args.workers <= 1 or len(jobs) == 1:
+        results = [_worker_process_master(j) for j in jobs]
+    else:
+        with concurrent.futures.ProcessPoolExecutor(max_workers=args.workers) as ex:
+            results = list(ex.map(_worker_process_master, jobs))
+
+    for key, rows, n_edited in results:
+        all_rows.extend(rows)
+        master_counts[key] = n_edited
+
+    for family_sub, ufos in fam_ufos.items():
         # Sanity-check identical features.fea across all masters of this designspace
         fea_texts = {
             (up / "features.fea").read_text(encoding="utf-8")

@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="yi-cy.sc" format="2">
   <advance height="1485" width="420"/>
-  <anchor x="198" y="-30" name="bottom"/>
-  <anchor x="221" y="583" name="top"/>
+  <anchor x="168" y="-30" name="bottom"/>
+  <anchor x="255" y="583" name="top"/>
   <outline>
     <component base="i-cy.sc"/>
-    <component base="dieresis" xOffset="-47" yOffset="33"/>
+    <component base="dieresis" xOffset="-43" yOffset="33"/>
   </outline>
   <lib>
     <dict>

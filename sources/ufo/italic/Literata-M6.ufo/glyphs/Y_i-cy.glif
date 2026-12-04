@@ -2,11 +2,11 @@
 <glyph name="Yi-cy" format="2">
   <advance height="1485" width="431"/>
   <unicode hex="0407"/>
-  <anchor x="201" y="-30" name="bottom"/>
-  <anchor x="234" y="730" name="top"/>
+  <anchor x="169" y="-30" name="bottom"/>
+  <anchor x="284" y="730" name="top"/>
   <outline>
     <component base="I"/>
-    <component base="dieresiscomb" xOffset="224" yOffset="180"/>
+    <component base="dieresiscomb" xOffset="244" yOffset="180"/>
   </outline>
   <lib>
     <dict>

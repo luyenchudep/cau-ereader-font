@@ -2,8 +2,8 @@
 <glyph name="Tau" format="2">
   <advance height="1485" width="705"/>
   <unicode hex="03A4"/>
-  <anchor x="339" y="-30" name="bottom"/>
-  <anchor x="381" y="730" name="top"/>
+  <anchor x="307" y="-30" name="bottom"/>
+  <anchor x="431" y="730" name="top"/>
   <outline>
     <component base="T"/>
   </outline>

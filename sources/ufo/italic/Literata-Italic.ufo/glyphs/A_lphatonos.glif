@@ -2,9 +2,9 @@
 <glyph name="Alphatonos" format="2">
   <advance height="1485" width="696"/>
   <unicode hex="0386"/>
-  <anchor x="382" y="730" name="top"/>
-  <anchor x="715" y="217" name="side"/>
-  <anchor x="217" y="700" name="topleft"/>
+  <anchor x="435" y="730" name="top"/>
+  <anchor x="711" y="217" name="side"/>
+  <anchor x="266" y="700" name="topleft"/>
   <outline>
     <component base="Alpha" xOffset="5"/>
     <component base="tonos.case" xOffset="-162"/>

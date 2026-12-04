@@ -2,12 +2,12 @@
 <glyph name="Omacronacute" format="2">
   <advance height="1485" width="693"/>
   <unicode hex="1E52"/>
-  <anchor x="344" y="-30" name="bottom"/>
-  <anchor x="372" y="730" name="top"/>
+  <anchor x="313" y="-30" name="bottom"/>
+  <anchor x="425" y="730" name="top"/>
   <outline>
     <component base="O"/>
     <component base="macron.case" xOffset="97"/>
-    <component base="acute.case" xOffset="79" yOffset="161"/>
+    <component base="acute.case" xOffset="96" yOffset="161"/>
   </outline>
   <lib>
     <dict>

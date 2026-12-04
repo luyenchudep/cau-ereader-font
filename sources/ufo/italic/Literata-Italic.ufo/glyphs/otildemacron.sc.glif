@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="otildemacron.sc" format="2">
   <advance height="1485" width="632"/>
-  <anchor x="317" y="-30" name="bottom"/>
-  <anchor x="327" y="583" name="top"/>
+  <anchor x="285" y="-30" name="bottom"/>
+  <anchor x="363" y="583" name="top"/>
   <outline>
     <component base="o.sc"/>
-    <component base="tildecomb" xOffset="317" yOffset="33"/>
-    <component base="macron.case" xOffset="55" yOffset="55"/>
+    <component base="tildecomb" xOffset="321" yOffset="33"/>
+    <component base="macron.case" xOffset="61" yOffset="55"/>
   </outline>
   <lib>
     <dict>

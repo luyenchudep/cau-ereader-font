@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="psilioxia.case" format="2">
   <advance height="1485" width="640"/>
-  <anchor x="577" y="700" name="_topleft"/>
+  <anchor x="623" y="700" name="_topleft"/>
   <outline>
-    <component base="psilioxia" xOffset="-4" yOffset="-116"/>
+    <component base="psilioxia" xOffset="-16" yOffset="-116"/>
   </outline>
   <lib>
     <dict>

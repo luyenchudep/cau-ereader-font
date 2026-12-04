@@ -4,30 +4,30 @@
   <unicode hex="0426"/>
   <outline>
     <contour>
-      <point x="320" y="24" type="line"/>
-      <point x="348" y="697" type="line"/>
-      <point x="420" y="712" type="line"/>
-      <point x="423" y="730" type="line"/>
-      <point x="51" y="730" type="line"/>
-      <point x="47" y="712" type="line"/>
-      <point x="121" y="697" type="line"/>
-      <point x="93" y="27" type="line"/>
-      <point x="12" y="18" type="line"/>
-      <point x="10" y="0" type="line"/>
-      <point x="702" y="0" type="line" smooth="yes"/>
-      <point x="778" y="0"/>
-      <point x="811" y="-30"/>
-      <point x="811" y="-164" type="curve"/>
-      <point x="832" y="-166" type="line"/>
-      <point x="849" y="23" type="line"/>
-      <point x="736" y="23" type="line"/>
-      <point x="762" y="700" type="line"/>
-      <point x="835" y="712" type="line"/>
-      <point x="838" y="730" type="line"/>
-      <point x="471" y="730" type="line"/>
-      <point x="467" y="712" type="line"/>
-      <point x="538" y="700" type="line"/>
-      <point x="510" y="24" type="line"/>
+      <point x="295" y="24" type="line"/>
+      <point x="396" y="697" type="line"/>
+      <point x="469" y="712" type="line"/>
+      <point x="473" y="730" type="line"/>
+      <point x="101" y="730" type="line"/>
+      <point x="96" y="712" type="line"/>
+      <point x="169" y="697" type="line"/>
+      <point x="68" y="27" type="line"/>
+      <point x="-14" y="18" type="line"/>
+      <point x="-18" y="0" type="line"/>
+      <point x="674" y="0" type="line" smooth="yes"/>
+      <point x="750" y="0"/>
+      <point x="779" y="-30"/>
+      <point x="765" y="-164" type="curve"/>
+      <point x="786" y="-166" type="line"/>
+      <point x="824" y="23" type="line"/>
+      <point x="711" y="23" type="line"/>
+      <point x="810" y="700" type="line"/>
+      <point x="884" y="712" type="line"/>
+      <point x="888" y="730" type="line"/>
+      <point x="521" y="730" type="line"/>
+      <point x="516" y="712" type="line"/>
+      <point x="586" y="700" type="line"/>
+      <point x="485" y="24" type="line"/>
     </contour>
   </outline>
   <lib>

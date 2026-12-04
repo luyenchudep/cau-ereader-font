@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Etapsiliprosgegrammeni.ss01" format="2">
   <advance height="1485" width="1513"/>
-  <anchor x="636" y="-30" name="bottom"/>
-  <anchor x="673" y="730" name="top"/>
-  <anchor x="1096" y="217" name="side"/>
-  <anchor x="202" y="700" name="topleft"/>
+  <anchor x="605" y="-30" name="bottom"/>
+  <anchor x="721" y="730" name="top"/>
+  <anchor x="1091" y="217" name="side"/>
+  <anchor x="247" y="700" name="topleft"/>
   <outline>
     <component base="Eta" xOffset="188"/>
     <component base="psili.case" xOffset="-140"/>

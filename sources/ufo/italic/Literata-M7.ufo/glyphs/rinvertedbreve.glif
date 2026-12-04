@@ -2,11 +2,11 @@
 <glyph name="rinvertedbreve" format="2">
   <advance height="1485" width="629"/>
   <unicode hex="0213"/>
-  <anchor x="179" y="-31" name="bottom"/>
-  <anchor x="313" y="561" name="top"/>
+  <anchor x="148" y="-31" name="bottom"/>
+  <anchor x="344" y="561" name="top"/>
   <outline>
     <component base="r"/>
-    <component base="breveinvertedcomb" xOffset="303" yOffset="11"/>
+    <component base="breveinvertedcomb" xOffset="304" yOffset="11"/>
   </outline>
   <lib>
     <dict>

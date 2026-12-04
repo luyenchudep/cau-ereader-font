@@ -2,9 +2,9 @@
 <glyph name="Alphavaria" format="2">
   <advance height="1485" width="698"/>
   <unicode hex="1FBA"/>
-  <anchor x="384" y="730" name="top"/>
-  <anchor x="717" y="217" name="side"/>
-  <anchor x="219" y="700" name="topleft"/>
+  <anchor x="437" y="730" name="top"/>
+  <anchor x="713" y="217" name="side"/>
+  <anchor x="268" y="700" name="topleft"/>
   <outline>
     <component base="Alpha" xOffset="7"/>
     <component base="varia.case" xOffset="-114"/>

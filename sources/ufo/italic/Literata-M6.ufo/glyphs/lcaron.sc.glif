@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="lcaron.sc" format="2">
   <advance height="1485" width="584"/>
-  <anchor x="311" y="-30" name="bottom"/>
-  <anchor x="218" y="583" name="top"/>
+  <anchor x="279" y="-30" name="bottom"/>
+  <anchor x="253" y="583" name="top"/>
   <outline>
     <component base="l.sc"/>
-    <component base="caron.alt" xScale="0.9685" yScale="0.9685" xOffset="260" yOffset="-178"/>
+    <component base="caron.alt" xScale="0.9685" yScale="0.9685" xOffset="240" yOffset="-178"/>
   </outline>
   <lib>
     <dict>

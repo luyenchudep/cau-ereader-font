@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="macron.case" format="2">
   <advance height="1485" width="500"/>
-  <anchor x="275" y="730" name="_top"/>
+  <anchor x="327" y="730" name="_top"/>
   <outline>
     <contour>
-      <point x="139" y="878" type="line"/>
-      <point x="137" y="817" type="line"/>
-      <point x="420" y="817" type="line"/>
-      <point x="422" y="878" type="line"/>
+      <point x="207" y="878" type="line"/>
+      <point x="198" y="817" type="line"/>
+      <point x="481" y="817" type="line"/>
+      <point x="490" y="878" type="line"/>
     </contour>
   </outline>
   <lib>

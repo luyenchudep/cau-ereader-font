@@ -2,12 +2,12 @@
 <glyph name="Omegaprosgegrammeni" format="2">
   <advance height="1485" width="697"/>
   <unicode hex="1FFC"/>
-  <anchor x="344" y="-45" name="bottom"/>
-  <anchor x="715" y="217" name="side"/>
-  <anchor x="43" y="730" name="topleft"/>
+  <anchor x="312" y="-45" name="bottom"/>
+  <anchor x="711" y="217" name="side"/>
+  <anchor x="95" y="730" name="topleft"/>
   <outline>
     <component base="Omega"/>
-    <component base="ypogegrammeni" xOffset="277" yOffset="-15"/>
+    <component base="ypogegrammeni" xOffset="276" yOffset="-15"/>
   </outline>
   <lib>
     <dict>

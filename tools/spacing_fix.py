@@ -30,6 +30,7 @@ from pathlib import Path
 from typing import Dict, List, Optional, Sequence, Set, Tuple
 
 import ufoLib2
+from fontTools.pens.basePen import BasePen
 from fontTools.pens.boundsPen import BoundsPen
 from ufoLib2.objects import Anchor, Contour, Glyph
 
@@ -79,6 +80,101 @@ def backup_ufo_once(ufo_path: Path, backup_root: Path, family_sub: str) -> bool:
     dst.parent.mkdir(parents=True, exist_ok=True)
     shutil.copytree(ufo_path, dst)
     return True
+
+
+class _FlattenPen(BasePen):
+    def __init__(self, glyph_set, steps: int = 12):
+        super().__init__(glyph_set)
+        self.steps = steps
+        self.contours: List[List[Tuple[float, float]]] = []
+        self._cur: List[Tuple[float, float]] = []
+
+    def _moveTo(self, p):
+        if self._cur:
+            self.contours.append(self._cur)
+        self._cur = [(float(p[0]), float(p[1]))]
+
+    def _lineTo(self, p):
+        self._cur.append((float(p[0]), float(p[1])))
+
+    def _curveToOne(self, p1, p2, p3):
+        x0, y0 = self._cur[-1]
+        for i in range(1, self.steps + 1):
+            t = i / self.steps
+            mt = 1.0 - t
+            self._cur.append((
+                mt**3 * x0 + 3 * mt**2 * t * p1[0] + 3 * mt * t**2 * p2[0] + t**3 * p3[0],
+                mt**3 * y0 + 3 * mt**2 * t * p1[1] + 3 * mt * t**2 * p2[1] + t**3 * p3[1],
+            ))
+
+    def _qCurveToOne(self, p1, p2):
+        x0, y0 = self._cur[-1]
+        for i in range(1, self.steps + 1):
+            t = i / self.steps
+            mt = 1.0 - t
+            self._cur.append((
+                mt * mt * x0 + 2 * mt * t * p1[0] + t * t * p2[0],
+                mt * mt * y0 + 2 * mt * t * p1[1] + t * t * p2[1],
+            ))
+
+    def _closePath(self):
+        if self._cur:
+            self.contours.append(self._cur)
+            self._cur = []
+
+    def _endPath(self):
+        self._closePath()
+
+
+_SCAN_YS: Tuple[float, ...] = tuple(float(y) for y in range(-250, 825, 10))
+
+
+def _glyph_scan_extents(
+    ufo: ufoLib2.Font,
+    gname: str,
+    cache: Dict[str, Dict[float, Tuple[float, float]]],
+) -> Dict[float, Tuple[float, float]]:
+    if gname in cache:
+        return cache[gname]
+    fp = _FlattenPen(ufo, steps=10)
+    ufo[gname].draw(fp)
+    ext: Dict[float, Tuple[float, float]] = {}
+    if fp.contours:
+        ys_all = [pt[1] for c in fp.contours for pt in c]
+        y_lo, y_hi = min(ys_all), max(ys_all)
+        for yt in _SCAN_YS:
+            if yt < y_lo or yt > y_hi:
+                continue
+            xs: List[float] = []
+            for c in fp.contours:
+                n = len(c)
+                for i in range(n):
+                    x0, y0 = c[i]
+                    x1, y1 = c[(i + 1) % n]
+                    if (y0 <= yt <= y1) or (y1 <= yt <= y0):
+                        if abs(y1 - y0) > 1e-6:
+                            xs.append(x0 + (yt - y0) / (y1 - y0) * (x1 - x0))
+                        else:
+                            xs.extend([x0, x1])
+            if xs:
+                ext[yt] = (min(xs), max(xs))
+    cache[gname] = ext
+    return ext
+
+
+def _min_horiz_ink_gap_at_adv(
+    ext1: Dict[float, Tuple[float, float]],
+    ext2: Dict[float, Tuple[float, float]],
+    adv1: float,
+) -> Optional[float]:
+    best: Optional[float] = None
+    for y, (l1, r1) in ext1.items():
+        e2 = ext2.get(y)
+        if e2 is not None:
+            g = (adv1 + e2[0]) - r1
+            if best is None or g < best:
+                best = g
+    return best
 
 
 def glyph_bounds(ufo: ufoLib2.Font, gname: str) -> Optional[Tuple[float, float, float, float]]:
@@ -194,6 +290,7 @@ def make_flattened_mark(
     if b is None:
         raise ValueError(f"Empty bounds for mark {src_name}")
     y0 = b[1]
+    slant_tan = math.tan(math.radians(-(base_ufo.info.italicAngle or 0.0)))
 
     new_g = Glyph(name=dst_name, width=src_g.width)
 
@@ -201,8 +298,9 @@ def make_flattened_mark(
         for contour in src_g.contours:
             nc = copy.deepcopy(contour)
             for pt in nc:
-                pt.x = int(round(pt.x))
-                pt.y = int(round(y0 + y_scale * (pt.y - y0)))
+                dy = pt.y - y0
+                pt.x = int(round(pt.x - slant_tan * (1.0 - y_scale) * dy))
+                pt.y = int(round(y0 + y_scale * dy))
             new_g.contours.append(nc)
     elif src_g.components:
         for comp in src_g.components:
@@ -212,8 +310,9 @@ def make_flattened_mark(
                 nc = copy.deepcopy(contour)
                 for pt in nc:
                     px, py = t.transformPoint((pt.x, pt.y))
-                    pt.x = int(round(px))
-                    pt.y = int(round(y0 + y_scale * (py - y0)))
+                    dy = py - y0
+                    pt.x = int(round(px - slant_tan * (1.0 - y_scale) * dy))
+                    pt.y = int(round(y0 + y_scale * dy))
                 new_g.contours.append(nc)
     else:
         raise ValueError(f"Mark {src_name} has neither contours nor components")
@@ -387,13 +486,16 @@ def process_master(
     skip_pos = set(cfg.get("horn_italic_skip_pos_kern_right", [])) if is_italic else set()
     min_gap_cfg = cfg["horn_min_gap"][family_sub]
     added_horn_pos_kerns = 0
+    scan_cache: Dict[str, Dict[float, Tuple[float, float]]] = {}
 
     def ensure_horn_min_gaps(left_base: str, left_grp: str, followers: Sequence[str], target_gap: int) -> None:
         nonlocal added_horn_pos_kerns, dirty
         b1 = glyph_bounds(ufo, left_base)
         if b1 is None:
             return
-        rsb1 = float(ufo[left_base].width) - b1[2]
+        adv1 = float(ufo[left_base].width)
+        rsb1 = adv1 - b1[2]
+        ext1 = _glyph_scan_extents(ufo, left_base, scan_cache) if is_italic else None
 
         by_rkey: Dict[str, List[str]] = {}
         for fgn in followers:
@@ -405,26 +507,33 @@ def process_master(
         for rk, f_list in sorted(by_rkey.items()):
             if rk in skip_pos:
                 continue
-            lsbs = []
+            # base_gaps: (fgn, unkerned_gap)
+            base_gaps: List[Tuple[str, float]] = []
             for fgn in f_list:
-                b2 = glyph_bounds(ufo, fgn)
-                if b2 is not None:
-                    lsbs.append((fgn, b2[0]))
-            if not lsbs:
+                if is_italic and ext1 is not None:
+                    ext2 = _glyph_scan_extents(ufo, fgn, scan_cache)
+                    bg = _min_horiz_ink_gap_at_adv(ext1, ext2, adv1)
+                    if bg is not None:
+                        base_gaps.append((fgn, bg))
+                else:
+                    b2 = glyph_bounds(ufo, fgn)
+                    if b2 is not None:
+                        base_gaps.append((fgn, rsb1 + b2[0]))
+            if not base_gaps:
                 continue
-            _worst_gn, worst_lsb = min(lsbs, key=lambda x: x[1])
+            _worst_gn, worst_base_gap = min(base_gaps, key=lambda x: x[1])
             cur_k = int(round(ufo.kerning.get((left_grp, rk), 0)))
-            cur_gap = rsb1 + worst_lsb + cur_k
+            cur_gap = worst_base_gap + cur_k
             if cur_gap < target_gap:
-                need_k = int(math.ceil(target_gap - (rsb1 + worst_lsb)))
-                if rk.startswith("public.kern2.") and len(lsbs) > 1:
-                    other_lsbs = [l for _g, l in lsbs if l > worst_lsb + 10.0]
-                    if other_lsbs:
-                        for fgn, flsb in lsbs:
+                need_k = int(math.ceil(target_gap - worst_base_gap))
+                if rk.startswith("public.kern2.") and len(base_gaps) > 1:
+                    other_gaps = [g for _gn, g in base_gaps if g > worst_base_gap + 10.0]
+                    if other_gaps:
+                        for fgn, fbase_gap in base_gaps:
                             ex_k = int(round(ufo.kerning.get((left_grp, fgn), cur_k)))
-                            fgap = rsb1 + flsb + ex_k
+                            fgap = fbase_gap + ex_k
                             if fgap < target_gap:
-                                fk = int(math.ceil(target_gap - (rsb1 + flsb)))
+                                fk = int(math.ceil(target_gap - fbase_gap))
                                 if ufo.kerning.get((left_grp, fgn)) != fk:
                                     ufo.kerning[(left_grp, fgn)] = fk
                                     added_horn_pos_kerns += 1

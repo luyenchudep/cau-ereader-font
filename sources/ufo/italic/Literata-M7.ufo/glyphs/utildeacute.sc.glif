@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="utildeacute.sc" format="2">
   <advance height="1485" width="825"/>
-  <anchor x="385" y="-30" name="bottom"/>
-  <anchor x="425" y="583" name="top"/>
+  <anchor x="354" y="-30" name="bottom"/>
+  <anchor x="457" y="583" name="top"/>
   <outline>
     <component base="u.sc"/>
-    <component base="tildecomb" xOffset="415" yOffset="33"/>
-    <component base="acute.case" xOffset="139" yOffset="113"/>
+    <component base="tildecomb" xOffset="419" yOffset="33"/>
+    <component base="acute.case" xOffset="151" yOffset="113"/>
   </outline>
   <lib>
     <dict>

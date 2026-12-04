@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="upsilontonos.sc" format="2">
   <advance height="1485" width="550"/>
-  <anchor x="270" y="-30" name="bottom"/>
-  <anchor x="310" y="583" name="top"/>
+  <anchor x="238" y="-30" name="bottom"/>
+  <anchor x="346" y="583" name="top"/>
   <outline>
     <component base="upsilon.sc"/>
   </outline>

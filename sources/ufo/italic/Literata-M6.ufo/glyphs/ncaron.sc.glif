@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ncaron.sc" format="2">
   <advance height="1485" width="648"/>
-  <anchor x="298" y="-30" name="bottom"/>
-  <anchor x="344" y="583" name="top"/>
+  <anchor x="266" y="-30" name="bottom"/>
+  <anchor x="379" y="583" name="top"/>
   <outline>
     <component base="n.sc"/>
-    <component base="caroncomb" xOffset="334" yOffset="33"/>
+    <component base="caroncomb" xOffset="338" yOffset="33"/>
   </outline>
   <lib>
     <dict>

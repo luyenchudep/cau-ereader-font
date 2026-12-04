@@ -2,10 +2,10 @@
 <glyph name="Etaoxia" format="2">
   <advance height="1485" width="844"/>
   <unicode hex="1FCB"/>
-  <anchor x="411" y="-30" name="bottom"/>
-  <anchor x="447" y="730" name="top"/>
-  <anchor x="843" y="217" name="side"/>
-  <anchor x="14" y="700" name="topleft"/>
+  <anchor x="381" y="-30" name="bottom"/>
+  <anchor x="497" y="730" name="top"/>
+  <anchor x="839" y="217" name="side"/>
+  <anchor x="60" y="700" name="topleft"/>
   <outline>
     <component base="Eta"/>
     <component base="oxia.case" xOffset="-387"/>

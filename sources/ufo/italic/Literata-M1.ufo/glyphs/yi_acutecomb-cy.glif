@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="yi_acutecomb-cy" format="2">
   <advance height="1485" width="303"/>
-  <anchor x="169" y="-30" name="bottom"/>
-  <anchor x="123" y="550" name="top"/>
+  <anchor x="137" y="-30" name="bottom"/>
+  <anchor x="155" y="550" name="top"/>
   <outline>
     <component base="idieresisacute"/>
   </outline>

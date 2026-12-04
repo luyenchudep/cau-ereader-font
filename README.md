@@ -3,7 +3,7 @@
 **Phông chữ đọc sách dài cho máy đọc e-ink và điện thoại, đầy đủ tiếng Việt.**
 *A long-form reading typeface for e-ink readers and phones, with full Vietnamese.*
 
-> Trạng thái: **beta 0.3** — đang phát triển. Chữ nghiêng (độ nghiêng mới) sẽ có ở bản sau.
+> Trạng thái: **beta 0.4** — đang phát triển.
 
 ![Dấu tiếng Việt](proof/marks_closeup.png)
 

@@ -2,12 +2,12 @@
 <glyph name="Upsilonmacron" format="2">
   <advance height="1485" width="647"/>
   <unicode hex="1FE9"/>
-  <anchor x="316" y="-30" name="bottom"/>
-  <anchor x="335" y="730" name="top"/>
-  <anchor x="-10" y="700" name="topleft"/>
+  <anchor x="285" y="-30" name="bottom"/>
+  <anchor x="388" y="730" name="top"/>
+  <anchor x="39" y="700" name="topleft"/>
   <outline>
     <component base="Upsilon"/>
-    <component base="macroncomb" xOffset="325" yOffset="180"/>
+    <component base="macroncomb" xOffset="345" yOffset="180"/>
   </outline>
   <lib>
     <dict>

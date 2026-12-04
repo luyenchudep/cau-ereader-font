@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="o_acutecomb-cy" format="2">
   <advance height="1485" width="689"/>
-  <anchor x="328" y="-31" name="bottom"/>
-  <anchor x="359" y="561" name="top"/>
+  <anchor x="297" y="-31" name="bottom"/>
+  <anchor x="390" y="561" name="top"/>
   <outline>
     <component base="o-cy"/>
-    <component base="acute" xOffset="91" yOffset="11"/>
+    <component base="acute" xOffset="92" yOffset="11"/>
   </outline>
   <lib>
     <dict>

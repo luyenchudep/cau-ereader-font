@@ -2,7 +2,7 @@
 <glyph name="brevecomb_acutecomb" format="2">
   <anchor x="0" y="550" name="_top"/>
   <outline>
-    <component base="breve" xOffset="-269" yOffset="-27"/>
-    <component base="acute.case" xOffset="-223" yOffset="-46"/>
+    <component base="breve" xOffset="-302" yOffset="-27"/>
+    <component base="acute.case" xOffset="-249" yOffset="-41"/>
   </outline>
 </glyph>

@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="rlinebelow.sc" format="2">
   <advance height="1485" width="561"/>
-  <anchor x="274" y="-30" name="bottom"/>
-  <anchor x="268" y="583" name="top"/>
+  <anchor x="242" y="-30" name="bottom"/>
+  <anchor x="304" y="583" name="top"/>
   <outline>
     <component base="r.sc"/>
     <component base="macronbelowcomb" xOffset="284"/>

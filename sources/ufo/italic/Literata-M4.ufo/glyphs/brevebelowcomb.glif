@@ -2,9 +2,9 @@
 <glyph name="brevebelowcomb" format="2">
   <advance height="1485"/>
   <unicode hex="032E"/>
-  <anchor x="-10" y="-30" name="_bottom"/>
+  <anchor x="-40" y="-30" name="_bottom"/>
   <outline>
-    <component base="breve.case" xOffset="-292" yOffset="-1014"/>
+    <component base="breve.case" xOffset="-398" yOffset="-1014"/>
   </outline>
   <lib>
     <dict>

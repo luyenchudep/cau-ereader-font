@@ -2,7 +2,7 @@
 <glyph name="aeacute" format="2">
   <advance height="1485" width="849"/>
   <unicode hex="01FD"/>
-  <anchor x="488" y="550" name="top"/>
+  <anchor x="520" y="550" name="top"/>
   <outline>
     <component base="ae"/>
     <component base="acute" xOffset="230"/>

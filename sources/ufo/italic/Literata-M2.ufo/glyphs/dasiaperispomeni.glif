@@ -2,9 +2,9 @@
 <glyph name="dasiaperispomeni" format="2">
   <advance height="1485" width="500"/>
   <unicode hex="1FDF"/>
-  <anchor x="243" y="550" name="_top"/>
+  <anchor x="275" y="550" name="_top"/>
   <outline>
-    <component base="tilde" xOffset="-24" yOffset="172"/>
+    <component base="tilde" xOffset="-5" yOffset="172"/>
     <component base="dasia" xOffset="-24"/>
   </outline>
   <lib>

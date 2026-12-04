@@ -4,19 +4,19 @@
   <unicode hex="2265"/>
   <outline>
     <contour>
-      <point x="122" y="97" type="line"/>
-      <point x="510" y="293" type="line"/>
-      <point x="513" y="335" type="line"/>
-      <point x="135" y="532" type="line"/>
-      <point x="113" y="498" type="line"/>
-      <point x="473" y="315" type="line"/>
-      <point x="104" y="133" type="line"/>
+      <point x="105" y="97" type="line"/>
+      <point x="514" y="293" type="line"/>
+      <point x="522" y="335" type="line"/>
+      <point x="165" y="532" type="line"/>
+      <point x="140" y="498" type="line"/>
+      <point x="480" y="315" type="line"/>
+      <point x="91" y="133" type="line"/>
     </contour>
     <contour>
-      <point x="103" y="0" type="line"/>
-      <point x="495" y="0" type="line"/>
-      <point x="497" y="38" type="line"/>
-      <point x="105" y="38" type="line"/>
+      <point x="75" y="0" type="line"/>
+      <point x="467" y="0" type="line"/>
+      <point x="473" y="38" type="line"/>
+      <point x="81" y="38" type="line"/>
     </contour>
   </outline>
   <lib>

@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="dasiaoxia.case" format="2">
   <advance height="1485" width="626"/>
-  <anchor x="525" y="700" name="_topleft"/>
+  <anchor x="574" y="700" name="_topleft"/>
   <outline>
-    <component base="dasiaoxia" xOffset="-3" yOffset="-92"/>
+    <component base="dasiaoxia" xOffset="-13" yOffset="-92"/>
   </outline>
   <lib>
     <dict>

@@ -2,12 +2,12 @@
 <glyph name="Otildeacute" format="2">
   <advance height="1485" width="796"/>
   <unicode hex="1E4C"/>
-  <anchor x="392" y="-30" name="bottom"/>
-  <anchor x="418" y="730" name="top"/>
+  <anchor x="360" y="-30" name="bottom"/>
+  <anchor x="468" y="730" name="top"/>
   <outline>
     <component base="O"/>
     <component base="tilde.case" xOffset="143"/>
-    <component base="acute.case" xOffset="140" yOffset="235"/>
+    <component base="acute.case" xOffset="165" yOffset="235"/>
   </outline>
   <lib>
     <dict>

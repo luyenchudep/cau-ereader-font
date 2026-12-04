@@ -2,30 +2,30 @@
 <glyph name="N" format="2">
   <advance height="1485" width="747"/>
   <unicode hex="004E"/>
-  <anchor x="370" y="-30" name="bottom"/>
-  <anchor x="401" y="730" name="top"/>
+  <anchor x="338" y="-30" name="bottom"/>
+  <anchor x="454" y="730" name="top"/>
   <outline>
     <contour>
-      <point x="563" y="119" type="line"/>
-      <point x="287" y="700" type="line"/>
-      <point x="90" y="700" type="line"/>
-      <point x="84" y="652" type="line"/>
-      <point x="163" y="641" type="line"/>
-      <point x="139" y="59" type="line"/>
-      <point x="58" y="46" type="line"/>
-      <point x="52" y="0" type="line"/>
-      <point x="295" y="0" type="line"/>
-      <point x="301" y="46" type="line"/>
-      <point x="207" y="59" type="line"/>
-      <point x="227" y="619" type="line"/>
-      <point x="531" y="-11" type="line"/>
-      <point x="623" y="0" type="line"/>
-      <point x="648" y="637" type="line"/>
-      <point x="733" y="654" type="line"/>
-      <point x="739" y="700" type="line"/>
-      <point x="502" y="700" type="line"/>
-      <point x="496" y="654" type="line"/>
-      <point x="581" y="637" type="line"/>
+      <point x="548" y="119" type="line"/>
+      <point x="336" y="700" type="line"/>
+      <point x="139" y="700" type="line"/>
+      <point x="128" y="652" type="line"/>
+      <point x="205" y="641" type="line"/>
+      <point x="118" y="59" type="line"/>
+      <point x="35" y="46" type="line"/>
+      <point x="24" y="0" type="line"/>
+      <point x="267" y="0" type="line"/>
+      <point x="278" y="46" type="line"/>
+      <point x="186" y="59" type="line"/>
+      <point x="267" y="619" type="line"/>
+      <point x="502" y="-11" type="line"/>
+      <point x="595" y="0" type="line"/>
+      <point x="690" y="637" type="line"/>
+      <point x="777" y="654" type="line"/>
+      <point x="788" y="700" type="line"/>
+      <point x="551" y="700" type="line"/>
+      <point x="540" y="654" type="line"/>
+      <point x="623" y="637" type="line"/>
     </contour>
   </outline>
   <lib>

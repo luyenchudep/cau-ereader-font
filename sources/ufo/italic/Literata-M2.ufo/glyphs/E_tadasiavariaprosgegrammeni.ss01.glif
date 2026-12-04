@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Etadasiavariaprosgegrammeni.ss01" format="2">
   <advance height="1485" width="1385"/>
-  <anchor x="718" y="-30" name="bottom"/>
-  <anchor x="749" y="730" name="top"/>
-  <anchor x="1094" y="217" name="side"/>
-  <anchor x="346" y="730" name="topleft"/>
+  <anchor x="686" y="-30" name="bottom"/>
+  <anchor x="801" y="730" name="top"/>
+  <anchor x="1090" y="217" name="side"/>
+  <anchor x="398" y="730" name="topleft"/>
   <outline>
     <component base="Eta" xOffset="332"/>
     <component base="dasiavaria.case" xOffset="-193"/>

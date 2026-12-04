@@ -95,6 +95,7 @@ MARKS_CLOSEUP_TEXT = (
 )
 
 PAIRS_CLOSEUP_TEXT = "ươ ưc ơc ưa ơi người được nước thương rn rm cl vv Il1 O0"
+ITALIC_COMPARE_TEXT = "người được nước thương — Thượng du, quyển truyện, Ấ Ẩ Ẫ Ắ Ẳ ẫ ẳ — rn rm cl vv; oe nc ao"
 DISAMBIG_LINE = "Il1| O0o rn m cl d vv w"
 
 STRESS_LINES: List[List[Tuple[str, str]]] = [
@@ -550,9 +551,14 @@ def render_comparison(
     mode_tag = "Dark Mode (#E0E0E0 on #000000)" if dark_mode else ("16 grey levels" if quantize_grey else "RGB")
     banner = f"{'OLED Dark Mode' if dark_mode else 'E-Ink'} Comparison — {pt_size:g} pt @ {ppi} ppi ({px_size:.1f} px/em, {mode_tag}, {backend_tag})"
     banner_sub = "Each column uses its own hhea line height (1.0x slider). Subtle border marks exact hhea text box (no artificial clipping)."
-    by = margin + title_px
-    ui_font.draw_text(canvas, banner, margin, by, title_px, color=fg_col)
-    ui_font.draw_text(canvas, banner_sub, margin, by + sub_px * 1.35, sub_px, color=sub_col)
+    max_banner_w = float(total_w - 2 * margin)
+    b_w = ui_font.measure_width(banner, title_px)
+    banner_title_px = title_px * min(1.0, max_banner_w / b_w) if b_w > 0 else title_px
+    bs_w = ui_font.measure_width(banner_sub, sub_px)
+    banner_sub_px = sub_px * min(1.0, max_banner_w / bs_w) if bs_w > 0 else sub_px
+    by = margin + banner_title_px
+    ui_font.draw_text(canvas, banner, margin, by, banner_title_px, color=fg_col)
+    ui_font.draw_text(canvas, banner_sub, margin, by + banner_sub_px * 1.45, banner_sub_px, color=sub_col)
     rule_y = margin + header_h - 6
     draw.line([(margin, rule_y), (total_w - margin, rule_y)], fill=rule_col, width=1)
 
@@ -905,6 +911,160 @@ def render_pairs_closeup(
     print(f"Saved pairs closeup: {out_path} ({width}x{height}px, {px_size}px)")
 
 
+def render_italic_compare(
+    v03_dir: Path,
+    it7_dir: Path,
+    it85_dir: Path,
+    out_path: Path,
+    px_size: int = 100,
+) -> None:
+    """Render 100 px italic slant comparison (v0.3 2 deg, 7 deg, 8.5 deg, BoldItalic 7/8.5)."""
+    row_specs: List[Tuple[str, Path, bool]] = [
+        ("Cau Italic v0.3 (2°)", v03_dir / "Cau/Cau-Italic.ttf", False),
+        ("Cau Italic 7°", it7_dir / "Cau/Cau-Italic.ttf", True),
+        ("Cau Italic 8.5°", it85_dir / "Cau/Cau-Italic.ttf", True),
+        ("Cau BoldItalic 7°", it7_dir / "Cau/Cau-BoldItalic.ttf", True),
+        ("Cau BoldItalic 8.5°", it85_dir / "Cau/Cau-BoldItalic.ttf", True),
+    ]
+    renderers = [(lbl, FontRenderer(fp), is_new) for lbl, fp, is_new in row_specs]
+    ui_font = FontRenderer(it85_dir / "Cau/Cau-Regular.ttf")
+
+    margin = 40
+    label_w = 320
+    row_step = int(px_size * 1.80)
+    group_gap = 28
+    header_h = 84
+
+    max_text_w = max(r.measure_width(ITALIC_COMPARE_TEXT, px_size) for _, r, _ in renderers)
+    width = int(math.ceil(margin * 2 + label_w + max_text_w + 48))
+    height = int(margin + header_h + len(renderers) * row_step + group_gap + margin)
+
+    canvas = Image.new("RGB", (width, height), (255, 255, 255))
+    draw = ImageDraw.Draw(canvas)
+
+    title = f"Cau Italic Slant Comparison ({px_size} px) — v0.3 (2°) vs 7° vs 8.5°"
+    ui_font.draw_text(canvas, title, margin, margin + 32, 34, color=(0, 0, 0))
+    legend = "Guide lines:  blue = baseline (0)   |   grey = x-height   |   orange = cap height   |   green = hhea ascender"
+    ui_font.draw_text(canvas, legend, margin, margin + 64, 21, color=(70, 75, 85))
+    draw.line([(margin, margin + header_h - 6), (width - margin, margin + header_h - 6)], fill=(195, 200, 210), width=1)
+
+    x_text = margin + label_w
+    baseline_y = float(margin + header_h + int(px_size * 1.28))
+
+    for idx, (lbl, r, is_new) in enumerate(renderers):
+        scale = px_size / r.upm
+        gx0 = x_text - 12
+        gx1 = width - margin
+
+        if idx % 2 == 1:
+            band_top = int(round(baseline_y - 1.24 * px_size))
+            band_bot = int(round(baseline_y + 0.36 * px_size))
+            draw.rectangle([(margin, band_top), (width - margin, band_bot)], fill=(248, 250, 253))
+
+        for gy_u, col in (
+            (0, (130, 165, 230)),
+            (r.x_h, (185, 185, 185)),
+            (r.cap_h, (225, 165, 95)),
+            (r.hhea_ascent, (70, 175, 100)),
+        ):
+            yy = int(round(baseline_y - gy_u * scale))
+            draw.line([(gx0, yy), (gx1, yy)], fill=col, width=1)
+
+        ital_ang = float(r.tt["post"].italicAngle)
+        c_rise = int(r.tt["hhea"].caretSlopeRise)
+        c_run = int(r.tt["hhea"].caretSlopeRun)
+        lbl_col = (15, 70, 145) if is_new else (85, 85, 95)
+        ui_font.draw_text(canvas, lbl, margin + 6, baseline_y - 32, 24, color=lbl_col)
+        meta = f"ital={ital_ang:.1f}° caret={c_rise}/{c_run}"
+        ui_font.draw_text(canvas, meta, margin + 6, baseline_y - 4, 17, color=(110, 115, 125))
+
+        r.draw_text(canvas, ITALIC_COMPARE_TEXT, x_text, baseline_y, px_size, color=(12, 12, 12))
+
+        baseline_y += row_step
+        if idx == 2:
+            sep_y = int(round(baseline_y - row_step + 0.44 * px_size))
+            draw.line([(margin, sep_y), (width - margin, sep_y)], fill=(205, 212, 222), width=1)
+            baseline_y += group_gap
+
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    canvas.save(str(out_path))
+    print(f"Saved italic compare: {out_path} ({width}x{height}px, {px_size}px)")
+
+
+def render_v04_proofs(
+    v03_dir: Path,
+    it7_dir: Path,
+    it85_dir: Path,
+    out_dir: Path,
+) -> None:
+    """Render the 3 v0.4 italic slant evaluation proofs."""
+    render_italic_compare(v03_dir, it7_dir, it85_dir, out_dir / "italic_compare.png", px_size=100)
+
+    italic_stress: List[List[Tuple[str, str]]] = [
+        [("I", "gặp người quý giá, gọi thuyền")],
+        [("I", "ẤN TƯỢNG ẨN SỐ ẮT HẲN ỔN ĐỊNH")],
+    ]
+    extra_en = [
+        [("R", DISAMBIG_LINE)],
+        [("I", DISAMBIG_LINE)],
+    ]
+
+    cols_300: List[Dict[str, object]] = [
+        {
+            "title": "Cau v0.3 (2°)",
+            "subtitle": "opsz 9.5, w430/700, ital -2.0°",
+            "regular": v03_dir / "Cau/Cau-Regular.ttf",
+            "italic": v03_dir / "Cau/Cau-Italic.ttf",
+            "bold": v03_dir / "Cau/Cau-Bold.ttf",
+        },
+        {
+            "title": "Cau 7°",
+            "subtitle": "opsz 9.5, w430/700, ital -7.0°",
+            "regular": it7_dir / "Cau/Cau-Regular.ttf",
+            "italic": it7_dir / "Cau/Cau-Italic.ttf",
+            "bold": it7_dir / "Cau/Cau-Bold.ttf",
+        },
+        {
+            "title": "Cau 8.5°",
+            "subtitle": "opsz 9.5, w430/700, ital -8.5°",
+            "regular": it85_dir / "Cau/Cau-Regular.ttf",
+            "italic": it85_dir / "Cau/Cau-Italic.ttf",
+            "bold": it85_dir / "Cau/Cau-Bold.ttf",
+        },
+    ]
+    render_comparison(
+        cols_300,
+        out_dir / "compare_300ppi.png",
+        ppi=300,
+        pt_size=10.0,
+        extra_vn_lines=italic_stress,
+        extra_en_lines=extra_en,
+        check_line_9pt=DISAMBIG_LINE,
+        dark_mode=False,
+        quantize_grey=True,
+    )
+
+    cols_dark: List[Dict[str, object]] = [
+        {
+            "title": "Cau Comfort 8.5°",
+            "subtitle": "opsz 8.0, w470/730, ital -8.5°",
+            "regular": it85_dir / "CauComfort/CauComfort-Regular.ttf",
+            "italic": it85_dir / "CauComfort/CauComfort-Italic.ttf",
+            "bold": it85_dir / "CauComfort/CauComfort-Bold.ttf",
+        },
+    ]
+    render_comparison(
+        cols_dark,
+        out_dir / "dark_500ppi.png",
+        ppi=500,
+        pt_size=9.0,
+        extra_vn_lines=italic_stress,
+        extra_en_lines=extra_en,
+        dark_mode=True,
+        quantize_grey=False,
+    )
+
+
 def render_proof_suite(
     fonts_dir: Path,
     out_dir: Path,
@@ -1022,10 +1182,20 @@ def main(argv: Sequence[str] | None = None) -> int:
         help="Also render 72px sheets for every .ttf under --fonts-dir",
     )
     parser.add_argument("--size", type=int, default=72, help="Pixel size for --sheet (default: 72)")
+    parser.add_argument("--v04-compare", action="store_true", help="Render v0.4 italic slant proof suite")
+    parser.add_argument("--v03-dir", type=Path, default=None, help="v0.3 fonts dir for --v04-compare")
+    parser.add_argument("--it7-dir", type=Path, default=None, help="7.0 deg fonts dir for --v04-compare")
+    parser.add_argument("--it85-dir", type=Path, default=None, help="8.5 deg fonts dir for --v04-compare")
     args = parser.parse_args(argv)
 
     if args.sheet:
         render_sheet(Path(args.sheet[0]), Path(args.sheet[1]), px_size=args.size)
+        return 0
+
+    if args.v04_compare:
+        if not (args.v03_dir and args.it7_dir and args.it85_dir):
+            parser.error("--v04-compare requires --v03-dir, --it7-dir, and --it85-dir")
+        render_v04_proofs(args.v03_dir, args.it7_dir, args.it85_dir, args.out_dir)
         return 0
 
     render_proof_suite(args.fonts_dir, args.out_dir, baseline_dir=args.baseline_dir)

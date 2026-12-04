@@ -2,8 +2,8 @@
 <glyph name="Llinebelow" format="2">
   <advance height="1485" width="664"/>
   <unicode hex="1E3A"/>
-  <anchor x="313" y="-33" name="bottom"/>
-  <anchor x="240" y="730" name="top"/>
+  <anchor x="282" y="-33" name="bottom"/>
+  <anchor x="290" y="730" name="top"/>
   <outline>
     <component base="L"/>
     <component base="macronbelowcomb" xOffset="323" yOffset="-3"/>

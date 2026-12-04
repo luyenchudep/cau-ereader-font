@@ -2,8 +2,8 @@
 <glyph name="Gmacron" format="2">
   <advance height="1485" width="645"/>
   <unicode hex="1E20"/>
-  <anchor x="361" y="-30" name="bottom"/>
-  <anchor x="383" y="730" name="top"/>
+  <anchor x="329" y="-30" name="bottom"/>
+  <anchor x="435" y="730" name="top"/>
   <outline>
     <component base="G"/>
     <component base="macron.case" xOffset="108"/>

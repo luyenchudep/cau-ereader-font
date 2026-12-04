@@ -2,11 +2,11 @@
 <glyph name="emacronacute" format="2">
   <advance height="1485" width="526"/>
   <unicode hex="1E17"/>
-  <anchor x="274" y="-30" name="bottom"/>
-  <anchor x="299" y="550" name="top"/>
+  <anchor x="242" y="-30" name="bottom"/>
+  <anchor x="331" y="550" name="top"/>
   <outline>
     <component base="e"/>
-    <component base="acute.case" xOffset="25" yOffset="19"/>
+    <component base="acute.case" xOffset="28" yOffset="19"/>
     <component base="macron" xOffset="34"/>
   </outline>
   <lib>

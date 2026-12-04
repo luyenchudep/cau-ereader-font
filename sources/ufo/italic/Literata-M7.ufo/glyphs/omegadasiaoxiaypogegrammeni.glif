@@ -2,8 +2,8 @@
 <glyph name="omegadasiaoxiaypogegrammeni" format="2">
   <advance height="1485" width="924"/>
   <unicode hex="1FA5"/>
-  <anchor x="456" y="-30" name="bottom"/>
-  <anchor x="484" y="550" name="top"/>
+  <anchor x="425" y="-30" name="bottom"/>
+  <anchor x="514" y="550" name="top"/>
   <outline>
     <component base="omega"/>
     <component base="dasiaoxia" xOffset="147"/>

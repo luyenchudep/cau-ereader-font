@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="gmacron.sc" format="2">
   <advance height="1485" width="695"/>
-  <anchor x="372" y="-30" name="bottom"/>
-  <anchor x="401" y="583" name="top"/>
+  <anchor x="340" y="-30" name="bottom"/>
+  <anchor x="436" y="583" name="top"/>
   <outline>
     <component base="g.sc"/>
-    <component base="macroncomb" xOffset="391" yOffset="33"/>
+    <component base="macroncomb" xOffset="395" yOffset="33"/>
   </outline>
   <lib>
     <dict>

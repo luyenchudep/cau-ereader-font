@@ -2,9 +2,9 @@
 <glyph name="Epsilonpsili" format="2">
   <advance height="1485" width="663"/>
   <unicode hex="1F18"/>
-  <anchor x="337" y="-30" name="bottom"/>
-  <anchor x="347" y="730" name="top"/>
-  <anchor x="15" y="700" name="topleft"/>
+  <anchor x="307" y="-30" name="bottom"/>
+  <anchor x="397" y="730" name="top"/>
+  <anchor x="61" y="700" name="topleft"/>
   <outline>
     <component base="Epsilon"/>
     <component base="psili.case" xOffset="-327"/>

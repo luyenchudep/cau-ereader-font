@@ -2,12 +2,12 @@
 <glyph name="udieresismacron" format="2">
   <advance height="1485" width="673"/>
   <unicode hex="01D6"/>
-  <anchor x="342" y="-30" name="bottom"/>
-  <anchor x="347" y="550" name="top"/>
+  <anchor x="310" y="-30" name="bottom"/>
+  <anchor x="379" y="550" name="top"/>
   <outline>
     <component base="u"/>
     <component base="dieresis" xOffset="81"/>
-    <component base="macron.case" xOffset="78" yOffset="30"/>
+    <component base="macron.case" xOffset="81" yOffset="30"/>
   </outline>
   <lib>
     <dict>

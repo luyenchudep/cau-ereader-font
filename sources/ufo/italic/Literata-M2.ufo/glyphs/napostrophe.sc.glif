@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="napostrophe.sc" format="2">
   <advance height="1485" width="734"/>
-  <anchor x="426" y="-30" name="bottom"/>
-  <anchor x="460" y="583" name="top"/>
+  <anchor x="394" y="-30" name="bottom"/>
+  <anchor x="496" y="583" name="top"/>
   <outline>
-    <component base="apostrophemod" xOffset="-58" yOffset="-17"/>
+    <component base="apostrophemod" xOffset="-59" yOffset="-17"/>
     <component base="n.sc" xOffset="144"/>
   </outline>
   <lib>

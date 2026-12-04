@@ -9,6 +9,16 @@ Families: "Cau" (Book) and "Cau Comfort".
 Changes from Literata 3.103
 ---------------------------
 
+0.400
+- Italic slant increased from Literata's ~2.3° to 8.5° (shear around half
+  x-height, all 8 italic masters; italicAngle and caret updated). Slant is a
+  parameter in sources/config/slant.json (tools/slant.py); a 7° build was also
+  tested.
+- Vietnamese marks and spacing re-fitted for the new slant.
+- Variable fonts renamed from the inherited Literata names to Cau.
+- docs: research section 11 (psychology of reading, reading comfort) and
+  r11_actions.md (actions, page-texture metric, per-device reading settings).
+
 0.300
 - Horn letters (ư ơ Ư Ơ and all precomposed forms): +18 u (roman) / +20 u
   (italic) right sidebearing, own right-side kerning groups, negative kerning

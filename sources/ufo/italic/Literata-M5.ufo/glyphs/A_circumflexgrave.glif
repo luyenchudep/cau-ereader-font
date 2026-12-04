@@ -2,11 +2,11 @@
 <glyph name="Acircumflexgrave" format="2">
   <advance height="1485" width="644"/>
   <unicode hex="1EA6"/>
-  <anchor x="360" y="993" name="top"/>
+  <anchor x="417" y="993" name="top"/>
   <outline>
     <component base="A"/>
-    <component base="grave.case" xOffset="209" yOffset="47"/>
-    <component base="circumflex.case" xOffset="39"/>
+    <component base="grave.case" xOffset="211" yOffset="47"/>
+    <component base="circumflex.case" xOffset="37"/>
   </outline>
   <lib>
     <dict>

@@ -3,7 +3,7 @@
   <advance height="1485" width="751"/>
   <outline>
     <component base="ohorn.sc"/>
-    <component base="acutecomb" xOffset="317" yOffset="33"/>
+    <component base="acutecomb" xOffset="321" yOffset="33"/>
   </outline>
   <lib>
     <dict>

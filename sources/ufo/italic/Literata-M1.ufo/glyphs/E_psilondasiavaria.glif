@@ -2,9 +2,9 @@
 <glyph name="Epsilondasiavaria" format="2">
   <advance height="1485" width="649"/>
   <unicode hex="1F1B"/>
-  <anchor x="338" y="-30" name="bottom"/>
-  <anchor x="365" y="730" name="top"/>
-  <anchor x="15" y="700" name="topleft"/>
+  <anchor x="306" y="-30" name="bottom"/>
+  <anchor x="417" y="730" name="top"/>
+  <anchor x="64" y="700" name="topleft"/>
   <outline>
     <component base="Epsilon"/>
     <component base="dasiavaria.case" xOffset="-536"/>

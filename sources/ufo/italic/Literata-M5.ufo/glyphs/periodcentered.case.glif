@@ -2,7 +2,7 @@
 <glyph name="periodcentered.case" format="2">
   <advance height="1485" width="231"/>
   <outline>
-    <component base="periodcentered" xOffset="12" yOffset="74"/>
+    <component base="periodcentered" xOffset="20" yOffset="74"/>
   </outline>
   <lib>
     <dict>

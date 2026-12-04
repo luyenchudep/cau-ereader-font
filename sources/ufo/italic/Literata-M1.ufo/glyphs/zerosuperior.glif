@@ -4,32 +4,32 @@
   <unicode hex="2070"/>
   <outline>
     <contour>
-      <point x="75" y="577" type="curve" smooth="yes"/>
-      <point x="75" y="439"/>
-      <point x="149" y="362"/>
-      <point x="257" y="362" type="curve" smooth="yes"/>
-      <point x="376" y="362"/>
-      <point x="470" y="470"/>
-      <point x="470" y="630" type="curve" smooth="yes"/>
-      <point x="470" y="760"/>
-      <point x="396" y="837"/>
-      <point x="294" y="837" type="curve" smooth="yes"/>
-      <point x="167" y="837"/>
-      <point x="75" y="736"/>
+      <point x="110" y="577" type="curve" smooth="yes"/>
+      <point x="95" y="439"/>
+      <point x="161" y="362"/>
+      <point x="269" y="362" type="curve" smooth="yes"/>
+      <point x="388" y="362"/>
+      <point x="494" y="470"/>
+      <point x="511" y="630" type="curve" smooth="yes"/>
+      <point x="525" y="760"/>
+      <point x="459" y="837"/>
+      <point x="357" y="837" type="curve" smooth="yes"/>
+      <point x="230" y="837"/>
+      <point x="128" y="736"/>
     </contour>
     <contour>
-      <point x="285" y="791" type="curve" smooth="yes"/>
-      <point x="350" y="791"/>
-      <point x="391" y="743"/>
-      <point x="391" y="628" type="curve" smooth="yes"/>
-      <point x="391" y="486"/>
-      <point x="336" y="411"/>
-      <point x="265" y="411" type="curve" smooth="yes"/>
-      <point x="196" y="411"/>
-      <point x="154" y="466"/>
-      <point x="154" y="583" type="curve" smooth="yes"/>
-      <point x="154" y="726"/>
-      <point x="204" y="791"/>
+      <point x="344" y="791" type="curve" smooth="yes"/>
+      <point x="409" y="791"/>
+      <point x="445" y="743"/>
+      <point x="432" y="628" type="curve" smooth="yes"/>
+      <point x="416" y="486"/>
+      <point x="353" y="411"/>
+      <point x="282" y="411" type="curve" smooth="yes"/>
+      <point x="213" y="411"/>
+      <point x="177" y="466"/>
+      <point x="190" y="583" type="curve" smooth="yes"/>
+      <point x="205" y="726"/>
+      <point x="263" y="791"/>
     </contour>
   </outline>
   <lib>

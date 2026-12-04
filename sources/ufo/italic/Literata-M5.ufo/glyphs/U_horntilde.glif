@@ -2,8 +2,8 @@
 <glyph name="Uhorntilde" format="2">
   <advance height="1485" width="790"/>
   <unicode hex="1EEE"/>
-  <anchor x="350" y="-30" name="bottom"/>
-  <anchor x="379" y="730" name="top"/>
+  <anchor x="319" y="-30" name="bottom"/>
+  <anchor x="431" y="730" name="top"/>
   <outline>
     <component base="Uhorn"/>
     <component base="tilde.case" xOffset="104"/>

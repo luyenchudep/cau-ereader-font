@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="I_acutecomb-cy" format="2">
   <advance height="1485" width="359"/>
-  <anchor x="183" y="-30" name="bottom"/>
-  <anchor x="209" y="730" name="top"/>
+  <anchor x="151" y="-30" name="bottom"/>
+  <anchor x="262" y="730" name="top"/>
   <outline>
     <component base="I-cy"/>
     <component base="acute.case" xOffset="-66"/>

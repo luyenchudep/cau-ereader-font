@@ -3,7 +3,7 @@
   <advance height="1485" width="741"/>
   <outline>
     <component base="hardsign-cy.sc"/>
-    <component base="grave" xOffset="50" yOffset="12"/>
+    <component base="grave" xOffset="51" yOffset="12"/>
   </outline>
   <lib>
     <dict>

@@ -2,10 +2,10 @@
 <glyph name="Eta" format="2">
   <advance height="1485" width="848"/>
   <unicode hex="0397"/>
-  <anchor x="415" y="-30" name="bottom"/>
-  <anchor x="449" y="730" name="top"/>
-  <anchor x="846" y="217" name="side"/>
-  <anchor x="14" y="730" name="topleft"/>
+  <anchor x="383" y="-30" name="bottom"/>
+  <anchor x="499" y="730" name="top"/>
+  <anchor x="841" y="217" name="side"/>
+  <anchor x="64" y="730" name="topleft"/>
   <outline>
     <component base="H"/>
   </outline>

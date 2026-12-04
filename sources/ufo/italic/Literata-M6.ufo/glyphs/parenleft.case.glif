@@ -2,7 +2,7 @@
 <glyph name="parenleft.case" format="2">
   <advance height="1485" width="459"/>
   <outline>
-    <component base="parenleft" xOffset="-5" yOffset="65"/>
+    <component base="parenleft" xOffset="2" yOffset="65"/>
   </outline>
   <lib>
     <dict>

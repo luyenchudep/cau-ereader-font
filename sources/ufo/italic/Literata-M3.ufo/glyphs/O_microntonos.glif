@@ -2,9 +2,9 @@
 <glyph name="Omicrontonos" format="2">
   <advance height="1485" width="693"/>
   <unicode hex="038C"/>
-  <anchor x="344" y="-30" name="bottom"/>
-  <anchor x="372" y="730" name="top"/>
-  <anchor x="54" y="700" name="topleft"/>
+  <anchor x="313" y="-30" name="bottom"/>
+  <anchor x="425" y="730" name="top"/>
+  <anchor x="103" y="700" name="topleft"/>
   <outline>
     <component base="Omicron"/>
     <component base="tonos.case" xOffset="-312"/>

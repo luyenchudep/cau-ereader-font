@@ -2,8 +2,8 @@
 <glyph name="Ihookabove" format="2">
   <advance height="1485" width="316"/>
   <unicode hex="1EC8"/>
-  <anchor x="158" y="-30" name="bottom"/>
-  <anchor x="189" y="730" name="top"/>
+  <anchor x="127" y="-30" name="bottom"/>
+  <anchor x="241" y="730" name="top"/>
   <outline>
     <component base="I"/>
     <component base="hook.case" xOffset="-85"/>

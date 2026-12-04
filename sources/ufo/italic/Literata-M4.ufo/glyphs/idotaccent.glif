@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="idotaccent" format="2">
   <advance height="1485" width="374"/>
-  <anchor x="164" y="-30" name="bottom"/>
+  <anchor x="134" y="-30" name="bottom"/>
   <outline>
     <component base="i"/>
   </outline>

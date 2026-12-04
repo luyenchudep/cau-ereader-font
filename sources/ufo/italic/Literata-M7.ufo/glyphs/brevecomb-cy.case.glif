@@ -1,31 +1,31 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="brevecomb-cy.case" format="2">
   <advance height="1485"/>
-  <anchor x="275" y="730" name="_top"/>
+  <anchor x="323" y="730" name="_top"/>
   <outline>
     <contour>
-      <point x="240" y="751" type="curve" smooth="yes"/>
-      <point x="316" y="751"/>
-      <point x="425" y="785"/>
-      <point x="489" y="848" type="curve"/>
-      <point x="477" y="860"/>
-      <point x="444" y="899"/>
-      <point x="444" y="900" type="curve"/>
-      <point x="400" y="858"/>
-      <point x="330" y="831"/>
-      <point x="287" y="831" type="curve" smooth="yes"/>
-      <point x="258" y="831"/>
-      <point x="244" y="843"/>
-      <point x="248" y="868" type="curve" smooth="yes"/>
-      <point x="255" y="917" type="line"/>
-      <point x="241" y="923"/>
-      <point x="202" y="934"/>
-      <point x="170" y="934" type="curve" smooth="yes"/>
-      <point x="108" y="934"/>
-      <point x="66" y="900"/>
-      <point x="66" y="851" type="curve" smooth="yes"/>
-      <point x="66" y="783"/>
-      <point x="132" y="751"/>
+      <point x="290" y="751" type="curve" smooth="yes"/>
+      <point x="366" y="751"/>
+      <point x="479" y="785"/>
+      <point x="550" y="848" type="curve"/>
+      <point x="539" y="860"/>
+      <point x="509" y="899"/>
+      <point x="510" y="900" type="curve"/>
+      <point x="461" y="858"/>
+      <point x="388" y="831"/>
+      <point x="345" y="831" type="curve" smooth="yes"/>
+      <point x="316" y="831"/>
+      <point x="303" y="843"/>
+      <point x="310" y="868" type="curve" smooth="yes"/>
+      <point x="322" y="917" type="line"/>
+      <point x="309" y="923"/>
+      <point x="271" y="934"/>
+      <point x="239" y="934" type="curve" smooth="yes"/>
+      <point x="177" y="934"/>
+      <point x="132" y="900"/>
+      <point x="127" y="851" type="curve" smooth="yes"/>
+      <point x="120" y="783"/>
+      <point x="182" y="751"/>
     </contour>
   </outline>
   <lib>

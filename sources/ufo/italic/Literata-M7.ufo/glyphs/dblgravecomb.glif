@@ -2,29 +2,29 @@
 <glyph name="dblgravecomb" format="2">
   <advance height="1485"/>
   <unicode hex="030F"/>
-  <anchor x="10" y="550" name="_top"/>
+  <anchor x="40" y="550" name="_top"/>
   <outline>
     <contour>
-      <point x="-23" y="688" type="curve" smooth="yes"/>
-      <point x="138" y="570" type="line"/>
-      <point x="187" y="618" type="line"/>
-      <point x="39" y="825" type="line"/>
-      <point x="-37" y="834"/>
-      <point x="-63" y="795"/>
-      <point x="-63" y="754" type="curve" smooth="yes"/>
-      <point x="-63" y="724"/>
-      <point x="-45" y="704"/>
+      <point x="20" y="688" type="curve" smooth="yes"/>
+      <point x="169" y="570" type="line"/>
+      <point x="223" y="618" type="line"/>
+      <point x="97" y="825" type="line"/>
+      <point x="22" y="834"/>
+      <point x="-8" y="795"/>
+      <point x="-13" y="754" type="curve" smooth="yes"/>
+      <point x="-16" y="724"/>
+      <point x="1" y="704"/>
     </contour>
     <contour>
-      <point x="-253" y="683" type="curve" smooth="yes"/>
-      <point x="-77" y="570" type="line"/>
-      <point x="-29" y="618" type="line"/>
-      <point x="-188" y="825" type="line"/>
-      <point x="-267" y="829"/>
-      <point x="-292" y="793"/>
-      <point x="-292" y="749" type="curve" smooth="yes"/>
-      <point x="-292" y="719"/>
-      <point x="-275" y="697"/>
+      <point x="-210" y="683" type="curve" smooth="yes"/>
+      <point x="-46" y="570" type="line"/>
+      <point x="7" y="618" type="line"/>
+      <point x="-130" y="825" type="line"/>
+      <point x="-209" y="829"/>
+      <point x="-238" y="793"/>
+      <point x="-242" y="749" type="curve" smooth="yes"/>
+      <point x="-245" y="719"/>
+      <point x="-230" y="697"/>
     </contour>
   </outline>
   <lib>

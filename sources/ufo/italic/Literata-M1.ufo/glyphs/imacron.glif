@@ -2,8 +2,8 @@
 <glyph name="imacron" format="2">
   <advance height="1485" width="303"/>
   <unicode hex="012B"/>
-  <anchor x="169" y="-30" name="bottom"/>
-  <anchor x="123" y="550" name="top"/>
+  <anchor x="137" y="-30" name="bottom"/>
+  <anchor x="155" y="550" name="top"/>
   <outline>
     <component base="idotless"/>
     <component base="macron" xOffset="-142"/>

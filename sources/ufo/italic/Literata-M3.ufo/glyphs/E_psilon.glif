@@ -2,9 +2,9 @@
 <glyph name="Epsilon" format="2">
   <advance height="1485" width="569"/>
   <unicode hex="0395"/>
-  <anchor x="285" y="-30" name="bottom"/>
-  <anchor x="315" y="730" name="top"/>
-  <anchor x="15" y="700" name="topleft"/>
+  <anchor x="254" y="-30" name="bottom"/>
+  <anchor x="368" y="730" name="top"/>
+  <anchor x="64" y="700" name="topleft"/>
   <outline>
     <component base="E"/>
   </outline>

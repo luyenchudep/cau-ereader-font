@@ -2,8 +2,8 @@
 <glyph name="zdotaccent" format="2">
   <advance height="1485" width="446"/>
   <unicode hex="017C"/>
-  <anchor x="205" y="-30" name="bottom"/>
-  <anchor x="231" y="550" name="top"/>
+  <anchor x="174" y="-30" name="bottom"/>
+  <anchor x="263" y="550" name="top"/>
   <outline>
     <component base="z"/>
     <component base="dotaccent" xOffset="-38"/>

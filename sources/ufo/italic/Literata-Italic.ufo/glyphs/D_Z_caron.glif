@@ -2,8 +2,8 @@
 <glyph name="DZcaron" format="2">
   <advance height="1485" width="1313"/>
   <unicode hex="01C4"/>
-  <anchor x="1005" y="-30" name="bottom"/>
-  <anchor x="1038" y="730" name="top"/>
+  <anchor x="973" y="-30" name="bottom"/>
+  <anchor x="1091" y="730" name="top"/>
   <outline>
     <component base="D"/>
     <component base="Zcaron" xOffset="699"/>

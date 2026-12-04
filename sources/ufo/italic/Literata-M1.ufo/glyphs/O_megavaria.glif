@@ -2,9 +2,9 @@
 <glyph name="Omegavaria" format="2">
   <advance height="1485" width="746"/>
   <unicode hex="1FFA"/>
-  <anchor x="369" y="-45" name="bottom"/>
-  <anchor x="765" y="217" name="side"/>
-  <anchor x="57" y="700" name="topleft"/>
+  <anchor x="335" y="-45" name="bottom"/>
+  <anchor x="760" y="217" name="side"/>
+  <anchor x="106" y="700" name="topleft"/>
   <outline>
     <component base="Omega"/>
     <component base="varia.case" xOffset="-266"/>

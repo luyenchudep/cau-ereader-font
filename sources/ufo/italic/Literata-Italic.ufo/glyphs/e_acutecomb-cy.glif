@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="e_acutecomb-cy" format="2">
   <advance height="1485" width="487"/>
-  <anchor x="269" y="550" name="top"/>
+  <anchor x="302" y="550" name="top"/>
   <outline>
     <component base="e-cy"/>
     <component base="acute"/>

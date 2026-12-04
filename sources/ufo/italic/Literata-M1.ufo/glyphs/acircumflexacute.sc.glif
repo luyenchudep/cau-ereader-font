@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="acircumflexacute.sc" format="2">
   <advance height="1485" width="618"/>
-  <anchor x="294" y="-30" name="bottom"/>
-  <anchor x="364" y="905" name="top"/>
+  <anchor x="262" y="-30" name="bottom"/>
+  <anchor x="410" y="905" name="top"/>
   <outline>
     <component base="a.sc"/>
-    <component base="circumflexcomb" xOffset="250" yOffset="33"/>
-    <component base="acute.case" xOffset="218" yOffset="-47"/>
+    <component base="circumflexcomb" xOffset="246" yOffset="33"/>
+    <component base="acute.case" xOffset="204" yOffset="-47"/>
   </outline>
   <lib>
     <dict>

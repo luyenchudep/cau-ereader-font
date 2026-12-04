@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="psiliperispomeni.case" format="2">
   <advance height="1485" width="501"/>
-  <anchor x="409" y="730" name="_topleft"/>
+  <anchor x="461" y="730" name="_topleft"/>
   <outline>
-    <component base="psiliperispomeni" xOffset="-5" yOffset="-157"/>
+    <component base="psiliperispomeni" xOffset="-22" yOffset="-157"/>
   </outline>
   <lib>
     <dict>

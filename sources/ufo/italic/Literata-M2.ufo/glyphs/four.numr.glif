@@ -2,7 +2,7 @@
 <glyph name="four.numr" format="2">
   <advance height="1485" width="415"/>
   <outline>
-    <component base="foursuperior" xOffset="-4" yOffset="-127"/>
+    <component base="foursuperior" xOffset="-17" yOffset="-127"/>
   </outline>
   <lib>
     <dict>

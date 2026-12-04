@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="dasiaperispomeni.case" format="2">
   <advance height="1485" width="501"/>
-  <anchor x="440" y="700" name="_topleft"/>
+  <anchor x="489" y="700" name="_topleft"/>
   <outline>
-    <component base="dasiaperispomeni" xOffset="-7" yOffset="-214"/>
+    <component base="dasiaperispomeni" xOffset="-31" yOffset="-214"/>
   </outline>
   <lib>
     <dict>

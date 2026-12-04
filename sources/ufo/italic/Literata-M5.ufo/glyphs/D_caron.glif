@@ -2,8 +2,8 @@
 <glyph name="Dcaron" format="2">
   <advance height="1485" width="677"/>
   <unicode hex="010E"/>
-  <anchor x="319" y="-30" name="bottom"/>
-  <anchor x="343" y="730" name="top"/>
+  <anchor x="288" y="-30" name="bottom"/>
+  <anchor x="395" y="730" name="top"/>
   <outline>
     <component base="D"/>
     <component base="caron.case" xOffset="68"/>

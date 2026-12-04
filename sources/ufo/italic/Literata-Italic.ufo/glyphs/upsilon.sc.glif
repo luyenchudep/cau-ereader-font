@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="upsilon.sc" format="2">
   <advance height="1485" width="592"/>
-  <anchor x="288" y="-30" name="bottom"/>
-  <anchor x="323" y="583" name="top"/>
+  <anchor x="256" y="-30" name="bottom"/>
+  <anchor x="359" y="583" name="top"/>
   <outline>
     <component base="y.sc"/>
   </outline>

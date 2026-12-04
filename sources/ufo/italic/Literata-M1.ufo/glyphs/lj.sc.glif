@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="lj.sc" format="2">
   <advance height="1485" width="836"/>
-  <anchor x="272" y="-30" name="bottom"/>
-  <anchor x="684" y="583" name="top"/>
+  <anchor x="240" y="-30" name="bottom"/>
+  <anchor x="720" y="583" name="top"/>
   <outline>
     <component base="l.sc"/>
     <component base="j.sc" xOffset="493"/>

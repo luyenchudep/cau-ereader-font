@@ -4,66 +4,66 @@
   <unicode hex="20A6"/>
   <outline>
     <contour>
-      <point x="531" y="-11" type="line"/>
-      <point x="623" y="0" type="line"/>
-      <point x="633" y="264" type="line"/>
-      <point x="751" y="264" type="line"/>
-      <point x="754" y="308" type="line"/>
-      <point x="635" y="308" type="line"/>
-      <point x="639" y="402" type="line"/>
-      <point x="762" y="402" type="line"/>
-      <point x="765" y="446" type="line"/>
-      <point x="641" y="446" type="line"/>
-      <point x="648" y="637" type="line"/>
-      <point x="733" y="654" type="line"/>
-      <point x="739" y="700" type="line"/>
-      <point x="502" y="700" type="line"/>
-      <point x="496" y="654" type="line"/>
-      <point x="581" y="637" type="line"/>
-      <point x="574" y="446" type="line"/>
-      <point x="408" y="446" type="line"/>
-      <point x="287" y="700" type="line"/>
-      <point x="90" y="700" type="line"/>
-      <point x="84" y="652" type="line"/>
-      <point x="163" y="641" type="line"/>
-      <point x="155" y="446" type="line"/>
-      <point x="54" y="446" type="line"/>
-      <point x="50" y="402" type="line"/>
-      <point x="153" y="402" type="line"/>
-      <point x="149" y="307" type="line"/>
-      <point x="42" y="307" type="line"/>
-      <point x="38" y="263" type="line"/>
-      <point x="147" y="263" type="line"/>
-      <point x="139" y="59" type="line"/>
-      <point x="58" y="46" type="line"/>
-      <point x="52" y="0" type="line"/>
-      <point x="295" y="0" type="line"/>
-      <point x="301" y="46" type="line"/>
-      <point x="207" y="59" type="line"/>
-      <point x="214" y="263" type="line"/>
-      <point x="399" y="264" type="line"/>
+      <point x="502" y="-11" type="line"/>
+      <point x="595" y="0" type="line"/>
+      <point x="634" y="264" type="line"/>
+      <point x="752" y="264" type="line"/>
+      <point x="760" y="308" type="line"/>
+      <point x="641" y="308" type="line"/>
+      <point x="655" y="402" type="line"/>
+      <point x="778" y="402" type="line"/>
+      <point x="786" y="446" type="line"/>
+      <point x="662" y="446" type="line"/>
+      <point x="690" y="637" type="line"/>
+      <point x="777" y="654" type="line"/>
+      <point x="788" y="700" type="line"/>
+      <point x="551" y="700" type="line"/>
+      <point x="540" y="654" type="line"/>
+      <point x="623" y="637" type="line"/>
+      <point x="595" y="446" type="line"/>
+      <point x="429" y="446" type="line"/>
+      <point x="336" y="700" type="line"/>
+      <point x="139" y="700" type="line"/>
+      <point x="128" y="652" type="line"/>
+      <point x="205" y="641" type="line"/>
+      <point x="176" y="446" type="line"/>
+      <point x="75" y="446" type="line"/>
+      <point x="66" y="402" type="line"/>
+      <point x="169" y="402" type="line"/>
+      <point x="154" y="307" type="line"/>
+      <point x="47" y="307" type="line"/>
+      <point x="39" y="263" type="line"/>
+      <point x="148" y="263" type="line"/>
+      <point x="118" y="59" type="line"/>
+      <point x="35" y="46" type="line"/>
+      <point x="24" y="0" type="line"/>
+      <point x="267" y="0" type="line"/>
+      <point x="278" y="46" type="line"/>
+      <point x="186" y="59" type="line"/>
+      <point x="215" y="263" type="line"/>
+      <point x="400" y="264" type="line"/>
     </contour>
     <contour>
-      <point x="216" y="307" type="line"/>
-      <point x="219" y="402" type="line"/>
-      <point x="332" y="402" type="line"/>
-      <point x="377" y="307" type="line"/>
+      <point x="221" y="307" type="line"/>
+      <point x="235" y="402" type="line"/>
+      <point x="348" y="402" type="line"/>
+      <point x="382" y="307" type="line"/>
     </contour>
     <contour>
-      <point x="563" y="119" type="line"/>
-      <point x="494" y="264" type="line"/>
-      <point x="568" y="264" type="line"/>
+      <point x="548" y="119" type="line"/>
+      <point x="495" y="264" type="line"/>
+      <point x="569" y="264" type="line"/>
     </contour>
     <contour>
-      <point x="221" y="446" type="line"/>
-      <point x="227" y="619" type="line"/>
-      <point x="310" y="446" type="line"/>
+      <point x="242" y="446" type="line"/>
+      <point x="267" y="619" type="line"/>
+      <point x="331" y="446" type="line"/>
     </contour>
     <contour>
-      <point x="473" y="308" type="line"/>
-      <point x="429" y="402" type="line"/>
-      <point x="573" y="402" type="line"/>
-      <point x="570" y="308" type="line"/>
+      <point x="479" y="308" type="line"/>
+      <point x="445" y="402" type="line"/>
+      <point x="589" y="402" type="line"/>
+      <point x="576" y="308" type="line"/>
     </contour>
   </outline>
   <lib>

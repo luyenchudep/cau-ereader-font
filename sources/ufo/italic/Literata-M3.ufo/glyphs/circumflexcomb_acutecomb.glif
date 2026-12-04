@@ -2,7 +2,7 @@
 <glyph name="circumflexcomb_acutecomb" format="2">
   <anchor x="0" y="550" name="_top"/>
   <outline>
-    <component base="circumflex" xOffset="-332"/>
-    <component base="acute.case" xOffset="-140" yOffset="-92"/>
+    <component base="circumflex" xOffset="-372"/>
+    <component base="acute.case" xOffset="-192" yOffset="-92"/>
   </outline>
 </glyph>

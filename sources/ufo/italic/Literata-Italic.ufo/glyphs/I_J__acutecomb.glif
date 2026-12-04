@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="IJ_acutecomb" format="2">
   <advance height="1485" width="726"/>
-  <anchor x="183" y="-30" name="bottom"/>
-  <anchor x="568" y="730" name="top"/>
+  <anchor x="151" y="-30" name="bottom"/>
+  <anchor x="621" y="730" name="top"/>
   <outline>
     <component base="Iacute"/>
     <component base="J" xOffset="359"/>

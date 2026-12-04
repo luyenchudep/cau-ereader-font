@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="hcircumflex.sc" format="2">
   <advance height="1485" width="782"/>
-  <anchor x="382" y="-30" name="bottom"/>
-  <anchor x="409" y="583" name="top"/>
+  <anchor x="350" y="-30" name="bottom"/>
+  <anchor x="444" y="583" name="top"/>
   <outline>
     <component base="h.sc"/>
-    <component base="circumflexcomb" xOffset="399" yOffset="33"/>
+    <component base="circumflexcomb" xOffset="403" yOffset="33"/>
   </outline>
   <lib>
     <dict>

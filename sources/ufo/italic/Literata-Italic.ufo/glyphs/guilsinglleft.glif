@@ -4,21 +4,21 @@
   <unicode hex="2039"/>
   <outline>
     <contour>
-      <point x="276" y="445" type="curve"/>
-      <point x="243" y="470" type="line"/>
-      <point x="193" y="411"/>
-      <point x="125" y="349"/>
-      <point x="57" y="299" type="curve"/>
-      <point x="47" y="242" type="line"/>
-      <point x="108" y="196"/>
-      <point x="164" y="142"/>
-      <point x="235" y="57" type="curve"/>
-      <point x="270" y="83" type="line"/>
-      <point x="221" y="168"/>
-      <point x="188" y="215"/>
-      <point x="140" y="269" type="curve"/>
-      <point x="197" y="329"/>
-      <point x="236" y="379"/>
+      <point x="297" y="445" type="curve"/>
+      <point x="267" y="470" type="line"/>
+      <point x="210" y="411"/>
+      <point x="136" y="349"/>
+      <point x="62" y="299" type="curve"/>
+      <point x="46" y="242" type="line"/>
+      <point x="101" y="196"/>
+      <point x="152" y="142"/>
+      <point x="214" y="57" type="curve"/>
+      <point x="251" y="83" type="line"/>
+      <point x="212" y="168"/>
+      <point x="184" y="215"/>
+      <point x="141" y="269" type="curve"/>
+      <point x="205" y="329"/>
+      <point x="249" y="379"/>
     </contour>
   </outline>
   <lib>

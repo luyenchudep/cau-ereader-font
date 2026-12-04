@@ -4,7 +4,7 @@
   <unicode hex="003A"/>
   <outline>
     <component base="period" xOffset="-4"/>
-    <component base="period" xOffset="13" yOffset="391"/>
+    <component base="period" xOffset="56" yOffset="391"/>
   </outline>
   <lib>
     <dict>

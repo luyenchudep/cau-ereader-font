@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="zdotbelow.sc" format="2">
   <advance height="1485" width="515"/>
-  <anchor x="252" y="-30" name="bottom"/>
-  <anchor x="291" y="583" name="top"/>
+  <anchor x="221" y="-30" name="bottom"/>
+  <anchor x="327" y="583" name="top"/>
   <outline>
     <component base="z.sc"/>
     <component base="dotbelowcomb" xOffset="262"/>

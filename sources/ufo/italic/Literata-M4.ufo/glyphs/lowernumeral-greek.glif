@@ -3,7 +3,7 @@
   <advance height="1485" width="330"/>
   <unicode hex="0375"/>
   <outline>
-    <component base="numeral-greek" xScale="-1.0" yxScale="-0.052369276656035954" yScale="-1.0" xOffset="359.0" yOffset="581.0"/>
+    <component base="numeral-greek" xScale="-1.0" yxScale="-0.052369276656035954" yScale="-1.0" xOffset="366" yOffset="581.0"/>
   </outline>
   <lib>
     <dict>

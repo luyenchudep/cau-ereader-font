@@ -2,8 +2,8 @@
 <glyph name="Ldotbelow" format="2">
   <advance height="1485" width="584"/>
   <unicode hex="1E36"/>
-  <anchor x="309" y="-30" name="bottom"/>
-  <anchor x="215" y="730" name="top"/>
+  <anchor x="277" y="-30" name="bottom"/>
+  <anchor x="268" y="730" name="top"/>
   <outline>
     <component base="L"/>
     <component base="dotbelowcomb" xOffset="319"/>

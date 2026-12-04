@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="e_acutecomb-cy.sc" format="2">
   <advance height="1485" width="524"/>
-  <anchor x="297" y="587" name="top"/>
+  <anchor x="334" y="587" name="top"/>
   <outline>
     <component base="e-cy.sc"/>
-    <component base="acute" xOffset="29" yOffset="37"/>
+    <component base="acute" xOffset="33" yOffset="37"/>
   </outline>
   <lib>
     <dict>

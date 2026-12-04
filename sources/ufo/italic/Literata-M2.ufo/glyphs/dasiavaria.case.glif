@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="dasiavaria.case" format="2">
   <advance height="1485" width="674"/>
-  <anchor x="539" y="730" name="_topleft"/>
+  <anchor x="591" y="730" name="_topleft"/>
   <outline>
-    <component base="dasiavaria" xOffset="-1" yOffset="-38"/>
+    <component base="dasiavaria" xOffset="-5" yOffset="-38"/>
   </outline>
   <lib>
     <dict>

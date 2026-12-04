@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="udotbelow.sc" format="2">
   <advance height="1485" width="661"/>
-  <anchor x="314" y="-30" name="bottom"/>
-  <anchor x="351" y="583" name="top"/>
+  <anchor x="282" y="-30" name="bottom"/>
+  <anchor x="387" y="583" name="top"/>
   <outline>
     <component base="u.sc"/>
     <component base="dotbelowcomb" xOffset="324"/>

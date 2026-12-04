@@ -2,12 +2,12 @@
 <glyph name="abrevetilde" format="2">
   <advance height="1485" width="630"/>
   <unicode hex="1EB5"/>
-  <anchor x="308" y="-30" name="bottom"/>
-  <anchor x="339" y="909" name="top"/>
+  <anchor x="276" y="-30" name="bottom"/>
+  <anchor x="412" y="913" name="top"/>
   <outline>
     <component base="a"/>
     <component base="breve" xOffset="59" yOffset="-22"/>
-    <component base="tilde.case.stack" xOffset="61" yOffset="3"/>
+    <component base="tilde.case.stack" xOffset="76" yOffset="7"/>
   </outline>
   <lib>
     <dict>

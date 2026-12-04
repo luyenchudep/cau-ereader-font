@@ -2,7 +2,7 @@
 <glyph name="circumflexcomb_tildecomb.case" format="2">
   <anchor x="0" y="730" name="_top"/>
   <outline>
-    <component base="circumflex.case" xOffset="-275" yOffset="-21"/>
-    <component base="tilde.case.stack" xOffset="-272" yOffset="155"/>
+    <component base="circumflex.case" xOffset="-327" yOffset="-21"/>
+    <component base="tilde.case.stack" xOffset="-310" yOffset="155"/>
   </outline>
 </glyph>

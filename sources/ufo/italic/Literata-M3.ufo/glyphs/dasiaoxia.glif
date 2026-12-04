@@ -2,7 +2,7 @@
 <glyph name="dasiaoxia" format="2">
   <advance height="1485" width="643"/>
   <unicode hex="1FDE"/>
-  <anchor x="327" y="550" name="_top"/>
+  <anchor x="360" y="550" name="_top"/>
   <outline>
     <component base="oxia" xOffset="152" yOffset="-1"/>
     <component base="dasia" yOffset="-1"/>

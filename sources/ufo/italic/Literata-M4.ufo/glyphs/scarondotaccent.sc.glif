@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="scarondotaccent.sc" format="2">
   <advance height="1485" width="606"/>
-  <anchor x="274" y="-30" name="bottom"/>
-  <anchor x="326" y="583" name="top"/>
+  <anchor x="244" y="-30" name="bottom"/>
+  <anchor x="360" y="583" name="top"/>
   <outline>
     <component base="s.sc"/>
-    <component base="caroncomb" xOffset="316" yOffset="33"/>
-    <component base="dotaccent.case" xOffset="54" yOffset="83"/>
+    <component base="caroncomb" xOffset="320" yOffset="33"/>
+    <component base="dotaccent.case" xOffset="62" yOffset="83"/>
   </outline>
   <lib>
     <dict>

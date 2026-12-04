@@ -2,8 +2,8 @@
 <glyph name="Zdotbelow" format="2">
   <advance height="1485" width="614"/>
   <unicode hex="1E92"/>
-  <anchor x="306" y="-30" name="bottom"/>
-  <anchor x="339" y="730" name="top"/>
+  <anchor x="274" y="-30" name="bottom"/>
+  <anchor x="392" y="730" name="top"/>
   <outline>
     <component base="Z"/>
     <component base="dotbelowcomb" xOffset="316"/>

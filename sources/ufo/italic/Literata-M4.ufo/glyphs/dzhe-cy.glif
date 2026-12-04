@@ -2,18 +2,18 @@
 <glyph name="dzhe-cy" format="2">
   <advance height="1485" width="683"/>
   <unicode hex="045F"/>
-  <anchor x="336" y="-30" name="bottom"/>
-  <anchor x="325" y="550" name="top"/>
+  <anchor x="306" y="-30" name="bottom"/>
+  <anchor x="356" y="550" name="top"/>
   <outline>
     <contour>
-      <point x="443" y="-22" type="curve"/>
-      <point x="306" y="2" type="line"/>
-      <point x="294" y="-81"/>
-      <point x="271" y="-142"/>
-      <point x="226" y="-213" type="curve"/>
-      <point x="293" y="-245" type="line"/>
-      <point x="361" y="-193"/>
-      <point x="419" y="-112"/>
+      <point x="414" y="-22" type="curve"/>
+      <point x="279" y="2" type="line"/>
+      <point x="259" y="-81"/>
+      <point x="229" y="-142"/>
+      <point x="176" y="-213" type="curve"/>
+      <point x="241" y="-245" type="line"/>
+      <point x="314" y="-193"/>
+      <point x="380" y="-112"/>
     </contour>
     <component base="u"/>
   </outline>

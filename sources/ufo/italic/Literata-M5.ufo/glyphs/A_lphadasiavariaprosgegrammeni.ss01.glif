@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Alphadasiavariaprosgegrammeni.ss01" format="2">
   <advance height="1485" width="1049"/>
-  <anchor x="457" y="730" name="top"/>
-  <anchor x="770" y="217" name="side"/>
-  <anchor x="319" y="730" name="topleft"/>
+  <anchor x="509" y="730" name="top"/>
+  <anchor x="766" y="217" name="side"/>
+  <anchor x="371" y="730" name="topleft"/>
   <outline>
     <component base="Alpha" xOffset="107"/>
     <component base="dasiavaria.case" xOffset="-210"/>

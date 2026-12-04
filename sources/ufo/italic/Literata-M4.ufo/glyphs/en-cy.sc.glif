@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="en-cy.sc" format="2">
   <advance height="1485" width="765"/>
-  <anchor x="368" y="-30" name="bottom"/>
-  <anchor x="402" y="583" name="top"/>
+  <anchor x="338" y="-30" name="bottom"/>
+  <anchor x="436" y="583" name="top"/>
   <outline>
     <component base="h.sc"/>
   </outline>

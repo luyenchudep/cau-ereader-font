@@ -2,11 +2,11 @@
 <glyph name="ldotbelowmacron" format="2">
   <advance height="1485" width="358"/>
   <unicode hex="1E39"/>
-  <anchor x="177" y="-30" name="bottom"/>
-  <anchor x="151" y="760" name="top"/>
+  <anchor x="145" y="-30" name="bottom"/>
+  <anchor x="205" y="760" name="top"/>
   <outline>
     <component base="l"/>
-    <component base="macron.case" xOffset="-124" yOffset="30"/>
+    <component base="macron.case" xOffset="-121" yOffset="30"/>
     <component base="dotbelowcomb" xOffset="187"/>
   </outline>
   <lib>

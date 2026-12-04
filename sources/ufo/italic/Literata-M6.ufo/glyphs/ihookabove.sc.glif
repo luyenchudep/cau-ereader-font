@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ihookabove.sc" format="2">
   <advance height="1485" width="398"/>
-  <anchor x="183" y="-30" name="bottom"/>
-  <anchor x="205" y="583" name="top"/>
+  <anchor x="151" y="-30" name="bottom"/>
+  <anchor x="240" y="583" name="top"/>
   <outline>
     <component base="i.sc"/>
-    <component base="hookabovecomb" xOffset="190" yOffset="33"/>
+    <component base="hookabovecomb" xOffset="194" yOffset="33"/>
   </outline>
   <lib>
     <dict>

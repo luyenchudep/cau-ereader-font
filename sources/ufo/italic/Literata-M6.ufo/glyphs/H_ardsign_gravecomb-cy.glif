@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Hardsign_gravecomb-cy" format="2">
   <advance height="1485" width="821"/>
-  <anchor x="283" y="730" name="top"/>
+  <anchor x="333" y="730" name="top"/>
   <outline>
     <component base="Hardsign-cy"/>
     <component base="grave.case" xOffset="6"/>

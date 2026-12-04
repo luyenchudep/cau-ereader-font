@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ebreve.sc" format="2">
   <advance height="1485" width="553"/>
-  <anchor x="278" y="-30" name="bottom"/>
-  <anchor x="286" y="583" name="top"/>
+  <anchor x="246" y="-30" name="bottom"/>
+  <anchor x="322" y="583" name="top"/>
   <outline>
     <component base="e.sc"/>
-    <component base="brevecomb" xOffset="275" yOffset="33"/>
+    <component base="brevecomb" xOffset="279" yOffset="33"/>
   </outline>
   <lib>
     <dict>

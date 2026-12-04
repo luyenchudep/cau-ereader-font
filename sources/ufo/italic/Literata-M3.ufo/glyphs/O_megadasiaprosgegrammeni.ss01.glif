@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Omegadasiaprosgegrammeni.ss01" format="2">
   <advance height="1485" width="1083"/>
-  <anchor x="459" y="-45" name="bottom"/>
-  <anchor x="816" y="217" name="side"/>
-  <anchor x="156" y="700" name="topleft"/>
+  <anchor x="426" y="-45" name="bottom"/>
+  <anchor x="812" y="217" name="side"/>
+  <anchor x="205" y="700" name="topleft"/>
   <outline>
     <component base="Omega" xOffset="126"/>
     <component base="dasia.case" xOffset="-203"/>

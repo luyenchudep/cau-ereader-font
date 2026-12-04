@@ -2,9 +2,9 @@
 <glyph name="Alphadasiaoxia" format="2">
   <advance height="1485" width="1050"/>
   <unicode hex="1F0D"/>
-  <anchor x="665" y="730" name="top"/>
-  <anchor x="1068" y="217" name="side"/>
-  <anchor x="435" y="700" name="topleft"/>
+  <anchor x="713" y="730" name="top"/>
+  <anchor x="1063" y="217" name="side"/>
+  <anchor x="480" y="700" name="topleft"/>
   <outline>
     <component base="Alpha" xOffset="217"/>
     <component base="dasiaoxia.case" xOffset="-134"/>

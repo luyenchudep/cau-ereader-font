@@ -2,8 +2,8 @@
 <glyph name="alphaperispomeniypogegrammeni" format="2">
   <advance height="1485" width="612"/>
   <unicode hex="1FB7"/>
-  <anchor x="233" y="-30" name="bottom"/>
-  <anchor x="272" y="550" name="top"/>
+  <anchor x="202" y="-30" name="bottom"/>
+  <anchor x="305" y="550" name="top"/>
   <outline>
     <component base="alpha"/>
     <component base="perispomeni" xOffset="4"/>

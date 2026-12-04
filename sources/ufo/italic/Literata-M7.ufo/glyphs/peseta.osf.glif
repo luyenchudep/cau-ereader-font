@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="peseta.osf" format="2">
   <advance height="1485" width="1885"/>
-  <anchor x="1566" y="-31" name="bottom"/>
-  <anchor x="1597" y="561" name="top"/>
+  <anchor x="1535" y="-31" name="bottom"/>
+  <anchor x="1628" y="561" name="top"/>
   <outline>
     <component base="P"/>
     <component base="t" xOffset="798"/>

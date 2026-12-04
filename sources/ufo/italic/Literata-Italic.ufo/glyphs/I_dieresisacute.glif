@@ -2,11 +2,11 @@
 <glyph name="Idieresisacute" format="2">
   <advance height="1485" width="359"/>
   <unicode hex="1E2E"/>
-  <anchor x="183" y="-30" name="bottom"/>
-  <anchor x="209" y="730" name="top"/>
+  <anchor x="151" y="-30" name="bottom"/>
+  <anchor x="262" y="730" name="top"/>
   <outline>
     <component base="I"/>
-    <component base="acute.case" xOffset="-64" yOffset="185"/>
+    <component base="acute.case" xOffset="-44" yOffset="185"/>
     <component base="dieresis.case" xOffset="-66"/>
   </outline>
   <lib>

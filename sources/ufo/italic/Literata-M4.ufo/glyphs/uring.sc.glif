@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uring.sc" format="2">
   <advance height="1485" width="769"/>
-  <anchor x="357" y="-30" name="bottom"/>
-  <anchor x="396" y="583" name="top"/>
+  <anchor x="327" y="-30" name="bottom"/>
+  <anchor x="430" y="583" name="top"/>
   <outline>
     <component base="u.sc"/>
-    <component base="ringcomb" xOffset="386" yOffset="33"/>
+    <component base="ringcomb" xOffset="390" yOffset="33"/>
   </outline>
   <lib>
     <dict>

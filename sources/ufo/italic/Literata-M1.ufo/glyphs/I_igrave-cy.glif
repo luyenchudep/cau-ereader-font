@@ -2,7 +2,7 @@
 <glyph name="Iigrave-cy" format="2">
   <advance height="1485" width="842"/>
   <unicode hex="040D"/>
-  <anchor x="455" y="730" name="top"/>
+  <anchor x="507" y="730" name="top"/>
   <outline>
     <component base="Ii-cy"/>
     <component base="grave.case" xOffset="180"/>

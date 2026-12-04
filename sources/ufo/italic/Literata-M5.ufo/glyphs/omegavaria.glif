@@ -2,8 +2,8 @@
 <glyph name="omegavaria" format="2">
   <advance height="1485" width="692"/>
   <unicode hex="1F7C"/>
-  <anchor x="342" y="-30" name="bottom"/>
-  <anchor x="380" y="550" name="top"/>
+  <anchor x="311" y="-30" name="bottom"/>
+  <anchor x="412" y="550" name="top"/>
   <outline>
     <component base="omega"/>
     <component base="varia" xOffset="109"/>

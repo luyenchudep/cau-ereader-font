@@ -3,7 +3,7 @@
   <advance height="1485" width="231"/>
   <unicode hex="0387"/>
   <outline>
-    <component base="periodcentered" yxScale="0.052369276656035954" xOffset="-12.0" yOffset="120.0"/>
+    <component base="periodcentered" yxScale="0.052369276656035954" xOffset="1" yOffset="120.0"/>
   </outline>
   <lib>
     <dict>

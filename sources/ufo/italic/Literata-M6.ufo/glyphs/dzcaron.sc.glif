@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="dzcaron.sc" format="2">
   <advance height="1485" width="1292"/>
-  <anchor x="999" y="-30" name="bottom"/>
-  <anchor x="1010" y="583" name="top"/>
+  <anchor x="967" y="-30" name="bottom"/>
+  <anchor x="1045" y="583" name="top"/>
   <outline>
     <component base="d.sc"/>
     <component base="zcaron.sc" xOffset="717"/>

@@ -2,12 +2,12 @@
 <glyph name="abrevegrave" format="2">
   <advance height="1485" width="630"/>
   <unicode hex="1EB1"/>
-  <anchor x="308" y="-30" name="bottom"/>
-  <anchor x="332" y="923" name="top"/>
+  <anchor x="276" y="-30" name="bottom"/>
+  <anchor x="390" y="918" name="top"/>
   <outline>
     <component base="a"/>
     <component base="breve" xOffset="59" yOffset="-22"/>
-    <component base="grave.case" xOffset="35" yOffset="-32"/>
+    <component base="grave.case" xOffset="43" yOffset="-37"/>
   </outline>
   <lib>
     <dict>

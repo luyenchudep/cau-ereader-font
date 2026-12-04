@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ij_acutecomb.sc" format="2">
   <advance height="1485" width="567"/>
-  <anchor x="142" y="-30" name="bottom"/>
-  <anchor x="444" y="583" name="top"/>
+  <anchor x="111" y="-30" name="bottom"/>
+  <anchor x="480" y="583" name="top"/>
   <outline>
     <component base="iacute.sc"/>
     <component base="j.sc" xOffset="290"/>
-    <component base="acute" xOffset="176" yOffset="33"/>
+    <component base="acute" xOffset="180" yOffset="33"/>
   </outline>
   <lib>
     <dict>

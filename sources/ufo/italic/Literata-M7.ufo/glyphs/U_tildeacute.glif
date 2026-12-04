@@ -2,12 +2,12 @@
 <glyph name="Utildeacute" format="2">
   <advance height="1485" width="920"/>
   <unicode hex="1E78"/>
-  <anchor x="444" y="-30" name="bottom"/>
-  <anchor x="487" y="730" name="top"/>
+  <anchor x="413" y="-30" name="bottom"/>
+  <anchor x="535" y="730" name="top"/>
   <outline>
     <component base="U"/>
     <component base="tilde.case" xOffset="212"/>
-    <component base="acute.case" xOffset="206" yOffset="249"/>
+    <component base="acute.case" xOffset="232" yOffset="249"/>
   </outline>
   <lib>
     <dict>

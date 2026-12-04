@@ -2,10 +2,10 @@
 <glyph name="Abrevetilde" format="2">
   <advance height="1485" width="833"/>
   <unicode hex="1EB4"/>
-  <anchor x="463" y="1149" name="top"/>
+  <anchor x="552" y="1152" name="top"/>
   <outline>
     <component base="A"/>
-    <component base="tilde.case.stack" xOffset="179" yOffset="218"/>
+    <component base="tilde.case.stack" xOffset="217" yOffset="221"/>
     <component base="breve.case" xOffset="173" yOffset="-22"/>
   </outline>
   <lib>

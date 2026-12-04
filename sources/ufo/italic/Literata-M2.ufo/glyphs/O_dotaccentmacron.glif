@@ -2,12 +2,12 @@
 <glyph name="Odotaccentmacron" format="2">
   <advance height="1485" width="714"/>
   <unicode hex="0230"/>
-  <anchor x="354" y="-30" name="bottom"/>
-  <anchor x="381" y="730" name="top"/>
+  <anchor x="322" y="-30" name="bottom"/>
+  <anchor x="433" y="730" name="top"/>
   <outline>
     <component base="O"/>
     <component base="dotaccent.case" xOffset="106"/>
-    <component base="macron.case" xOffset="111" yOffset="173"/>
+    <component base="macron.case" xOffset="130" yOffset="173"/>
   </outline>
   <lib>
     <dict>

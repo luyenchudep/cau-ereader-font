@@ -2,11 +2,11 @@
 <glyph name="Acircumflexhookabove" format="2">
   <advance height="1485" width="774"/>
   <unicode hex="1EA8"/>
-  <anchor x="442" y="1037" name="top"/>
+  <anchor x="498" y="1037" name="top"/>
   <outline>
     <component base="A"/>
     <component base="hook.case.stack" xOffset="343" yOffset="53"/>
-    <component base="circumflex.case" xOffset="19"/>
+    <component base="circumflex.case" xOffset="14"/>
   </outline>
   <lib>
     <dict>

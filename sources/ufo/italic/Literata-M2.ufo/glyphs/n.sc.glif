@@ -1,30 +1,30 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="n.sc" format="2">
   <advance height="1485" width="590"/>
-  <anchor x="282" y="-30" name="bottom"/>
-  <anchor x="316" y="583" name="top"/>
+  <anchor x="250" y="-30" name="bottom"/>
+  <anchor x="352" y="583" name="top"/>
   <outline>
     <contour>
-      <point x="464" y="97" type="line"/>
-      <point x="217" y="563" type="line"/>
-      <point x="69" y="563" type="line"/>
-      <point x="68" y="544" type="line"/>
-      <point x="132" y="533" type="line"/>
-      <point x="111" y="27" type="line"/>
-      <point x="43" y="18" type="line"/>
-      <point x="41" y="0" type="line"/>
-      <point x="213" y="0" type="line"/>
-      <point x="214" y="18" type="line"/>
-      <point x="140" y="27" type="line"/>
-      <point x="156" y="501" type="line"/>
-      <point x="429" y="-10" type="line"/>
-      <point x="487" y="0" type="line"/>
-      <point x="508" y="533" type="line"/>
-      <point x="578" y="544" type="line"/>
-      <point x="579" y="563" type="line"/>
-      <point x="414" y="563" type="line"/>
-      <point x="413" y="544" type="line"/>
-      <point x="480" y="533" type="line"/>
+      <point x="447" y="97" type="line"/>
+      <point x="250" y="563" type="line"/>
+      <point x="102" y="563" type="line"/>
+      <point x="100" y="544" type="line"/>
+      <point x="162" y="533" type="line"/>
+      <point x="86" y="27" type="line"/>
+      <point x="17" y="18" type="line"/>
+      <point x="13" y="0" type="line"/>
+      <point x="185" y="0" type="line"/>
+      <point x="188" y="18" type="line"/>
+      <point x="115" y="27" type="line"/>
+      <point x="183" y="501" type="line"/>
+      <point x="400" y="-10" type="line"/>
+      <point x="459" y="0" type="line"/>
+      <point x="538" y="533" type="line"/>
+      <point x="610" y="544" type="line"/>
+      <point x="612" y="563" type="line"/>
+      <point x="447" y="563" type="line"/>
+      <point x="445" y="544" type="line"/>
+      <point x="510" y="533" type="line"/>
     </contour>
   </outline>
   <lib>

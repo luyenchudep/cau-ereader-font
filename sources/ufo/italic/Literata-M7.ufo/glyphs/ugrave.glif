@@ -2,11 +2,11 @@
 <glyph name="ugrave" format="2">
   <advance height="1485" width="735"/>
   <unicode hex="00F9"/>
-  <anchor x="371" y="-31" name="bottom"/>
-  <anchor x="357" y="561" name="top"/>
+  <anchor x="340" y="-31" name="bottom"/>
+  <anchor x="388" y="561" name="top"/>
   <outline>
     <component base="u"/>
-    <component base="grave" xOffset="89" yOffset="11"/>
+    <component base="grave" xOffset="90" yOffset="11"/>
   </outline>
   <lib>
     <dict>

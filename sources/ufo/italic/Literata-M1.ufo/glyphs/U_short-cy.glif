@@ -3,7 +3,7 @@
   <advance height="1485" width="689"/>
   <unicode hex="040E"/>
   <guideline x="426" y="858" angle="0"/>
-  <anchor x="390" y="730" name="top"/>
+  <anchor x="442" y="730" name="top"/>
   <outline>
     <component base="U-cy"/>
     <component base="brevecomb-cy.case" xOffset="115"/>

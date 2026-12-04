@@ -4,8 +4,8 @@
   <unicode hex="215D"/>
   <outline>
     <component base="fraction" xOffset="446"/>
-    <component base="eightsuperior" xOffset="659" yOffset="-374"/>
-    <component base="fivesuperior" xOffset="36" yOffset="-127"/>
+    <component base="eightsuperior" xOffset="618" yOffset="-374"/>
+    <component base="fivesuperior" xOffset="23" yOffset="-127"/>
   </outline>
   <lib>
     <dict>

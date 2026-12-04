@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="oxia.case" format="2">
   <advance height="1485" width="498"/>
-  <anchor x="379" y="700" name="_topleft"/>
+  <anchor x="428" y="700" name="_topleft"/>
   <outline>
-    <component base="oxia" xOffset="-3" yOffset="-85"/>
+    <component base="oxia" xOffset="-12" yOffset="-85"/>
   </outline>
   <lib>
     <dict>

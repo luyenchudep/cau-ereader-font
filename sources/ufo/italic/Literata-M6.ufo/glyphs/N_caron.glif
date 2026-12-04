@@ -2,8 +2,8 @@
 <glyph name="Ncaron" format="2">
   <advance height="1485" width="705"/>
   <unicode hex="0147"/>
-  <anchor x="337" y="-30" name="bottom"/>
-  <anchor x="393" y="730" name="top"/>
+  <anchor x="305" y="-30" name="bottom"/>
+  <anchor x="443" y="730" name="top"/>
   <outline>
     <component base="N"/>
     <component base="caron.case" xOffset="118"/>

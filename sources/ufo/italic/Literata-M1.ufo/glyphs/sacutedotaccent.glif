@@ -2,12 +2,12 @@
 <glyph name="sacutedotaccent" format="2">
   <advance height="1485" width="478"/>
   <unicode hex="1E65"/>
-  <anchor x="226" y="-30" name="bottom"/>
-  <anchor x="261" y="550" name="top"/>
+  <anchor x="194" y="-30" name="bottom"/>
+  <anchor x="293" y="550" name="top"/>
   <outline>
     <component base="s"/>
     <component base="acutecomb" xOffset="251"/>
-    <component base="dotaccent.case" xOffset="-10" yOffset="28"/>
+    <component base="dotaccent.case" xOffset="-7" yOffset="28"/>
   </outline>
   <lib>
     <dict>

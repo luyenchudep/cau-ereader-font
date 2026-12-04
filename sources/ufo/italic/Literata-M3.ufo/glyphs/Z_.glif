@@ -2,30 +2,30 @@
 <glyph name="Z" format="2">
   <advance height="1485" width="595"/>
   <unicode hex="005A"/>
-  <anchor x="299" y="-30" name="bottom"/>
-  <anchor x="325" y="730" name="top"/>
+  <anchor x="268" y="-30" name="bottom"/>
+  <anchor x="378" y="730" name="top"/>
   <outline>
     <contour>
-      <point x="558" y="657" type="line"/>
-      <point x="552" y="700" type="line"/>
-      <point x="115" y="700" type="line"/>
-      <point x="91" y="537" type="line"/>
-      <point x="126" y="532" type="line"/>
-      <point x="145" y="591" type="line" smooth="yes"/>
-      <point x="168" y="661"/>
-      <point x="195" y="661"/>
-      <point x="244" y="661" type="curve" smooth="yes"/>
-      <point x="505" y="661" type="line"/>
-      <point x="64" y="38" type="line"/>
-      <point x="61" y="0" type="line"/>
-      <point x="527" y="0" type="line"/>
-      <point x="552" y="167" type="line"/>
-      <point x="516" y="167" type="line"/>
-      <point x="501" y="114" type="line" smooth="yes"/>
-      <point x="480" y="39"/>
-      <point x="455" y="39"/>
-      <point x="402" y="39" type="curve" smooth="yes"/>
-      <point x="120" y="39" type="line"/>
+      <point x="603" y="657" type="line"/>
+      <point x="601" y="700" type="line"/>
+      <point x="164" y="700" type="line"/>
+      <point x="123" y="537" type="line"/>
+      <point x="156" y="532" type="line"/>
+      <point x="182" y="591" type="line" smooth="yes"/>
+      <point x="213" y="661"/>
+      <point x="240" y="661"/>
+      <point x="289" y="661" type="curve" smooth="yes"/>
+      <point x="550" y="661" type="line"/>
+      <point x="40" y="38" type="line"/>
+      <point x="33" y="0" type="line"/>
+      <point x="499" y="0" type="line"/>
+      <point x="543" y="167" type="line"/>
+      <point x="507" y="167" type="line"/>
+      <point x="486" y="114" type="line" smooth="yes"/>
+      <point x="456" y="39"/>
+      <point x="431" y="39"/>
+      <point x="378" y="39" type="curve" smooth="yes"/>
+      <point x="96" y="39" type="line"/>
     </contour>
   </outline>
   <lib>

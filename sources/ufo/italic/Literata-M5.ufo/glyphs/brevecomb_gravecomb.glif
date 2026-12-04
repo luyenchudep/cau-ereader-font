@@ -2,7 +2,7 @@
 <glyph name="brevecomb_gravecomb" format="2">
   <anchor x="0" y="550" name="_top"/>
   <outline>
-    <component base="breve" xOffset="-268" yOffset="-32"/>
-    <component base="grave.case" xOffset="-291" yOffset="-103"/>
+    <component base="breve" xOffset="-300" yOffset="-32"/>
+    <component base="grave.case" xOffset="-324" yOffset="-108"/>
   </outline>
 </glyph>

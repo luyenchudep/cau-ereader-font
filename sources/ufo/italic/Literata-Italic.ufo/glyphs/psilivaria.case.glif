@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="psilivaria.case" format="2">
   <advance height="1485" width="682"/>
-  <anchor x="539" y="700" name="_topleft"/>
+  <anchor x="588" y="700" name="_topleft"/>
   <outline>
-    <component base="psilivaria" xOffset="-3" yOffset="-82"/>
+    <component base="psilivaria" xOffset="-12" yOffset="-82"/>
   </outline>
   <lib>
     <dict>

@@ -2,9 +2,9 @@
 <glyph name="Omicronvaria" format="2">
   <advance height="1485" width="851"/>
   <unicode hex="1FF8"/>
-  <anchor x="491" y="-30" name="bottom"/>
-  <anchor x="518" y="730" name="top"/>
-  <anchor x="191" y="730" name="topleft"/>
+  <anchor x="459" y="-30" name="bottom"/>
+  <anchor x="570" y="730" name="top"/>
+  <anchor x="243" y="730" name="topleft"/>
   <outline>
     <component base="Omicron" xOffset="137"/>
     <component base="varia.case" xOffset="-105"/>

@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="umacrondieresis.sc" format="2">
   <advance height="1485" width="618"/>
-  <anchor x="305" y="-30" name="bottom"/>
-  <anchor x="325" y="583" name="top"/>
+  <anchor x="274" y="-30" name="bottom"/>
+  <anchor x="361" y="583" name="top"/>
   <outline>
     <component base="u.sc"/>
-    <component base="macroncomb" xOffset="315" yOffset="33"/>
-    <component base="dieresis.case" xOffset="58" yOffset="11"/>
+    <component base="macroncomb" xOffset="319" yOffset="33"/>
+    <component base="dieresis.case" xOffset="59" yOffset="11"/>
   </outline>
   <lib>
     <dict>

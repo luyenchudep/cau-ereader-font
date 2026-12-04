@@ -2,10 +2,10 @@
 <glyph name="wdieresis" format="2">
   <advance height="1485" width="933"/>
   <unicode hex="1E85"/>
-  <anchor x="496" y="561" name="top"/>
+  <anchor x="527" y="561" name="top"/>
   <outline>
     <component base="w"/>
-    <component base="dieresiscomb" xOffset="486" yOffset="11"/>
+    <component base="dieresiscomb" xOffset="487" yOffset="11"/>
   </outline>
   <lib>
     <dict>

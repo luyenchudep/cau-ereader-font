@@ -2,12 +2,12 @@
 <glyph name="Upsilondieresis" format="2">
   <advance height="1485" width="765"/>
   <unicode hex="03AB"/>
-  <anchor x="374" y="-30" name="bottom"/>
-  <anchor x="430" y="730" name="top"/>
-  <anchor x="-13" y="730" name="topleft"/>
+  <anchor x="342" y="-30" name="bottom"/>
+  <anchor x="480" y="730" name="top"/>
+  <anchor x="37" y="730" name="topleft"/>
   <outline>
     <component base="Upsilon"/>
-    <component base="dieresiscomb" xOffset="420" yOffset="180"/>
+    <component base="dieresiscomb" xOffset="440" yOffset="180"/>
   </outline>
   <lib>
     <dict>

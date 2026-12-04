@@ -4,20 +4,20 @@
   <unicode hex="0028"/>
   <outline>
     <contour>
-      <point x="84" y="284" type="curve" smooth="yes"/>
-      <point x="84" y="90"/>
-      <point x="176" y="-52"/>
-      <point x="339" y="-225" type="curve"/>
-      <point x="429" y="-173" type="line"/>
-      <point x="360" y="-76"/>
-      <point x="312" y="71"/>
-      <point x="312" y="249" type="curve" smooth="yes"/>
-      <point x="312" y="435"/>
-      <point x="366" y="652"/>
-      <point x="473" y="786" type="curve"/>
-      <point x="397" y="839" type="line"/>
-      <point x="233" y="716"/>
-      <point x="84" y="487"/>
+      <point x="86" y="284" type="curve" smooth="yes"/>
+      <point x="66" y="90"/>
+      <point x="144" y="-52"/>
+      <point x="289" y="-225" type="curve"/>
+      <point x="384" y="-173" type="line"/>
+      <point x="325" y="-76"/>
+      <point x="292" y="71"/>
+      <point x="311" y="249" type="curve" smooth="yes"/>
+      <point x="330" y="435"/>
+      <point x="406" y="652"/>
+      <point x="527" y="786" type="curve"/>
+      <point x="456" y="839" type="line"/>
+      <point x="280" y="716"/>
+      <point x="107" y="487"/>
     </contour>
   </outline>
   <lib>

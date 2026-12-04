@@ -2,13 +2,13 @@
 <glyph name="verticallinemod" format="2">
   <advance height="1485" width="506"/>
   <unicode hex="02C8"/>
-  <anchor x="271" y="550" name="_top"/>
+  <anchor x="303" y="550" name="_top"/>
   <outline>
     <contour>
-      <point x="260" y="755" type="line"/>
-      <point x="255" y="582" type="line"/>
-      <point x="289" y="582" type="line"/>
-      <point x="294" y="755" type="line"/>
+      <point x="314" y="755" type="line"/>
+      <point x="291" y="582" type="line"/>
+      <point x="325" y="582" type="line"/>
+      <point x="348" y="755" type="line"/>
     </contour>
   </outline>
   <lib>

@@ -2,9 +2,9 @@
 <glyph name="Omicronpsilioxia" format="2">
   <advance height="1485" width="675"/>
   <unicode hex="1F4C"/>
-  <anchor x="341" y="-30" name="bottom"/>
-  <anchor x="359" y="730" name="top"/>
-  <anchor x="54" y="730" name="topleft"/>
+  <anchor x="310" y="-30" name="bottom"/>
+  <anchor x="411" y="730" name="top"/>
+  <anchor x="106" y="730" name="topleft"/>
   <outline>
     <component base="Omicron"/>
     <component base="psilioxia.case" xOffset="-393"/>

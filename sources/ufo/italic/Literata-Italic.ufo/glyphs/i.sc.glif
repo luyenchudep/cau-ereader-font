@@ -2,22 +2,22 @@
 <glyph name="i.sc" format="2">
   <advance height="1485" width="326"/>
   <guideline x="320" y="517" angle="0"/>
-  <anchor x="163" y="-30" name="bottom"/>
-  <anchor x="185" y="583" name="top"/>
+  <anchor x="131" y="-30" name="bottom"/>
+  <anchor x="221" y="583" name="top"/>
   <outline>
     <contour>
-      <point x="142" y="503" type="line"/>
-      <point x="123" y="50" type="line"/>
-      <point x="53" y="40" type="line"/>
-      <point x="48" y="0" type="line"/>
-      <point x="285" y="0" type="line"/>
-      <point x="290" y="40" type="line"/>
-      <point x="209" y="50" type="line"/>
-      <point x="226" y="504" type="line"/>
-      <point x="299" y="517" type="line"/>
-      <point x="304" y="557" type="line"/>
-      <point x="74" y="557" type="line"/>
-      <point x="69" y="517" type="line"/>
+      <point x="170" y="503" type="line"/>
+      <point x="101" y="50" type="line"/>
+      <point x="29" y="40" type="line"/>
+      <point x="20" y="0" type="line"/>
+      <point x="257" y="0" type="line"/>
+      <point x="266" y="40" type="line"/>
+      <point x="187" y="50" type="line"/>
+      <point x="254" y="504" type="line"/>
+      <point x="328" y="517" type="line"/>
+      <point x="337" y="557" type="line"/>
+      <point x="107" y="557" type="line"/>
+      <point x="98" y="517" type="line"/>
     </contour>
   </outline>
   <lib>

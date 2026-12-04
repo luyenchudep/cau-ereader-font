@@ -2,11 +2,11 @@
 <glyph name="ushort-cy" format="2">
   <advance height="1485" width="639"/>
   <unicode hex="045E"/>
-  <anchor x="496" y="-31" name="bottom"/>
-  <anchor x="339" y="561" name="top"/>
+  <anchor x="465" y="-31" name="bottom"/>
+  <anchor x="370" y="561" name="top"/>
   <outline>
     <component base="u-cy"/>
-    <component base="brevecomb-cy" xOffset="329" yOffset="11"/>
+    <component base="brevecomb-cy" xOffset="330" yOffset="11"/>
   </outline>
   <lib>
     <dict>

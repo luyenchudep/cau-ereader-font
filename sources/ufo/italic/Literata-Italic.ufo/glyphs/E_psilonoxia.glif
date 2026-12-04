@@ -2,9 +2,9 @@
 <glyph name="Epsilonoxia" format="2">
   <advance height="1485" width="593"/>
   <unicode hex="1FC9"/>
-  <anchor x="309" y="-30" name="bottom"/>
-  <anchor x="339" y="730" name="top"/>
-  <anchor x="15" y="700" name="topleft"/>
+  <anchor x="277" y="-30" name="bottom"/>
+  <anchor x="392" y="730" name="top"/>
+  <anchor x="64" y="700" name="topleft"/>
   <outline>
     <component base="Epsilon"/>
     <component base="oxia.case" xOffset="-364"/>

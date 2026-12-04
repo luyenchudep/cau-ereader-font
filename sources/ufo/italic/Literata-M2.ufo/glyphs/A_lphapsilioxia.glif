@@ -2,9 +2,9 @@
 <glyph name="Alphapsilioxia" format="2">
   <advance height="1485" width="797"/>
   <unicode hex="1F0C"/>
-  <anchor x="487" y="730" name="top"/>
-  <anchor x="816" y="217" name="side"/>
-  <anchor x="318" y="730" name="topleft"/>
+  <anchor x="539" y="730" name="top"/>
+  <anchor x="812" y="217" name="side"/>
+  <anchor x="370" y="730" name="topleft"/>
   <outline>
     <component base="Alpha" xOffset="106"/>
     <component base="psilioxia.case" xOffset="-160"/>

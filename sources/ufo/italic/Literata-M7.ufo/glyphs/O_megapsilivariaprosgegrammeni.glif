@@ -2,13 +2,13 @@
 <glyph name="Omegapsilivariaprosgegrammeni" format="2">
   <advance height="1485" width="806"/>
   <unicode hex="1FAA"/>
-  <anchor x="386" y="-45" name="bottom"/>
-  <anchor x="825" y="217" name="side"/>
-  <anchor x="49" y="700" name="topleft"/>
+  <anchor x="354" y="-45" name="bottom"/>
+  <anchor x="820" y="217" name="side"/>
+  <anchor x="94" y="700" name="topleft"/>
   <outline>
     <component base="Omega"/>
     <component base="psilivaria.case" xOffset="-537"/>
-    <component base="ypogegrammeni" xOffset="279" yOffset="-15"/>
+    <component base="ypogegrammeni" xOffset="278" yOffset="-15"/>
   </outline>
   <lib>
     <dict>

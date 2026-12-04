@@ -2,9 +2,9 @@
 <glyph name="Upsilondasiaperispomeni" format="2">
   <advance height="1485" width="722"/>
   <unicode hex="1F5F"/>
-  <anchor x="367" y="-30" name="bottom"/>
-  <anchor x="396" y="730" name="top"/>
-  <anchor x="-10" y="700" name="topleft"/>
+  <anchor x="335" y="-30" name="bottom"/>
+  <anchor x="448" y="730" name="top"/>
+  <anchor x="39" y="700" name="topleft"/>
   <outline>
     <component base="Upsilon"/>
     <component base="dasiaperispomeni.case" xOffset="-444"/>

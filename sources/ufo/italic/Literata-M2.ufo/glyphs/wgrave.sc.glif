@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="wgrave.sc" format="2">
   <advance height="1485" width="813"/>
-  <anchor x="425" y="583" name="top"/>
+  <anchor x="461" y="583" name="top"/>
   <outline>
     <component base="w.sc"/>
-    <component base="gravecomb" xOffset="415" yOffset="33"/>
+    <component base="gravecomb" xOffset="419" yOffset="33"/>
   </outline>
   <lib>
     <dict>

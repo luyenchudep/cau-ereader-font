@@ -2,9 +2,9 @@
 <glyph name="Alphadasiaperispomeni" format="2">
   <advance height="1485" width="1017"/>
   <unicode hex="1F0F"/>
-  <anchor x="654" y="730" name="top"/>
-  <anchor x="1036" y="217" name="side"/>
-  <anchor x="455" y="700" name="topleft"/>
+  <anchor x="704" y="730" name="top"/>
+  <anchor x="1032" y="217" name="side"/>
+  <anchor x="501" y="700" name="topleft"/>
   <outline>
     <component base="Alpha" xOffset="243"/>
     <component base="dasiaperispomeni.case" xOffset="-28"/>

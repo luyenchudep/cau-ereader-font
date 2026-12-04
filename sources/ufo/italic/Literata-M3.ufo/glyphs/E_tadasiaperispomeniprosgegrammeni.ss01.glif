@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Etadasiaperispomeniprosgegrammeni.ss01" format="2">
   <advance height="1485" width="1313"/>
-  <anchor x="689" y="-30" name="bottom"/>
-  <anchor x="713" y="730" name="top"/>
-  <anchor x="1046" y="217" name="side"/>
-  <anchor x="344" y="700" name="topleft"/>
+  <anchor x="658" y="-30" name="bottom"/>
+  <anchor x="766" y="730" name="top"/>
+  <anchor x="1042" y="217" name="side"/>
+  <anchor x="393" y="700" name="topleft"/>
   <outline>
     <component base="Eta" xOffset="330"/>
     <component base="dasiaperispomeni.case" xOffset="-82"/>

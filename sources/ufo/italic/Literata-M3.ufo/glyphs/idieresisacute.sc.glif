@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="idieresisacute.sc" format="2">
   <advance height="1485" width="290"/>
-  <anchor x="142" y="-30" name="bottom"/>
-  <anchor x="165" y="583" name="top"/>
+  <anchor x="111" y="-30" name="bottom"/>
+  <anchor x="201" y="583" name="top"/>
   <outline>
     <component base="i.sc"/>
-    <component base="dieresiscomb" xOffset="155" yOffset="33"/>
-    <component base="acute.case" xOffset="-108" yOffset="58"/>
+    <component base="dieresiscomb" xOffset="159" yOffset="33"/>
+    <component base="acute.case" xOffset="-101" yOffset="58"/>
   </outline>
   <lib>
     <dict>

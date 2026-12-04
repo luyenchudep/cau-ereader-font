@@ -2,8 +2,8 @@
 <glyph name="Hbrevebelow" format="2">
   <advance height="1485" width="717"/>
   <unicode hex="1E2A"/>
-  <anchor x="359" y="-30" name="bottom"/>
-  <anchor x="383" y="730" name="top"/>
+  <anchor x="328" y="-30" name="bottom"/>
+  <anchor x="436" y="730" name="top"/>
   <outline>
     <component base="H"/>
     <component base="brevebelowcomb" xOffset="369"/>

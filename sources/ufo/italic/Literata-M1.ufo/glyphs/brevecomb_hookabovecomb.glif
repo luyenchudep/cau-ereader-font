@@ -2,7 +2,7 @@
 <glyph name="brevecomb_hookabovecomb" format="2">
   <anchor x="0" y="550" name="_top"/>
   <outline>
-    <component base="breve" xOffset="-266" yOffset="-22"/>
-    <component base="hook.case.stack" xOffset="-264" yOffset="-33"/>
+    <component base="breve" xOffset="-298" yOffset="-22"/>
+    <component base="hook.case.stack" xOffset="-287" yOffset="-25"/>
   </outline>
 </glyph>

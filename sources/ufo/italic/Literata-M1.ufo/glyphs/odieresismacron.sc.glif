@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="odieresismacron.sc" format="2">
   <advance height="1485" width="653"/>
-  <anchor x="319" y="-30" name="bottom"/>
-  <anchor x="338" y="583" name="top"/>
+  <anchor x="287" y="-30" name="bottom"/>
+  <anchor x="374" y="583" name="top"/>
   <outline>
     <component base="o.sc"/>
-    <component base="dieresiscomb" xOffset="328" yOffset="33"/>
-    <component base="macroncomb" xOffset="329" yOffset="220"/>
+    <component base="dieresiscomb" xOffset="332" yOffset="33"/>
+    <component base="macroncomb" xOffset="353" yOffset="220"/>
   </outline>
   <lib>
     <dict>

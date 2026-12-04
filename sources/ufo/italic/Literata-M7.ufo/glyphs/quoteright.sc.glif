@@ -2,7 +2,7 @@
 <glyph name="quoteright.sc" format="2">
   <advance height="1485" width="367"/>
   <outline>
-    <component base="quoteright" xOffset="13" yOffset="-70"/>
+    <component base="quoteright" xOffset="6" yOffset="-70"/>
   </outline>
   <lib>
     <dict>

@@ -2,9 +2,9 @@
 <glyph name="Epsilonpsilivaria" format="2">
   <advance height="1485" width="583"/>
   <unicode hex="1F1A"/>
-  <anchor x="312" y="-30" name="bottom"/>
-  <anchor x="322" y="730" name="top"/>
-  <anchor x="15" y="730" name="topleft"/>
+  <anchor x="280" y="-30" name="bottom"/>
+  <anchor x="374" y="730" name="top"/>
+  <anchor x="67" y="730" name="topleft"/>
   <outline>
     <component base="Epsilon"/>
     <component base="psilivaria.case" xOffset="-497"/>

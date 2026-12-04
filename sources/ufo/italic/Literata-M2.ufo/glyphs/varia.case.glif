@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="varia.case" format="2">
   <advance height="1485" width="476"/>
-  <anchor x="296" y="730" name="_topleft"/>
+  <anchor x="348" y="730" name="_topleft"/>
   <outline>
-    <component base="varia" xOffset="-1" yOffset="-39"/>
+    <component base="varia" xOffset="-5" yOffset="-39"/>
   </outline>
   <lib>
     <dict>

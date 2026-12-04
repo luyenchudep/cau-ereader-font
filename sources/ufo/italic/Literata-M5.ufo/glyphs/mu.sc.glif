@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="mu.sc" format="2">
   <advance height="1485" width="733"/>
-  <anchor x="352" y="-30" name="bottom"/>
+  <anchor x="321" y="-30" name="bottom"/>
   <outline>
     <component base="m.sc"/>
   </outline>

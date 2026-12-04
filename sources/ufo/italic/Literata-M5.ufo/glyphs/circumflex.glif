@@ -2,21 +2,21 @@
 <glyph name="circumflex" format="2">
   <advance height="1485" width="500"/>
   <unicode hex="02C6"/>
-  <anchor x="269" y="550" name="_top"/>
+  <anchor x="301" y="550" name="_top"/>
   <outline>
     <contour>
-      <point x="409" y="594" type="line"/>
-      <point x="299" y="745" type="line"/>
-      <point x="293" y="749"/>
-      <point x="283" y="752"/>
-      <point x="276" y="752" type="curve" smooth="yes"/>
-      <point x="261" y="752"/>
-      <point x="251" y="743"/>
-      <point x="240" y="729" type="curve" smooth="yes"/>
-      <point x="135" y="594" type="line"/>
-      <point x="141" y="587" type="line"/>
-      <point x="274" y="695" type="line"/>
-      <point x="403" y="587" type="line"/>
+      <point x="446" y="594" type="line"/>
+      <point x="352" y="745" type="line"/>
+      <point x="346" y="749"/>
+      <point x="336" y="752"/>
+      <point x="329" y="752" type="curve" smooth="yes"/>
+      <point x="314" y="752"/>
+      <point x="304" y="743"/>
+      <point x="292" y="729" type="curve" smooth="yes"/>
+      <point x="172" y="594" type="line"/>
+      <point x="177" y="587" type="line"/>
+      <point x="322" y="695" type="line"/>
+      <point x="439" y="587" type="line"/>
     </contour>
   </outline>
   <lib>

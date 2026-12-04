@@ -2,11 +2,11 @@
 <glyph name="aringacute" format="2">
   <advance height="1485" width="575"/>
   <unicode hex="01FB"/>
-  <anchor x="274" y="-30" name="bottom"/>
-  <anchor x="295" y="550" name="top"/>
+  <anchor x="242" y="-30" name="bottom"/>
+  <anchor x="327" y="550" name="top"/>
   <outline>
     <component base="a"/>
-    <component base="acute.case" xOffset="6" yOffset="50"/>
+    <component base="acute.case" xOffset="11" yOffset="50"/>
     <component base="ring" xOffset="27"/>
   </outline>
   <lib>

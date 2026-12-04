@@ -2,7 +2,7 @@
 <glyph name="gsingle" format="2">
   <advance height="1485" width="723"/>
   <unicode hex="0261"/>
-  <anchor x="378" y="561" name="top"/>
+  <anchor x="409" y="561" name="top"/>
   <outline>
     <component base="g"/>
   </outline>

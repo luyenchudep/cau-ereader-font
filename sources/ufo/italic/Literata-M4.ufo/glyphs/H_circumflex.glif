@@ -2,8 +2,8 @@
 <glyph name="Hcircumflex" format="2">
   <advance height="1485" width="844"/>
   <unicode hex="0124"/>
-  <anchor x="411" y="-30" name="bottom"/>
-  <anchor x="447" y="730" name="top"/>
+  <anchor x="381" y="-30" name="bottom"/>
+  <anchor x="497" y="730" name="top"/>
   <outline>
     <component base="H"/>
     <component base="circumflex.case" xOffset="172"/>

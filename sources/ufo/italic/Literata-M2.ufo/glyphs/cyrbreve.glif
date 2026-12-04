@@ -2,7 +2,7 @@
 <glyph name="cyrbreve" format="2">
   <advance height="1485" width="600"/>
   <unicode hex="F6D4"/>
-  <anchor x="308" y="550" name="_top"/>
+  <anchor x="340" y="550" name="_top"/>
   <outline>
     <component base="brevecomb-cy" xOffset="298"/>
   </outline>

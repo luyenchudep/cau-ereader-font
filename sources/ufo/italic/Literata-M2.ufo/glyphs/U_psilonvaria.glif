@@ -2,9 +2,9 @@
 <glyph name="Upsilonvaria" format="2">
   <advance height="1485" width="658"/>
   <unicode hex="1FEA"/>
-  <anchor x="331" y="-30" name="bottom"/>
-  <anchor x="374" y="730" name="top"/>
-  <anchor x="-10" y="730" name="topleft"/>
+  <anchor x="299" y="-30" name="bottom"/>
+  <anchor x="426" y="730" name="top"/>
+  <anchor x="42" y="730" name="topleft"/>
   <outline>
     <component base="Upsilon"/>
     <component base="varia.case" xOffset="-306"/>

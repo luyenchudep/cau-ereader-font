@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="llinebelow.sc" format="2">
   <advance height="1485" width="483"/>
-  <anchor x="256" y="-30" name="bottom"/>
-  <anchor x="182" y="583" name="top"/>
+  <anchor x="224" y="-30" name="bottom"/>
+  <anchor x="218" y="583" name="top"/>
   <outline>
     <component base="l.sc"/>
     <component base="macronbelowcomb" xOffset="266"/>

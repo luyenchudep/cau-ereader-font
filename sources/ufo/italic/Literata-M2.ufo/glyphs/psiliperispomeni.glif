@@ -2,9 +2,9 @@
 <glyph name="psiliperispomeni" format="2">
   <advance height="1485" width="500"/>
   <unicode hex="1FCF"/>
-  <anchor x="243" y="550" name="_top"/>
+  <anchor x="275" y="550" name="_top"/>
   <outline>
-    <component base="tilde" xOffset="6" yOffset="172"/>
+    <component base="tilde" xOffset="25" yOffset="172"/>
     <component base="psili" xOffset="6"/>
   </outline>
   <lib>

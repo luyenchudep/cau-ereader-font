@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="u_gravecomb-cy.sc" format="2">
   <advance height="1485" width="590"/>
-  <anchor x="341" y="587" name="top"/>
+  <anchor x="377" y="587" name="top"/>
   <outline>
     <component base="u-cy.sc"/>
-    <component base="grave" xOffset="83" yOffset="37"/>
+    <component base="grave" xOffset="87" yOffset="37"/>
   </outline>
   <lib>
     <dict>

@@ -2,12 +2,12 @@
 <glyph name="Ocircumflexgrave" format="2">
   <advance height="1485" width="693"/>
   <unicode hex="1ED2"/>
-  <anchor x="344" y="-30" name="bottom"/>
-  <anchor x="378" y="997" name="top"/>
+  <anchor x="313" y="-30" name="bottom"/>
+  <anchor x="436" y="997" name="top"/>
   <outline>
     <component base="O"/>
-    <component base="grave.case" xOffset="229" yOffset="63"/>
-    <component base="circumflex.case" xOffset="58"/>
+    <component base="grave.case" xOffset="232" yOffset="63"/>
+    <component base="circumflex.case" xOffset="56"/>
   </outline>
   <lib>
     <dict>

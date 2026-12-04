@@ -3,18 +3,18 @@
   <advance height="1485" width="500"/>
   <unicode hex="0060"/>
   <guideline x="307" y="580" angle="0"/>
-  <anchor x="268" y="550" name="_top"/>
+  <anchor x="300" y="550" name="_top"/>
   <outline>
     <contour>
-      <point x="341" y="596" type="line"/>
-      <point x="221" y="774" type="line"/>
-      <point x="182" y="776"/>
-      <point x="158" y="754"/>
-      <point x="158" y="733" type="curve" smooth="yes"/>
-      <point x="158" y="717"/>
-      <point x="167" y="702"/>
-      <point x="187" y="688" type="curve" smooth="yes"/>
-      <point x="331" y="585" type="line"/>
+      <point x="378" y="596" type="line"/>
+      <point x="277" y="774" type="line"/>
+      <point x="239" y="776"/>
+      <point x="212" y="754"/>
+      <point x="210" y="733" type="curve" smooth="yes"/>
+      <point x="208" y="717"/>
+      <point x="216" y="702"/>
+      <point x="234" y="688" type="curve" smooth="yes"/>
+      <point x="367" y="585" type="line"/>
     </contour>
   </outline>
   <lib>

@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="abrevehookabove.sc" format="2">
   <advance height="1485" width="695"/>
-  <anchor x="286" y="-30" name="bottom"/>
-  <anchor x="374" y="1070" name="top"/>
+  <anchor x="256" y="-30" name="bottom"/>
+  <anchor x="435" y="1083" name="top"/>
   <outline>
     <component base="a.sc"/>
-    <component base="brevecomb" xOffset="354" yOffset="33"/>
-    <component base="hook.case.stack" xOffset="93" yOffset="86"/>
+    <component base="brevecomb" xOffset="357" yOffset="33"/>
+    <component base="hook.case.stack" xOffset="114" yOffset="99"/>
   </outline>
   <lib>
     <dict>

@@ -2,10 +2,10 @@
 <glyph name="Abrevehookabove" format="2">
   <advance height="1485" width="833"/>
   <unicode hex="1EB2"/>
-  <anchor x="457" y="1174" name="top"/>
+  <anchor x="529" y="1183" name="top"/>
   <outline>
     <component base="A"/>
-    <component base="hook.case.stack" xOffset="174" yOffset="190"/>
+    <component base="hook.case.stack" xOffset="206" yOffset="199"/>
     <component base="breve.case" xScale="1.0043" yScale="1.0043" xOffset="173" yOffset="-22"/>
   </outline>
   <lib>

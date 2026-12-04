@@ -2,9 +2,9 @@
 <glyph name="Omicronpsilivaria" format="2">
   <advance height="1485" width="714"/>
   <unicode hex="1F4A"/>
-  <anchor x="354" y="-30" name="bottom"/>
-  <anchor x="381" y="730" name="top"/>
-  <anchor x="54" y="730" name="topleft"/>
+  <anchor x="322" y="-30" name="bottom"/>
+  <anchor x="433" y="730" name="top"/>
+  <anchor x="106" y="730" name="topleft"/>
   <outline>
     <component base="Omicron"/>
     <component base="psilivaria.case" xOffset="-458"/>

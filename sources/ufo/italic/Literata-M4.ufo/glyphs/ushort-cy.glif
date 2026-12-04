@@ -2,8 +2,8 @@
 <glyph name="ushort-cy" format="2">
   <advance height="1485" width="598"/>
   <unicode hex="045E"/>
-  <anchor x="465" y="-30" name="bottom"/>
-  <anchor x="316" y="550" name="top"/>
+  <anchor x="435" y="-30" name="bottom"/>
+  <anchor x="347" y="550" name="top"/>
   <outline>
     <component base="u-cy"/>
     <component base="brevecomb-cy" xOffset="306"/>

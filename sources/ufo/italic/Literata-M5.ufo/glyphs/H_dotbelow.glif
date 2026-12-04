@@ -2,8 +2,8 @@
 <glyph name="Hdotbelow" format="2">
   <advance height="1485" width="709"/>
   <unicode hex="1E24"/>
-  <anchor x="358" y="-30" name="bottom"/>
-  <anchor x="387" y="730" name="top"/>
+  <anchor x="327" y="-30" name="bottom"/>
+  <anchor x="439" y="730" name="top"/>
   <outline>
     <component base="H"/>
     <component base="dotbelowcomb" xOffset="368"/>

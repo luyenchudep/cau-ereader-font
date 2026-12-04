@@ -2,8 +2,8 @@
 <glyph name="etatonos" format="2">
   <advance height="1485" width="538"/>
   <unicode hex="03AE"/>
-  <anchor x="138" y="-30" name="bottom"/>
-  <anchor x="309" y="551" name="top"/>
+  <anchor x="106" y="-30" name="bottom"/>
+  <anchor x="342" y="551" name="top"/>
   <outline>
     <component base="eta"/>
     <component base="tonos" xOffset="83" yOffset="1"/>

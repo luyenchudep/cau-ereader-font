@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="breveinvertedcomb.case" format="2">
   <advance height="1485"/>
-  <anchor x="15" y="731" name="_top"/>
+  <anchor x="68" y="731" name="_top"/>
   <outline>
-    <component base="breve.case" xScale="-1.0" yScale="-1.0" xOffset="297.0" yOffset="1679.0"/>
+    <component base="breve.case" xScale="-1.0" yScale="-1.0" xOffset="425" yOffset="1679.0"/>
   </outline>
   <lib>
     <dict>

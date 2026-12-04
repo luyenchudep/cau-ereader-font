@@ -3,13 +3,14 @@
 End-to-end build pipeline for Cau and Cau Comfort fonts.
 
 Steps (all paths relative to repository root):
-  1. tools/vn_marks.py      (idempotent Vietnamese double-diacritic placement + NFD ccmp)
+  1. tools/slant.py         (idempotent parametric italic slant across 8 italic masters)
   2. tools/spacing_fix.py   (idempotent horn spacing, confusable kerns, flattened stack marks)
-  3. tools/make_comfort.py  (derive Comfort UFOs into build/sources_comfort/)
-  4. fontmake               (compile 4 Variable Fonts into build/variable/)
-  5. tools/ereader_fix.py   (instantiate & optimize 8 static e-reader TTFs into build/ttf/)
-  6. tools/check_book.py    (validate all 8 static TTFs)
-  7. tools/proof_book.py    (optional, with --proof, renders PNG proofs into build/proof/)
+  3. tools/vn_marks.py      (idempotent Vietnamese double-diacritic placement + NFD ccmp)
+  4. tools/make_comfort.py  (derive Comfort UFOs into build/sources_comfort/)
+  5. fontmake               (compile 4 Variable Fonts into build/variable/)
+  6. tools/ereader_fix.py   (instantiate & optimize 8 static e-reader TTFs into build/ttf/)
+  7. tools/check_book.py    (validate all 8 static TTFs)
+  8. tools/proof_book.py    (optional, with --proof, renders PNG proofs into build/proof/)
 
 Usage:
   python build.py
@@ -67,7 +68,8 @@ def build_variable_font(ds_rel: Path, out_rel: Path) -> Tuple[str, float]:
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
     parser = argparse.ArgumentParser(description="Build Cau and Cau Comfort variable & static e-reader fonts.")
-    parser.add_argument("--version", default="0.300", help="Static font version string (default: 0.300)")
+    parser.add_argument("--version", default="0.400", help="Static font version string (default: 0.400)")
+    parser.add_argument("--slant", type=float, default=None, help="Override italic target slant angle (degrees)")
     parser.add_argument("--proof", action="store_true", help="Also render PNG proofs into build/proof/")
     parser.add_argument("--skip-check", action="store_true", help="Skip check_book.py validation")
     parser.add_argument("--jobs", type=int, default=2, help="Parallel fontmake VF builds (default: 2)")
@@ -75,20 +77,18 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
 
     t_all = time.perf_counter()
     py = sys.executable
-    total_steps = 7 if args.proof else 6
+    total_steps = 8 if args.proof else 7
 
-    # 1. Vietnamese double-diacritic placement (idempotent on already-processed sources)
-    run_step(
-        f"[1/{total_steps}] vn_marks.py",
-        [
-            py,
-            "tools/vn_marks.py",
-            "--config", "sources/config/vn_marks.json",
-            "--ufo-root", "sources/ufo",
-            "--no-backup",
-            "--quiet-table",
-        ],
-    )
+    # 1. Parametric italic slant (idempotent on already-slanted sources)
+    slant_cmd = [
+        py,
+        "tools/slant.py",
+        "--config", "sources/config/slant.json",
+        "--ufo-root", "sources/ufo/italic",
+    ]
+    if args.slant is not None:
+        slant_cmd.extend(["--angle", str(args.slant)])
+    run_step(f"[1/{total_steps}] slant.py", slant_cmd)
 
     # 2. Horn spacing, confusable kerns, and flattened stack marks (idempotent)
     run_step(
@@ -101,9 +101,22 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         ],
     )
 
-    # 3. Derive Cau Comfort UFO sources into gitignored build/sources_comfort/
+    # 3. Vietnamese double-diacritic placement (idempotent; runs after stack marks are updated)
     run_step(
-        f"[3/{total_steps}] make_comfort.py",
+        f"[3/{total_steps}] vn_marks.py",
+        [
+            py,
+            "tools/vn_marks.py",
+            "--config", "sources/config/vn_marks.json",
+            "--ufo-root", "sources/ufo",
+            "--no-backup",
+            "--quiet-table",
+        ],
+    )
+
+    # 4. Derive Cau Comfort UFO sources into gitignored build/sources_comfort/
+    run_step(
+        f"[4/{total_steps}] make_comfort.py",
         [
             py,
             "tools/make_comfort.py",
@@ -113,8 +126,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         ],
     )
 
-    # 4. Compile all 4 Variable Fonts with fontmake into build/variable/
-    print(f"\n=== [4/{total_steps}] fontmake (4 Variable Fonts) ===", flush=True)
+    # 5. Compile all 4 Variable Fonts with fontmake into build/variable/
+    print(f"\n=== [5/{total_steps}] fontmake (4 Variable Fonts) ===", flush=True)
     t_vf = time.perf_counter()
     vf_jobs: List[Tuple[Path, Path]] = [
         (Path("sources/ufo/roman/Literata.designspace"), Path("build/variable/Cau-VF.ttf")),
@@ -133,11 +146,11 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             for fut in futs:
                 msg, _ = fut.result()
                 print(f"  Built {msg}", flush=True)
-    print(f"Completed [4/{total_steps}] fontmake in {time.perf_counter() - t_vf:.1f}s.", flush=True)
+    print(f"Completed [5/{total_steps}] fontmake in {time.perf_counter() - t_vf:.1f}s.", flush=True)
 
-    # 5. Build 8 static e-reader TTFs into build/ttf/
+    # 6. Build 8 static e-reader TTFs into build/ttf/
     run_step(
-        f"[5/{total_steps}] ereader_fix.py",
+        f"[6/{total_steps}] ereader_fix.py",
         [
             py,
             "tools/ereader_fix.py",
@@ -150,17 +163,17 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         ],
     )
 
-    # 6. Validate static TTFs
+    # 7. Validate static TTFs
     if not args.skip_check:
         run_step(
-            f"[6/{total_steps}] check_book.py",
+            f"[7/{total_steps}] check_book.py",
             [py, "tools/check_book.py", "build/ttf"],
         )
 
-    # 7. Optional PNG proofs
+    # 8. Optional PNG proofs
     if args.proof:
         run_step(
-            f"[7/{total_steps}] proof_book.py",
+            f"[8/{total_steps}] proof_book.py",
             [
                 py,
                 "tools/proof_book.py",

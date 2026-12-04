@@ -2,8 +2,8 @@
 <glyph name="Ubreve" format="2">
   <advance height="1485" width="853"/>
   <unicode hex="016C"/>
-  <anchor x="410" y="-30" name="bottom"/>
-  <anchor x="451" y="730" name="top"/>
+  <anchor x="380" y="-30" name="bottom"/>
+  <anchor x="501" y="730" name="top"/>
   <outline>
     <component base="U"/>
     <component base="breve.case" xOffset="176"/>

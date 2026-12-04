@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ocircumflexhookabove.sc" format="2">
   <advance height="1485" width="610"/>
-  <anchor x="305" y="-30" name="bottom"/>
-  <anchor x="337" y="912" name="top"/>
+  <anchor x="273" y="-30" name="bottom"/>
+  <anchor x="378" y="912" name="top"/>
   <outline>
     <component base="o.sc"/>
-    <component base="circumflexcomb" xOffset="244" yOffset="33"/>
-    <component base="hook.case" xOffset="162" yOffset="-104"/>
+    <component base="circumflexcomb" xOffset="240" yOffset="33"/>
+    <component base="hook.case" xOffset="141" yOffset="-104"/>
   </outline>
   <lib>
     <dict>

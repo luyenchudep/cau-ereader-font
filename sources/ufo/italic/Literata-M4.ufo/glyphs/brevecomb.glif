@@ -2,8 +2,8 @@
 <glyph name="brevecomb" format="2">
   <advance height="1485"/>
   <unicode hex="0306"/>
-  <anchor x="10" y="550" name="_top"/>
-  <anchor x="18" y="852" name="top"/>
+  <anchor x="41" y="550" name="_top"/>
+  <anchor x="77" y="852" name="top"/>
   <outline>
     <component base="breve" xOffset="-259"/>
   </outline>

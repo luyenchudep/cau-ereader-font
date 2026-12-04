@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Yeru_acutecomb-cy" format="2">
   <advance height="1485" width="847"/>
-  <anchor x="451" y="730" name="top"/>
+  <anchor x="504" y="730" name="top"/>
   <outline>
     <component base="Yeru-cy"/>
     <component base="acute.case" xOffset="177"/>

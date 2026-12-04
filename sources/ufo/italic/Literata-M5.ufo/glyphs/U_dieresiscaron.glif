@@ -2,12 +2,12 @@
 <glyph name="Udieresiscaron" format="2">
   <advance height="1485" width="706"/>
   <unicode hex="01D9"/>
-  <anchor x="350" y="-30" name="bottom"/>
-  <anchor x="379" y="730" name="top"/>
+  <anchor x="319" y="-30" name="bottom"/>
+  <anchor x="431" y="730" name="top"/>
   <outline>
     <component base="U"/>
     <component base="dieresis.case" xOffset="104"/>
-    <component base="caron.case" xOffset="112" yOffset="160"/>
+    <component base="caron.case" xOffset="129" yOffset="160"/>
   </outline>
   <lib>
     <dict>

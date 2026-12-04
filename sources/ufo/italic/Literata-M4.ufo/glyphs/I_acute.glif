@@ -2,8 +2,8 @@
 <glyph name="Iacute" format="2">
   <advance height="1485" width="445"/>
   <unicode hex="00CD"/>
-  <anchor x="214" y="-30" name="bottom"/>
-  <anchor x="242" y="730" name="top"/>
+  <anchor x="184" y="-30" name="bottom"/>
+  <anchor x="292" y="730" name="top"/>
   <outline>
     <component base="I"/>
     <component base="acute.case" xOffset="-33"/>

@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ldotbelowmacron.sc" format="2">
   <advance height="1485" width="497"/>
-  <anchor x="262" y="-30" name="bottom"/>
-  <anchor x="191" y="583" name="top"/>
+  <anchor x="230" y="-30" name="bottom"/>
+  <anchor x="227" y="583" name="top"/>
   <outline>
     <component base="l.sc"/>
     <component base="dotbelowcomb" xOffset="272"/>
-    <component base="macroncomb" xOffset="181" yOffset="33"/>
+    <component base="macroncomb" xOffset="185" yOffset="33"/>
   </outline>
   <lib>
     <dict>

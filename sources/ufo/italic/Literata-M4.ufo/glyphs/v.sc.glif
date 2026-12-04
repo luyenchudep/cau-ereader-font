@@ -1,25 +1,25 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="v.sc" format="2">
   <advance height="1485" width="697"/>
-  <anchor x="422" y="583" name="top"/>
+  <anchor x="456" y="583" name="top"/>
   <outline>
     <contour>
-      <point x="401" y="149" type="line"/>
-      <point x="301" y="470" type="line"/>
-      <point x="378" y="481" type="line"/>
-      <point x="383" y="567" type="line"/>
-      <point x="16" y="567" type="line"/>
-      <point x="10" y="481" type="line"/>
-      <point x="65" y="469" type="line"/>
-      <point x="240" y="-18" type="line"/>
-      <point x="444" y="-4" type="line"/>
-      <point x="642" y="466" type="line"/>
-      <point x="710" y="480" type="line"/>
-      <point x="716" y="567" type="line"/>
-      <point x="471" y="567" type="line"/>
-      <point x="465" y="484" type="line"/>
-      <point x="537" y="469" type="line"/>
-      <point x="405" y="149" type="line"/>
+      <point x="389" y="149" type="line"/>
+      <point x="323" y="470" type="line"/>
+      <point x="401" y="481" type="line"/>
+      <point x="415" y="567" type="line"/>
+      <point x="48" y="567" type="line"/>
+      <point x="33" y="481" type="line"/>
+      <point x="87" y="469" type="line"/>
+      <point x="212" y="-18" type="line"/>
+      <point x="417" y="-4" type="line"/>
+      <point x="664" y="466" type="line"/>
+      <point x="733" y="480" type="line"/>
+      <point x="748" y="567" type="line"/>
+      <point x="503" y="567" type="line"/>
+      <point x="489" y="484" type="line"/>
+      <point x="559" y="469" type="line"/>
+      <point x="393" y="149" type="line"/>
     </contour>
   </outline>
   <lib>

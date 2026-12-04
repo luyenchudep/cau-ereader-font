@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="iotadieresis.sc" format="2">
   <advance height="1485" width="398"/>
-  <anchor x="183" y="-30" name="bottom"/>
-  <anchor x="205" y="583" name="top"/>
+  <anchor x="151" y="-30" name="bottom"/>
+  <anchor x="240" y="583" name="top"/>
   <outline>
     <component base="idieresis.sc"/>
   </outline>

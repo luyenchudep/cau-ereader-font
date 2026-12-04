@@ -2,8 +2,8 @@
 <glyph name="etavariaypogegrammeni" format="2">
   <advance height="1485" width="655"/>
   <unicode hex="1FC2"/>
-  <anchor x="174" y="-30" name="bottom"/>
-  <anchor x="350" y="550" name="top"/>
+  <anchor x="143" y="-30" name="bottom"/>
+  <anchor x="380" y="550" name="top"/>
   <outline>
     <component base="eta"/>
     <component base="varia" xOffset="94"/>

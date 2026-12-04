@@ -2,11 +2,11 @@
 <glyph name="Otildedieresis" format="2">
   <advance height="1485" width="870"/>
   <unicode hex="1E4E"/>
-  <anchor x="430" y="-30" name="bottom"/>
-  <anchor x="460" y="730" name="top"/>
+  <anchor x="399" y="-30" name="bottom"/>
+  <anchor x="508" y="730" name="top"/>
   <outline>
     <component base="O"/>
-    <component base="dieresis.case" xOffset="197" yOffset="215"/>
+    <component base="dieresis.case" xOffset="219" yOffset="215"/>
     <component base="tilde.case" xOffset="185"/>
   </outline>
   <lib>

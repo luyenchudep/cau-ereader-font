@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="tau.sc" format="2">
   <advance height="1485" width="706"/>
-  <anchor x="346" y="-30" name="bottom"/>
-  <anchor x="373" y="583" name="top"/>
+  <anchor x="316" y="-30" name="bottom"/>
+  <anchor x="407" y="583" name="top"/>
   <outline>
     <component base="t.sc"/>
   </outline>

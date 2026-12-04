@@ -2,8 +2,8 @@
 <glyph name="Idotaccent" format="2">
   <advance height="1485" width="323"/>
   <unicode hex="0130"/>
-  <anchor x="157" y="-30" name="bottom"/>
-  <anchor x="182" y="730" name="top"/>
+  <anchor x="126" y="-30" name="bottom"/>
+  <anchor x="235" y="730" name="top"/>
   <outline>
     <component base="I"/>
     <component base="dotaccent.case" xOffset="-93"/>

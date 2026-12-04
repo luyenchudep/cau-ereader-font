@@ -22,6 +22,7 @@ import argparse
 import concurrent.futures
 import copy
 import json
+import math
 import os
 import shutil
 import subprocess
@@ -307,6 +308,8 @@ def transform_master(
             lc_mark_raises[gn] = idxs
 
     # Apply piecewise-linear Y transform to contours of lowercase glyphs + raise top anchors
+    slant_tan = math.tan(math.radians(-(ufo.info.italicAngle or 0.0)))
+    slant_dx = int(round(delta_y * slant_tan))
     lc_contour_count = 0
     for gn in lc_glyphs:
         if gn not in ufo:
@@ -319,6 +322,7 @@ def transform_master(
             lc_contour_count += 1
         for a in g.anchors:
             if (a.name == "top" or (a.name and a.name.startswith("top"))) and a.y >= xh - 20.0:
+                a.x = int(round(a.x + slant_dx))
                 a.y = int(round(a.y + delta_y))
 
     # Raise top mark component offsets on lowercase composites
@@ -328,7 +332,9 @@ def transform_master(
         for ci in idxs:
             comp = g.components[ci]
             t = comp.transformation
-            comp.transformation = type(t)(t.xx, t.xy, t.yx, t.yy, t.dx, int(round(t.dy + delta_y)))
+            comp.transformation = type(t)(
+                t.xx, t.xy, t.yx, t.yy, int(round(t.dx + slant_dx)), int(round(t.dy + delta_y))
+            )
             lc_comp_raised += 1
 
     ufo.info.xHeight = xh_new

@@ -2,7 +2,7 @@
 <glyph name="trademark.case" format="2">
   <advance height="1485" width="1313"/>
   <outline>
-    <component base="trademark" xOffset="2" yOffset="47"/>
+    <component base="trademark" xOffset="7" yOffset="47"/>
   </outline>
   <lib>
     <dict>

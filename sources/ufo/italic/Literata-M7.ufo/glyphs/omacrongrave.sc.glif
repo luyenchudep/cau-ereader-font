@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="omacrongrave.sc" format="2">
   <advance height="1485" width="778"/>
-  <anchor x="379" y="-30" name="bottom"/>
-  <anchor x="398" y="583" name="top"/>
+  <anchor x="348" y="-30" name="bottom"/>
+  <anchor x="430" y="583" name="top"/>
   <outline>
     <component base="o.sc"/>
-    <component base="macroncomb" xOffset="388" yOffset="33"/>
-    <component base="grave.case" xOffset="158" yOffset="100"/>
+    <component base="macroncomb" xOffset="392" yOffset="33"/>
+    <component base="grave.case" xOffset="169" yOffset="100"/>
   </outline>
   <lib>
     <dict>

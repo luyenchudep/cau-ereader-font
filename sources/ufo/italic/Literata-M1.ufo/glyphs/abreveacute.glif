@@ -2,12 +2,12 @@
 <glyph name="abreveacute" format="2">
   <advance height="1485" width="630"/>
   <unicode hex="1EAF"/>
-  <anchor x="308" y="-30" name="bottom"/>
-  <anchor x="342" y="923" name="top"/>
+  <anchor x="276" y="-30" name="bottom"/>
+  <anchor x="410" y="928" name="top"/>
   <outline>
     <component base="a"/>
     <component base="breve" xOffset="59" yOffset="-22"/>
-    <component base="acute.case" xOffset="104" yOffset="-29"/>
+    <component base="acute.case" xOffset="114" yOffset="-24"/>
   </outline>
   <lib>
     <dict>

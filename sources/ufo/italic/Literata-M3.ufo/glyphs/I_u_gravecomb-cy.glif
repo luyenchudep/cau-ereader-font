@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Iu_gravecomb-cy" format="2">
   <advance height="1485" width="993"/>
-  <anchor x="678" y="730" name="top"/>
+  <anchor x="731" y="730" name="top"/>
   <outline>
     <component base="Iu-cy"/>
     <component base="grave.case" xOffset="404"/>

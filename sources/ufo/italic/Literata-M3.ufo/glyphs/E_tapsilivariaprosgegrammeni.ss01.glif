@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Etapsilivariaprosgegrammeni.ss01" format="2">
   <advance height="1485" width="1329"/>
-  <anchor x="705" y="-30" name="bottom"/>
-  <anchor x="729" y="730" name="top"/>
-  <anchor x="1062" y="217" name="side"/>
-  <anchor x="360" y="700" name="topleft"/>
+  <anchor x="674" y="-30" name="bottom"/>
+  <anchor x="782" y="730" name="top"/>
+  <anchor x="1058" y="217" name="side"/>
+  <anchor x="409" y="700" name="topleft"/>
   <outline>
     <component base="Eta" xOffset="346"/>
     <component base="psilivaria.case" xOffset="-165"/>

@@ -2,11 +2,11 @@
 <glyph name="Ocircumflextilde" format="2">
   <advance height="1485" width="796"/>
   <unicode hex="1ED6"/>
-  <anchor x="392" y="-30" name="bottom"/>
-  <anchor x="420" y="1161" name="top"/>
+  <anchor x="360" y="-30" name="bottom"/>
+  <anchor x="490" y="1162" name="top"/>
   <outline>
     <component base="O"/>
-    <component base="tilde.case.stack" xOffset="146" yOffset="193"/>
+    <component base="tilde.case.stack" xOffset="161" yOffset="194"/>
     <component base="circumflex.case" xOffset="143" yOffset="-16"/>
   </outline>
   <lib>

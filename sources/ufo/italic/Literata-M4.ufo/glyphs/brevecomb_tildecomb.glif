@@ -2,7 +2,7 @@
 <glyph name="brevecomb_tildecomb" format="2">
   <anchor x="0" y="550" name="_top"/>
   <outline>
-    <component base="breve" xOffset="-268" yOffset="-13"/>
-    <component base="tilde.case.stack" xOffset="-260" yOffset="69"/>
+    <component base="breve" xOffset="-299" yOffset="-13"/>
+    <component base="tilde.case.stack" xOffset="-267" yOffset="73"/>
   </outline>
 </glyph>

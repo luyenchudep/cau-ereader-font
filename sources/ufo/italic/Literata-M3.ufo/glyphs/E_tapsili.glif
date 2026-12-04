@@ -2,10 +2,10 @@
 <glyph name="Etapsili" format="2">
   <advance height="1485" width="717"/>
   <unicode hex="1F28"/>
-  <anchor x="359" y="-30" name="bottom"/>
-  <anchor x="383" y="730" name="top"/>
-  <anchor x="716" y="217" name="side"/>
-  <anchor x="14" y="700" name="topleft"/>
+  <anchor x="328" y="-30" name="bottom"/>
+  <anchor x="436" y="730" name="top"/>
+  <anchor x="712" y="217" name="side"/>
+  <anchor x="63" y="700" name="topleft"/>
   <outline>
     <component base="Eta"/>
     <component base="psili.case" xOffset="-306"/>

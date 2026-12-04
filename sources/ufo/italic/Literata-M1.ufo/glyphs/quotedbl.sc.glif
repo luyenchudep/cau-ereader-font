@@ -2,7 +2,7 @@
 <glyph name="quotedbl.sc" format="2">
   <advance height="1485" width="445"/>
   <outline>
-    <component base="quotedbl" xOffset="-19" yOffset="-70"/>
+    <component base="quotedbl" xOffset="-27" yOffset="-70"/>
   </outline>
   <lib>
     <dict>

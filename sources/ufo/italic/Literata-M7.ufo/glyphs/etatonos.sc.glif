@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="etatonos.sc" format="2">
   <advance height="1485" width="823"/>
-  <anchor x="399" y="-30" name="bottom"/>
-  <anchor x="432" y="583" name="top"/>
+  <anchor x="368" y="-30" name="bottom"/>
+  <anchor x="464" y="583" name="top"/>
   <outline>
     <component base="eta.sc"/>
   </outline>

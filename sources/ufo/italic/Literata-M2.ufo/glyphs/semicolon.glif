@@ -3,7 +3,7 @@
   <advance height="1485" width="355"/>
   <unicode hex="003B"/>
   <outline>
-    <component base="period" xOffset="28" yOffset="391"/>
+    <component base="period" xOffset="70" yOffset="391"/>
     <component base="comma" xOffset="2"/>
   </outline>
   <lib>

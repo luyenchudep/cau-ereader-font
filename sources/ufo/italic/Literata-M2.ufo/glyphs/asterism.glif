@@ -4,8 +4,8 @@
   <unicode hex="2042"/>
   <outline>
     <component base="asterisk" xOffset="218"/>
-    <component base="asterisk" xOffset="-15" yOffset="-407"/>
-    <component base="asterisk" xOffset="425" yOffset="-407"/>
+    <component base="asterisk" xOffset="-59" yOffset="-407"/>
+    <component base="asterisk" xOffset="381" yOffset="-407"/>
   </outline>
   <lib>
     <dict>

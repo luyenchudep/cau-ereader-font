@@ -2,13 +2,13 @@
 <glyph name="Omegadasiaprosgegrammeni" format="2">
   <advance height="1485" width="730"/>
   <unicode hex="1FA9"/>
-  <anchor x="361" y="-45" name="bottom"/>
-  <anchor x="749" y="217" name="side"/>
-  <anchor x="50" y="730" name="topleft"/>
+  <anchor x="328" y="-45" name="bottom"/>
+  <anchor x="745" y="217" name="side"/>
+  <anchor x="102" y="730" name="topleft"/>
   <outline>
     <component base="Omega"/>
     <component base="dasia.case" xOffset="-304"/>
-    <component base="ypogegrammeni" xOffset="289" yOffset="-15"/>
+    <component base="ypogegrammeni" xOffset="288" yOffset="-15"/>
   </outline>
   <lib>
     <dict>

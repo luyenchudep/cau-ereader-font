@@ -2,7 +2,7 @@
 <glyph name="circumflexcomb_gravecomb" format="2">
   <anchor x="0" y="550" name="_top"/>
   <outline>
-    <component base="circumflex" xOffset="-344"/>
-    <component base="grave.case" xOffset="-70" yOffset="-51"/>
+    <component base="circumflex" xOffset="-379"/>
+    <component base="grave.case" xOffset="-112" yOffset="-51"/>
   </outline>
 </glyph>

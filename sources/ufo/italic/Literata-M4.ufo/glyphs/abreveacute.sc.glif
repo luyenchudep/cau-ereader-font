@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="abreveacute.sc" format="2">
   <advance height="1485" width="695"/>
-  <anchor x="286" y="-30" name="bottom"/>
-  <anchor x="383" y="1077" name="top"/>
+  <anchor x="256" y="-30" name="bottom"/>
+  <anchor x="457" y="1083" name="top"/>
   <outline>
     <component base="a.sc"/>
-    <component base="brevecomb" xOffset="354" yOffset="33"/>
-    <component base="acute.case" xOffset="149" yOffset="87"/>
+    <component base="brevecomb" xOffset="357" yOffset="33"/>
+    <component base="acute.case" xOffset="170" yOffset="93"/>
   </outline>
   <lib>
     <dict>

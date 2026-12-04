@@ -2,7 +2,7 @@
 <glyph name="braceleft.case" format="2">
   <advance height="1485" width="371"/>
   <outline>
-    <component base="braceleft" xOffset="2" yOffset="67"/>
+    <component base="braceleft" xOffset="10" yOffset="67"/>
   </outline>
   <lib>
     <dict>

@@ -2,7 +2,7 @@
 <glyph name="iotadasiaoxia" format="2">
   <advance height="1485" width="404"/>
   <unicode hex="1F35"/>
-  <anchor x="154" y="554" name="top"/>
+  <anchor x="186" y="554" name="top"/>
   <outline>
     <component base="iota"/>
     <component base="dasiaoxia" xOffset="-194" yOffset="4"/>

@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="cacute.sc" format="2">
   <advance height="1485" width="521"/>
-  <anchor x="282" y="-30" name="bottom"/>
-  <anchor x="307" y="583" name="top"/>
+  <anchor x="250" y="-30" name="bottom"/>
+  <anchor x="343" y="583" name="top"/>
   <outline>
     <component base="c.sc"/>
-    <component base="acutecomb" xOffset="297" yOffset="33"/>
+    <component base="acutecomb" xOffset="301" yOffset="33"/>
   </outline>
   <lib>
     <dict>

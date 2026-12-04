@@ -2,9 +2,9 @@
 <glyph name="Iotapsilioxia" format="2">
   <advance height="1485" width="363"/>
   <unicode hex="1F3C"/>
-  <anchor x="186" y="-30" name="bottom"/>
-  <anchor x="212" y="730" name="top"/>
-  <anchor x="15" y="730" name="topleft"/>
+  <anchor x="154" y="-30" name="bottom"/>
+  <anchor x="264" y="730" name="top"/>
+  <anchor x="67" y="730" name="topleft"/>
   <outline>
     <component base="Iota"/>
     <component base="psilioxia.case" xOffset="-463"/>

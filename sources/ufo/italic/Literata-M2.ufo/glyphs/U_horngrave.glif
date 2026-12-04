@@ -2,8 +2,8 @@
 <glyph name="Uhorngrave" format="2">
   <advance height="1485" width="856"/>
   <unicode hex="1EEA"/>
-  <anchor x="362" y="-30" name="bottom"/>
-  <anchor x="417" y="730" name="top"/>
+  <anchor x="330" y="-30" name="bottom"/>
+  <anchor x="469" y="730" name="top"/>
   <outline>
     <component base="Uhorn"/>
     <component base="grave.case" xOffset="143"/>

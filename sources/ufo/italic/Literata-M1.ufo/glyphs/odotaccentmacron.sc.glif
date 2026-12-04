@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="odotaccentmacron.sc" format="2">
   <advance height="1485" width="653"/>
-  <anchor x="319" y="-30" name="bottom"/>
-  <anchor x="338" y="583" name="top"/>
+  <anchor x="287" y="-30" name="bottom"/>
+  <anchor x="374" y="583" name="top"/>
   <outline>
     <component base="o.sc"/>
-    <component base="dotaccentcomb" xOffset="323" yOffset="33"/>
-    <component base="macroncomb" xOffset="325" yOffset="220"/>
+    <component base="dotaccentcomb" xOffset="327" yOffset="33"/>
+    <component base="macroncomb" xOffset="349" yOffset="220"/>
   </outline>
   <lib>
     <dict>

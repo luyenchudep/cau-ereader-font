@@ -2,35 +2,35 @@
 <glyph name="omicron" format="2">
   <advance height="1485" width="521"/>
   <unicode hex="03BF"/>
-  <anchor x="284" y="550" name="top"/>
+  <anchor x="317" y="550" name="top"/>
   <outline>
     <contour>
-      <point x="234" y="-14" type="curve" smooth="yes"/>
-      <point x="384" y="-14"/>
-      <point x="474" y="96"/>
-      <point x="474" y="280" type="curve" smooth="yes"/>
-      <point x="474" y="431"/>
-      <point x="403" y="521"/>
-      <point x="284" y="521" type="curve" smooth="yes"/>
-      <point x="136" y="521"/>
-      <point x="47" y="411"/>
-      <point x="47" y="227" type="curve" smooth="yes"/>
-      <point x="47" y="77"/>
-      <point x="117" y="-14"/>
+      <point x="205" y="-14" type="curve" smooth="yes"/>
+      <point x="355" y="-14"/>
+      <point x="457" y="96"/>
+      <point x="477" y="280" type="curve" smooth="yes"/>
+      <point x="494" y="431"/>
+      <point x="432" y="521"/>
+      <point x="313" y="521" type="curve" smooth="yes"/>
+      <point x="165" y="521"/>
+      <point x="64" y="411"/>
+      <point x="44" y="227" type="curve" smooth="yes"/>
+      <point x="27" y="77"/>
+      <point x="88" y="-14"/>
     </contour>
     <contour>
-      <point x="245" y="45" type="curve" smooth="yes"/>
-      <point x="176" y="45"/>
-      <point x="141" y="104"/>
-      <point x="141" y="221" type="curve" smooth="yes"/>
-      <point x="141" y="375"/>
-      <point x="190" y="463"/>
-      <point x="276" y="463" type="curve" smooth="yes"/>
-      <point x="344" y="463"/>
-      <point x="380" y="404"/>
-      <point x="380" y="291" type="curve" smooth="yes"/>
-      <point x="380" y="131"/>
-      <point x="333" y="45"/>
+      <point x="222" y="45" type="curve" smooth="yes"/>
+      <point x="153" y="45"/>
+      <point x="125" y="104"/>
+      <point x="137" y="221" type="curve" smooth="yes"/>
+      <point x="154" y="375"/>
+      <point x="213" y="463"/>
+      <point x="299" y="463" type="curve" smooth="yes"/>
+      <point x="367" y="463"/>
+      <point x="397" y="404"/>
+      <point x="384" y="291" type="curve" smooth="yes"/>
+      <point x="367" y="131"/>
+      <point x="310" y="45"/>
     </contour>
   </outline>
   <lib>

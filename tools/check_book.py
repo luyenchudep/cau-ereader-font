@@ -285,6 +285,8 @@ def check_side_by_side_ink_gaps(tt: TTFont, cmap: Dict[int, str], gset) -> Tuple
         min_gap = min(min_gap, d)
         if d <= 0.5:
             col_errors.append(f"{label}(touch/overlap:gap={d:.1f})")
+        elif d < 25.0:
+            col_errors.append(f"{label}(gap={d:.1f}<25)")
 
     if min_gap == 999999.0:
         min_gap = 0.0
@@ -359,6 +361,98 @@ def measure_shaped_bbox_gap(
     return gap, kern_val
 
 
+_INK_SCAN_YS: Tuple[float, ...] = tuple(float(y) for y in range(-260, 825, 5))
+
+
+def _get_glyph_scan_extents(
+    gset,
+    gn: str,
+    scan_cache: Dict[str, Dict[float, Tuple[float, float]]],
+) -> Dict[float, Tuple[float, float]]:
+    if gn in scan_cache:
+        return scan_cache[gn]
+    fp = _FlattenPen(gset, steps=12)
+    gset[gn].draw(fp)
+    ext: Dict[float, Tuple[float, float]] = {}
+    if fp.contours:
+        ys_all = [pt[1] for c in fp.contours for pt in c]
+        y_lo, y_hi = min(ys_all), max(ys_all)
+        for yt in _INK_SCAN_YS:
+            if yt < y_lo or yt > y_hi:
+                continue
+            xs: List[float] = []
+            for c in fp.contours:
+                n = len(c)
+                for i in range(n):
+                    x0, y0 = c[i]
+                    x1, y1 = c[(i + 1) % n]
+                    if (y0 <= yt <= y1) or (y1 <= yt <= y0):
+                        if abs(y1 - y0) > 1e-6:
+                            xs.append(x0 + (yt - y0) / (y1 - y0) * (x1 - x0))
+                        else:
+                            xs.extend([x0, x1])
+            if xs:
+                ext[yt] = (min(xs), max(xs))
+    scan_cache[gn] = ext
+    return ext
+
+
+def measure_shaped_horiz_ink_gap(
+    hb_font: hb.Font,
+    gset,
+    gorder: Sequence[str],
+    pair: str,
+    scan_cache: Dict[str, Dict[float, Tuple[float, float]]],
+    bounds_cache: Dict[str, Tuple[float, float, float, float]],
+) -> Optional[Tuple[float, int]]:
+    """
+    Measure true minimum horizontal ink distance across scanline heights (5 u step)
+    for a shaped glyph pair. Accurate on slanted/italic outlines where bboxes distort gaps.
+    """
+    buf = hb.Buffer()
+    buf.add_str(pair)
+    buf.guess_segment_properties()
+    hb.shape(hb_font, buf, {"kern": True})
+    if len(buf.glyph_infos) != 2:
+        return None
+    i1, i2 = buf.glyph_infos[0], buf.glyph_infos[1]
+    p1, p2 = buf.glyph_positions[0], buf.glyph_positions[1]
+
+    buf0 = hb.Buffer()
+    buf0.add_str(pair)
+    buf0.guess_segment_properties()
+    hb.shape(hb_font, buf0, {"kern": False})
+    kern_val = int(p1.x_advance - buf0.glyph_positions[0].x_advance)
+
+    gn1 = gorder[i1.codepoint]
+    gn2 = gorder[i2.codepoint]
+    dx2 = float(p1.x_advance + p2.x_offset - p1.x_offset)
+    ext1 = _get_glyph_scan_extents(gset, gn1, scan_cache)
+    ext2 = _get_glyph_scan_extents(gset, gn2, scan_cache)
+
+    best: Optional[float] = None
+    if p1.y_offset == 0 and p2.y_offset == 0:
+        for y, (_l1, r1) in ext1.items():
+            e2 = ext2.get(y)
+            if e2 is not None:
+                g = (dx2 + e2[0]) - r1
+                if best is None or g < best:
+                    best = g
+    else:
+        dy = float(p2.y_offset - p1.y_offset)
+        for y, (_l1, r1) in ext1.items():
+            y2 = round((y - dy) / 5.0) * 5.0
+            e2 = ext2.get(y2)
+            if e2 is not None:
+                g = (dx2 + e2[0]) - r1
+                if best is None or g < best:
+                    best = g
+
+    if best is None:
+        return measure_shaped_bbox_gap(hb_font, gset, gorder, pair, bounds_cache)
+    return best, kern_val
+
+
 def check_spacing_gaps(
     hb_font: hb.Font,
     gset,
@@ -368,6 +462,12 @@ def check_spacing_gaps(
     is_italic = "Italic" in subfamily
     is_bold = "Bold" in subfamily
     bcache: Dict[str, Tuple[float, float, float, float]] = {}
+    scache: Dict[str, Dict[float, Tuple[float, float]]] = {}
+
+    def measure_pair(pair: str) -> Optional[Tuple[float, int]]:
+        if is_italic:
+            return measure_shaped_horiz_ink_gap(hb_font, gset, gorder, pair, scache, bcache)
+        return measure_shaped_bbox_gap(hb_font, gset, gorder, pair, bcache)
 
     lc_horn_target = 40.0 if is_italic else 45.0
     cap_horn_target = 40.0
@@ -381,7 +481,7 @@ def check_spacing_gaps(
     lc_fails = []
     for h in ("ư", "ơ"):
         for ch in lc_set:
-            m = measure_shaped_bbox_gap(hb_font, gset, gorder, h + ch, bcache)
+            m = measure_pair(h + ch)
             if m is None:
                 continue
             g, _ = m
@@ -396,7 +496,7 @@ def check_spacing_gaps(
     cap_fails = []
     for h in ("Ư", "Ơ"):
         for ch in cap_follow_set:
-            m = measure_shaped_bbox_gap(hb_font, gset, gorder, h + ch, bcache)
+            m = measure_pair(h + ch)
             if m is None:
                 continue
             g, _ = m
@@ -410,7 +510,7 @@ def check_spacing_gaps(
     conf_vals: Dict[str, Tuple[float, int]] = {}
     conf_fails = []
     for pr in CONFUSABLE_PAIRS:
-        m = measure_shaped_bbox_gap(hb_font, gset, gorder, pr, bcache)
+        m = measure_pair(pr)
         if m is None:
             continue
         g, kv = m
@@ -426,11 +526,12 @@ def check_spacing_gaps(
 
     key_pairs = {}
     for pr in ("ươ", "ưc", "ơc", "ưa", "rn", "rm", "ru", "cl", "cb", "ch", "ck", "vv", "wv"):
-        m = measure_shaped_bbox_gap(hb_font, gset, gorder, pr, bcache)
+        m = measure_pair(pr)
         if m is not None:
             key_pairs[pr] = m
 
     info = {
+        "method": "ink" if is_italic else "bbox",
         "lc_horn_min": lc_min,
         "cap_horn_min": cap_min,
         "conf_vals": conf_vals,
@@ -575,6 +676,9 @@ def check_font(path: Path) -> Dict[str, object]:
     mac_style = int(tt["head"].macStyle)
     weight_cls = int(os2.usWeightClass)
     italic_angle = float(tt["post"].italicAngle)
+    caret_rise = int(tt["hhea"].caretSlopeRise)
+    caret_run = int(tt["hhea"].caretSlopeRun)
+    caret_offset = int(tt["hhea"].caretOffset)
 
     present_ids = {r.nameID for r in tt["name"].names}
     bad_ids = sorted(present_ids & {16, 17, 21, 22, 25})
@@ -601,6 +705,14 @@ def check_font(path: Path) -> Dict[str, object]:
             errors.append("italic_angle_zero")
         if (not is_italic) and italic_angle != 0.0:
             errors.append(f"roman_italic_angle={italic_angle}")
+        if caret_rise <= 0:
+            errors.append(f"caret_rise={caret_rise}")
+        else:
+            caret_deg = math.degrees(math.atan2(caret_run, caret_rise))
+            if abs(caret_deg - (-italic_angle)) > 0.15:
+                errors.append(f"caret_mismatch={caret_deg:.2f}vs{-italic_angle:.2f}")
+            if (not is_italic) and (caret_run != 0 or caret_offset != 0):
+                errors.append(f"roman_caret={caret_rise}/{caret_run}/{caret_offset}")
 
     blob = hb.Blob.from_file_path(str(path))
     face = hb.Face(blob)
@@ -665,6 +777,10 @@ def check_font(path: Path) -> Dict[str, object]:
         "fs_sel": fs_sel,
         "mac_style": mac_style,
         "weight_cls": weight_cls,
+        "italic_angle": italic_angle,
+        "caret_rise": caret_rise,
+        "caret_run": caret_run,
+        "caret_offset": caret_offset,
         "nfd_ok": nfd_mismatches == 0,
         "sbs_min_gap": sbs_min_gap,
         "stk_min_gap": stk_min_gap,
@@ -749,16 +865,23 @@ def main(argv: Sequence[str] | None = None) -> int:
         lc_m_g, lc_m_p = gi["lc_horn_min"]
         cp_m_g, cp_m_p = gi["cap_horn_min"]
         kp = gi["key_pairs"]
+        gmeth = gi.get("method", "bbox")
         kp_str = (
-            f"h_lc={lc_m_g:.0f}({lc_m_p}) h_uc={cp_m_g:.0f}({cp_m_p}) "
+            f"[{gmeth}] h_lc={lc_m_g:.0f}({lc_m_p}) h_uc={cp_m_g:.0f}({cp_m_p}) "
+            f"ươ={kp['ươ'][0]:.0f} ơc={kp['ơc'][0]:.0f} "
             f"rn={kp['rn'][0]:.0f} cl={kp['cl'][0]:.0f} cb={kp['cb'][0]:.0f} vv={kp['vv'][0]:.0f}"
+        )
+        ital_str = (
+            f" | ital={r['italic_angle']:.1f} caret={r['caret_rise']}/{r['caret_run']}/{r['caret_offset']}"
+            if r["italic_angle"] != 0.0
+            else ""
         )
         err_str = f" | ERR: {'; '.join(r['errors'])}" if r["errors"] else ""
         print(
             f"[{status}] {str(rel):34s} | vn={r['missing_vn']:2d} | xH={r['sx_height']}/{r['x_ymax']} | "
             f"y=[{r['min_y']:4d},{r['max_y']:4d}] win=[-{r['win_desc']},{r['win_asc']}] | "
             f"kern={r['kern_pairs']:5d} | nfd={'OK' if r['nfd_ok'] else 'BAD'} | "
-            f"gap(sbs/stk)={r['sbs_min_gap']:4.1f}/{r['stk_min_gap']:4.1f}u | {h_str}{err_str}"
+            f"gap(sbs/stk)={r['sbs_min_gap']:4.1f}/{r['stk_min_gap']:4.1f}u | {h_str}{ital_str}{err_str}"
         )
         print(f"       gaps: {kp_str}")
         if r["height_over"]:

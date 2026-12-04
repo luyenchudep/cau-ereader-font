@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Omegapsiliperispomeniprosgegrammeni.ss01" format="2">
   <advance height="1485" width="1616"/>
-  <anchor x="792" y="-45" name="bottom"/>
-  <anchor x="1221" y="217" name="side"/>
-  <anchor x="455" y="700" name="topleft"/>
+  <anchor x="760" y="-45" name="bottom"/>
+  <anchor x="1217" y="217" name="side"/>
+  <anchor x="501" y="700" name="topleft"/>
   <outline>
     <component base="Omega" xOffset="415"/>
     <component base="psiliperispomeni.case" xOffset="-28"/>

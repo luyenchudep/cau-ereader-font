@@ -2,12 +2,12 @@
 <glyph name="udieresisacute" format="2">
   <advance height="1485" width="673"/>
   <unicode hex="01D8"/>
-  <anchor x="342" y="-30" name="bottom"/>
-  <anchor x="347" y="550" name="top"/>
+  <anchor x="310" y="-30" name="bottom"/>
+  <anchor x="379" y="550" name="top"/>
   <outline>
     <component base="u"/>
     <component base="dieresis" xOffset="81"/>
-    <component base="acute.case" xOffset="72" yOffset="45"/>
+    <component base="acute.case" xOffset="77" yOffset="45"/>
   </outline>
   <lib>
     <dict>

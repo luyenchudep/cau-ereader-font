@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Alphapsilioxiaprosgegrammeni.ss01" format="2">
   <advance height="1485" width="1423"/>
-  <anchor x="629" y="730" name="top"/>
-  <anchor x="1020" y="217" name="side"/>
-  <anchor x="438" y="730" name="topleft"/>
+  <anchor x="679" y="730" name="top"/>
+  <anchor x="1015" y="217" name="side"/>
+  <anchor x="488" y="730" name="topleft"/>
   <outline>
     <component base="Alpha" xOffset="226"/>
     <component base="psilioxia.case" xOffset="-137"/>

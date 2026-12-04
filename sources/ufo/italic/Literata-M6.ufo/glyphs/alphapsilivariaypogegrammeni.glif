@@ -2,8 +2,8 @@
 <glyph name="alphapsilivariaypogegrammeni" format="2">
   <advance height="1485" width="749"/>
   <unicode hex="1F82"/>
-  <anchor x="254" y="-30" name="bottom"/>
-  <anchor x="334" y="554" name="top"/>
+  <anchor x="222" y="-30" name="bottom"/>
+  <anchor x="366" y="554" name="top"/>
   <outline>
     <component base="alpha"/>
     <component base="psilivaria" xOffset="-61" yOffset="4"/>

@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="a_gravecomb-cy" format="2">
   <advance height="1485" width="572"/>
-  <anchor x="274" y="-30" name="bottom"/>
-  <anchor x="295" y="550" name="top"/>
+  <anchor x="242" y="-30" name="bottom"/>
+  <anchor x="327" y="550" name="top"/>
   <outline>
     <component base="a-cy"/>
     <component base="grave" xOffset="27"/>

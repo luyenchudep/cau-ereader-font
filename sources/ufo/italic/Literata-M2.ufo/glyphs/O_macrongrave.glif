@@ -2,11 +2,11 @@
 <glyph name="Omacrongrave" format="2">
   <advance height="1485" width="714"/>
   <unicode hex="1E50"/>
-  <anchor x="354" y="-30" name="bottom"/>
-  <anchor x="381" y="730" name="top"/>
+  <anchor x="322" y="-30" name="bottom"/>
+  <anchor x="433" y="730" name="top"/>
   <outline>
     <component base="O"/>
-    <component base="grave.case" xOffset="136" yOffset="165"/>
+    <component base="grave.case" xOffset="154" yOffset="165"/>
     <component base="macron.case" xOffset="106"/>
   </outline>
   <lib>

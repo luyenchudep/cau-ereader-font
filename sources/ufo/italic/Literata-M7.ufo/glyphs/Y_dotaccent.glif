@@ -2,8 +2,8 @@
 <glyph name="Ydotaccent" format="2">
   <advance height="1485" width="804"/>
   <unicode hex="1E8E"/>
-  <anchor x="388" y="-30" name="bottom"/>
-  <anchor x="458" y="730" name="top"/>
+  <anchor x="357" y="-30" name="bottom"/>
+  <anchor x="506" y="730" name="top"/>
   <outline>
     <component base="Y"/>
     <component base="dotaccent.case" xOffset="183"/>

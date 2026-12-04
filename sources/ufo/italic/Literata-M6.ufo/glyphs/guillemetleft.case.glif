@@ -2,7 +2,7 @@
 <glyph name="guillemetleft.case" format="2">
   <advance height="1485" width="606"/>
   <outline>
-    <component base="guillemetleft" xOffset="3" yOffset="84"/>
+    <component base="guillemetleft" xOffset="12" yOffset="84"/>
   </outline>
   <lib>
     <dict>

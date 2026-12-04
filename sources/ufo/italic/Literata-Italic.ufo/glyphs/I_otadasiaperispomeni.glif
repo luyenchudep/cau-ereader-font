@@ -2,9 +2,9 @@
 <glyph name="Iotadasiaperispomeni" format="2">
   <advance height="1485" width="359"/>
   <unicode hex="1F3F"/>
-  <anchor x="183" y="-30" name="bottom"/>
-  <anchor x="209" y="730" name="top"/>
-  <anchor x="15" y="700" name="topleft"/>
+  <anchor x="151" y="-30" name="bottom"/>
+  <anchor x="262" y="730" name="top"/>
+  <anchor x="64" y="700" name="topleft"/>
   <outline>
     <component base="Iota"/>
     <component base="dasiaperispomeni.case" xOffset="-425"/>

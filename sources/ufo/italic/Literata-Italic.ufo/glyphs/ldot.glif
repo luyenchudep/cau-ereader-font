@@ -2,11 +2,11 @@
 <glyph name="ldot" format="2">
   <advance height="1485" width="412"/>
   <unicode hex="0140"/>
-  <anchor x="170" y="-30" name="bottom"/>
-  <anchor x="112" y="780" name="top"/>
+  <anchor x="138" y="-30" name="bottom"/>
+  <anchor x="170" y="780" name="top"/>
   <outline>
     <component base="l"/>
-    <component base="dotaccent" xOffset="70" yOffset="-291"/>
+    <component base="dotaccent" xOffset="38" yOffset="-291"/>
   </outline>
   <lib>
     <dict>

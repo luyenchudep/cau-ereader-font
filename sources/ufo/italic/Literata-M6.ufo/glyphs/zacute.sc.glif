@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="zacute.sc" format="2">
   <advance height="1485" width="575"/>
-  <anchor x="282" y="-30" name="bottom"/>
-  <anchor x="293" y="583" name="top"/>
+  <anchor x="250" y="-30" name="bottom"/>
+  <anchor x="328" y="583" name="top"/>
   <outline>
     <component base="z.sc"/>
-    <component base="acutecomb" xOffset="283" yOffset="33"/>
+    <component base="acutecomb" xOffset="287" yOffset="33"/>
   </outline>
   <lib>
     <dict>

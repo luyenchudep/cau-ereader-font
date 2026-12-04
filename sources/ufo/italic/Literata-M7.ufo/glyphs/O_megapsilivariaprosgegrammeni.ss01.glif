@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Omegapsilivariaprosgegrammeni.ss01" format="2">
   <advance height="1485" width="1639"/>
-  <anchor x="783" y="-45" name="bottom"/>
-  <anchor x="1222" y="217" name="side"/>
-  <anchor x="446" y="700" name="topleft"/>
+  <anchor x="751" y="-45" name="bottom"/>
+  <anchor x="1217" y="217" name="side"/>
+  <anchor x="491" y="700" name="topleft"/>
   <outline>
     <component base="Omega" xOffset="397"/>
     <component base="psilivaria.case" xOffset="-140"/>

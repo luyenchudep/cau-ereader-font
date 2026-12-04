@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="macron.ELL.case" format="2">
   <advance height="1485" width="494"/>
-  <anchor x="275" y="730" name="_top"/>
+  <anchor x="327" y="730" name="_top"/>
   <outline>
     <component base="macron.case"/>
   </outline>

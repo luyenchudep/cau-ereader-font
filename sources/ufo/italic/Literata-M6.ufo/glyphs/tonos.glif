@@ -2,19 +2,19 @@
 <glyph name="tonos" format="2">
   <advance height="1485" width="459"/>
   <unicode hex="0384"/>
-  <anchor x="206" y="550" name="_top"/>
+  <anchor x="238" y="550" name="_top"/>
   <outline>
     <contour>
-      <point x="218" y="585" type="line"/>
-      <point x="396" y="739" type="line"/>
-      <point x="396" y="749" type="line"/>
-      <point x="390" y="798"/>
-      <point x="357" y="828"/>
-      <point x="314" y="828" type="curve" smooth="yes"/>
-      <point x="285" y="828"/>
-      <point x="261" y="812"/>
-      <point x="247" y="765" type="curve" smooth="yes"/>
-      <point x="198" y="596" type="line"/>
+      <point x="253" y="585" type="line"/>
+      <point x="448" y="739" type="line"/>
+      <point x="449" y="749" type="line"/>
+      <point x="448" y="798"/>
+      <point x="418" y="828"/>
+      <point x="375" y="828" type="curve" smooth="yes"/>
+      <point x="346" y="828"/>
+      <point x="321" y="812"/>
+      <point x="301" y="765" type="curve" smooth="yes"/>
+      <point x="234" y="596" type="line"/>
     </contour>
   </outline>
   <lib>

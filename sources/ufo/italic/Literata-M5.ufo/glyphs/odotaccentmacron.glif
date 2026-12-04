@@ -2,8 +2,8 @@
 <glyph name="odotaccentmacron" format="2">
   <advance height="1485" width="490"/>
   <unicode hex="0231"/>
-  <anchor x="230" y="-30" name="bottom"/>
-  <anchor x="253" y="550" name="top"/>
+  <anchor x="199" y="-30" name="bottom"/>
+  <anchor x="285" y="550" name="top"/>
   <outline>
     <component base="o"/>
     <component base="dotaccentcomb" xOffset="244"/>

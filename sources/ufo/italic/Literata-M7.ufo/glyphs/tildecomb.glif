@@ -2,9 +2,9 @@
 <glyph name="tildecomb" format="2">
   <advance height="1485"/>
   <unicode hex="0303"/>
-  <anchor x="10" y="550" name="_top"/>
+  <anchor x="40" y="550" name="_top"/>
   <outline>
-    <component base="tilde" xOffset="-258" yOffset="-8"/>
+    <component base="tilde" xOffset="-259" yOffset="-8"/>
   </outline>
   <lib>
     <dict>

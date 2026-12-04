@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="Alphapsiliperispomeniprosgegrammeni.ss01" format="2">
   <advance height="1485" width="1030"/>
-  <anchor x="438" y="730" name="top"/>
-  <anchor x="751" y="217" name="side"/>
-  <anchor x="300" y="730" name="topleft"/>
+  <anchor x="490" y="730" name="top"/>
+  <anchor x="747" y="217" name="side"/>
+  <anchor x="352" y="730" name="topleft"/>
   <outline>
     <component base="Alpha" xOffset="88"/>
     <component base="psiliperispomeni.case" xOffset="-109"/>

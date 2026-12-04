@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="rinvertedbreve.sc" format="2">
   <advance height="1485" width="804"/>
-  <anchor x="381" y="-29" name="bottom"/>
-  <anchor x="375" y="583" name="top"/>
+  <anchor x="351" y="-29" name="bottom"/>
+  <anchor x="407" y="583" name="top"/>
   <outline>
     <component base="r.sc"/>
-    <component base="breveinvertedcomb" xOffset="345" yOffset="33"/>
+    <component base="breveinvertedcomb" xOffset="349" yOffset="33"/>
   </outline>
   <lib>
     <dict>
