@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotbelowcomb" format="2">
+  <advance height="1485"/>
+  <unicode hex="0323"/>
+  <anchor x="0" y="-30" name="_bottom"/>
+  <outline>
+    <contour>
+      <point x="0" y="-261" type="curve" smooth="yes"/>
+      <point x="82" y="-261"/>
+      <point x="128" y="-222"/>
+      <point x="128" y="-157" type="curve" smooth="yes"/>
+      <point x="128" y="-91"/>
+      <point x="89" y="-53"/>
+      <point x="0" y="-53" type="curve" smooth="yes"/>
+      <point x="-87" y="-53"/>
+      <point x="-129" y="-92"/>
+      <point x="-129" y="-156" type="curve" smooth="yes"/>
+      <point x="-129" y="-223"/>
+      <point x="-84" y="-261"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

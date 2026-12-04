@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rho" format="2">
+  <advance height="1485" width="641"/>
+  <unicode hex="03C1"/>
+  <anchor x="343" y="550" name="top"/>
+  <outline>
+    <contour>
+      <point x="24" y="-230" type="line"/>
+      <point x="258" y="-208" type="line"/>
+      <point x="247" y="-164"/>
+      <point x="236" y="-56"/>
+      <point x="236" y="21" type="curve"/>
+      <point x="237" y="21" type="line"/>
+      <point x="264" y="-3"/>
+      <point x="297" y="-14"/>
+      <point x="319" y="-14" type="curve" smooth="yes"/>
+      <point x="497" y="-14"/>
+      <point x="607" y="127"/>
+      <point x="607" y="277" type="curve" smooth="yes"/>
+      <point x="607" y="406"/>
+      <point x="537" y="533"/>
+      <point x="339" y="533" type="curve" smooth="yes"/>
+      <point x="173" y="533"/>
+      <point x="9" y="431"/>
+      <point x="9" y="24" type="curve" smooth="yes"/>
+      <point x="9" y="-87"/>
+      <point x="11" y="-139"/>
+      <point x="17" y="-225" type="curve"/>
+    </contour>
+    <contour>
+      <point x="290" y="71" type="curve" smooth="yes"/>
+      <point x="274" y="71"/>
+      <point x="254" y="79"/>
+      <point x="236" y="93" type="curve"/>
+      <point x="242" y="331"/>
+      <point x="274" y="438"/>
+      <point x="331" y="438" type="curve" smooth="yes"/>
+      <point x="369" y="438"/>
+      <point x="387" y="399"/>
+      <point x="387" y="311" type="curve" smooth="yes"/>
+      <point x="387" y="208"/>
+      <point x="368" y="71"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

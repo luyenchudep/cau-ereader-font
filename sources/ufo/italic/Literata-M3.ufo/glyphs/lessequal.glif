@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lessequal" format="2">
+  <advance width="582"/>
+  <unicode hex="2264"/>
+  <outline>
+    <contour>
+      <point x="461" y="97" type="line"/>
+      <point x="482" y="133" type="line"/>
+      <point x="130" y="315" type="line"/>
+      <point x="493" y="498" type="line"/>
+      <point x="474" y="532" type="line"/>
+      <point x="91" y="335" type="line"/>
+      <point x="90" y="293" type="line"/>
+    </contour>
+    <contour>
+      <point x="75" y="0" type="line"/>
+      <point x="467" y="0" type="line"/>
+      <point x="468" y="38" type="line"/>
+      <point x="76" y="38" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

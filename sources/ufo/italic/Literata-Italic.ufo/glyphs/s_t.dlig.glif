@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="s_t.dlig" format="2">
+  <advance height="1485" width="849"/>
+  <outline>
+    <contour>
+      <point x="199" y="-14" type="curve" smooth="yes"/>
+      <point x="312" y="-14"/>
+      <point x="386" y="49"/>
+      <point x="386" y="146" type="curve" smooth="yes"/>
+      <point x="386" y="229"/>
+      <point x="315" y="268"/>
+      <point x="251" y="301" type="curve" smooth="yes"/>
+      <point x="198" y="328"/>
+      <point x="149" y="352"/>
+      <point x="149" y="394" type="curve" smooth="yes"/>
+      <point x="149" y="440"/>
+      <point x="187" y="468"/>
+      <point x="249" y="468" type="curve" smooth="yes"/>
+      <point x="292" y="468"/>
+      <point x="311" y="452"/>
+      <point x="305" y="422" type="curve" smooth="yes"/>
+      <point x="299" y="393" type="line"/>
+      <point x="310" y="383"/>
+      <point x="331" y="376"/>
+      <point x="350" y="376" type="curve" smooth="yes"/>
+      <point x="379" y="376"/>
+      <point x="398" y="395"/>
+      <point x="398" y="425" type="curve" smooth="yes"/>
+      <point x="398" y="446"/>
+      <point x="383" y="463"/>
+      <point x="370" y="485" type="curve" smooth="yes"/>
+      <point x="349" y="522"/>
+      <point x="335" y="557"/>
+      <point x="335" y="599" type="curve" smooth="yes"/>
+      <point x="335" y="680"/>
+      <point x="378" y="727"/>
+      <point x="451" y="727" type="curve" smooth="yes"/>
+      <point x="532" y="727"/>
+      <point x="573" y="681"/>
+      <point x="570" y="596" type="curve" smooth="yes"/>
+      <point x="567" y="509" type="line"/>
+      <point x="491" y="501" type="line"/>
+      <point x="483" y="448" type="line"/>
+      <point x="563" y="448" type="line"/>
+      <point x="549" y="133" type="line" smooth="yes"/>
+      <point x="545" y="35"/>
+      <point x="588" y="-14"/>
+      <point x="679" y="-14" type="curve" smooth="yes"/>
+      <point x="737" y="-14"/>
+      <point x="793" y="17"/>
+      <point x="833" y="70" type="curve"/>
+      <point x="801" y="105" type="line"/>
+      <point x="763" y="68"/>
+      <point x="732" y="52"/>
+      <point x="700" y="52" type="curve" smooth="yes"/>
+      <point x="654" y="52"/>
+      <point x="632" y="79"/>
+      <point x="635" y="137" type="curve" smooth="yes"/>
+      <point x="650" y="448" type="line"/>
+      <point x="805" y="448" type="line"/>
+      <point x="809" y="507" type="line"/>
+      <point x="653" y="507" type="line"/>
+      <point x="658" y="587" type="line" smooth="yes"/>
+      <point x="666" y="707"/>
+      <point x="594" y="781"/>
+      <point x="471" y="781" type="curve" smooth="yes"/>
+      <point x="355" y="781"/>
+      <point x="278" y="709"/>
+      <point x="278" y="601" type="curve" smooth="yes"/>
+      <point x="278" y="572"/>
+      <point x="283" y="542"/>
+      <point x="290" y="518" type="curve"/>
+      <point x="279" y="520"/>
+      <point x="266" y="521"/>
+      <point x="253" y="521" type="curve" smooth="yes"/>
+      <point x="149" y="521"/>
+      <point x="73" y="459"/>
+      <point x="73" y="374" type="curve" smooth="yes"/>
+      <point x="73" y="285"/>
+      <point x="147" y="251"/>
+      <point x="213" y="220" type="curve" smooth="yes"/>
+      <point x="265" y="195"/>
+      <point x="312" y="172"/>
+      <point x="312" y="123" type="curve" smooth="yes"/>
+      <point x="312" y="75"/>
+      <point x="273" y="44"/>
+      <point x="211" y="44" type="curve" smooth="yes"/>
+      <point x="158" y="44"/>
+      <point x="139" y="58"/>
+      <point x="139" y="96" type="curve" smooth="yes"/>
+      <point x="139" y="122" type="line"/>
+      <point x="127" y="128"/>
+      <point x="109" y="133"/>
+      <point x="95" y="133" type="curve" smooth="yes"/>
+      <point x="61" y="133"/>
+      <point x="39" y="111"/>
+      <point x="39" y="79" type="curve" smooth="yes"/>
+      <point x="39" y="24"/>
+      <point x="105" y="-14"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

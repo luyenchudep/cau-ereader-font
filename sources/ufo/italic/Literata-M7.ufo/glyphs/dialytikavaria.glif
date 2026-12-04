@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dialytikavaria" format="2">
+  <advance height="1485" width="675"/>
+  <unicode hex="1FED"/>
+  <anchor x="379" y="550" name="_top"/>
+  <outline>
+    <contour>
+      <point x="411" y="572" type="line"/>
+      <point x="465" y="599" type="line"/>
+      <point x="398" y="813" type="line"/>
+      <point x="380" y="827" type="line"/>
+      <point x="369" y="834"/>
+      <point x="355" y="837"/>
+      <point x="336" y="837" type="curve" smooth="yes"/>
+      <point x="301" y="837"/>
+      <point x="276" y="813"/>
+      <point x="276" y="779" type="curve" smooth="yes"/>
+      <point x="276" y="764"/>
+      <point x="282" y="748"/>
+      <point x="295" y="728" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="164" y="599" type="curve" smooth="yes"/>
+      <point x="228" y="599"/>
+      <point x="271" y="638"/>
+      <point x="271" y="696" type="curve" smooth="yes"/>
+      <point x="271" y="759"/>
+      <point x="235" y="791"/>
+      <point x="164" y="791" type="curve" smooth="yes"/>
+      <point x="100" y="791"/>
+      <point x="57" y="754"/>
+      <point x="57" y="697" type="curve" smooth="yes"/>
+      <point x="57" y="637"/>
+      <point x="98" y="599"/>
+    </contour>
+    <contour>
+      <point x="579" y="599" type="curve" smooth="yes"/>
+      <point x="644" y="599"/>
+      <point x="687" y="638"/>
+      <point x="687" y="696" type="curve" smooth="yes"/>
+      <point x="687" y="759"/>
+      <point x="651" y="791"/>
+      <point x="579" y="791" type="curve" smooth="yes"/>
+      <point x="515" y="791"/>
+      <point x="473" y="753"/>
+      <point x="473" y="697" type="curve" smooth="yes"/>
+      <point x="473" y="637"/>
+      <point x="514" y="599"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

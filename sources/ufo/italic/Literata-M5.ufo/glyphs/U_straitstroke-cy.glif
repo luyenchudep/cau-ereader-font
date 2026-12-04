@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ustraitstroke-cy" format="2">
+  <advance height="1485" width="649"/>
+  <unicode hex="04B0"/>
+  <outline>
+    <contour>
+      <point x="28" y="730" type="line"/>
+      <point x="27" y="720" type="line"/>
+      <point x="106" y="709" type="line"/>
+      <point x="315" y="307" type="line"/>
+      <point x="310" y="188" type="line"/>
+      <point x="219" y="188" type="line"/>
+      <point x="216" y="170" type="line"/>
+      <point x="310" y="170" type="line"/>
+      <point x="304" y="23" type="line"/>
+      <point x="219" y="10" type="line"/>
+      <point x="218" y="0" type="line"/>
+      <point x="435" y="0" type="line"/>
+      <point x="436" y="10" type="line"/>
+      <point x="353" y="22" type="line"/>
+      <point x="359" y="170" type="line"/>
+      <point x="449" y="170" type="line"/>
+      <point x="450" y="188" type="line"/>
+      <point x="359" y="188" type="line"/>
+      <point x="364" y="308" type="line"/>
+      <point x="596" y="709" type="line"/>
+      <point x="669" y="720" type="line"/>
+      <point x="671" y="730" type="line"/>
+      <point x="486" y="730" type="line"/>
+      <point x="484" y="720" type="line"/>
+      <point x="576" y="709" type="line"/>
+      <point x="355" y="329" type="line"/>
+      <point x="354" y="329" type="line"/>
+      <point x="158" y="709" type="line"/>
+      <point x="241" y="720" type="line"/>
+      <point x="242" y="730" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

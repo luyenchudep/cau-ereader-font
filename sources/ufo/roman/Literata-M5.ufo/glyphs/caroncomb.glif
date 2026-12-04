@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caroncomb" format="2">
+  <advance height="1485"/>
+  <unicode hex="030C"/>
+  <anchor x="-1" y="550" name="_top"/>
+  <outline>
+    <contour>
+      <point x="-1" y="591" type="curve" smooth="yes"/>
+      <point x="9" y="591"/>
+      <point x="20" y="597"/>
+      <point x="28" y="608" type="curve" smooth="yes"/>
+      <point x="129" y="751" type="line"/>
+      <point x="122" y="758" type="line"/>
+      <point x="0" y="649" type="line"/>
+      <point x="-125" y="758" type="line"/>
+      <point x="-132" y="751" type="line"/>
+      <point x="-32" y="611" type="line" smooth="yes"/>
+      <point x="-19" y="593"/>
+      <point x="-10" y="591"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

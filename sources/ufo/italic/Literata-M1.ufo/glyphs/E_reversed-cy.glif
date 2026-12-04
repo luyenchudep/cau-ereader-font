@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ereversed-cy" format="2">
+  <advance height="1485" width="694"/>
+  <unicode hex="042D"/>
+  <anchor x="354" y="730" name="top"/>
+  <outline>
+    <contour>
+      <point x="547" y="396" type="curve"/>
+      <point x="189" y="396" type="line"/>
+      <point x="184" y="326" type="line"/>
+      <point x="548" y="336" type="line"/>
+      <point x="542" y="165"/>
+      <point x="452" y="48"/>
+      <point x="322" y="48" type="curve" smooth="yes"/>
+      <point x="234" y="48"/>
+      <point x="183" y="82"/>
+      <point x="197" y="120" type="curve" smooth="yes"/>
+      <point x="215" y="170" type="line"/>
+      <point x="198" y="186"/>
+      <point x="176" y="196"/>
+      <point x="144" y="196" type="curve" smooth="yes"/>
+      <point x="114" y="196"/>
+      <point x="82" y="173"/>
+      <point x="82" y="131" type="curve" smooth="yes"/>
+      <point x="82" y="39"/>
+      <point x="197" y="-11"/>
+      <point x="310" y="-11" type="curve" smooth="yes"/>
+      <point x="505" y="-11"/>
+      <point x="645" y="128"/>
+      <point x="645" y="382" type="curve" smooth="yes"/>
+      <point x="645" y="535"/>
+      <point x="600" y="715"/>
+      <point x="363" y="715" type="curve" smooth="yes"/>
+      <point x="245" y="715"/>
+      <point x="156" y="649"/>
+      <point x="105" y="583" type="curve"/>
+      <point x="146" y="543" type="line"/>
+      <point x="203" y="606"/>
+      <point x="270" y="646"/>
+      <point x="353" y="646" type="curve" smooth="yes"/>
+      <point x="497" y="646"/>
+      <point x="547" y="535"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

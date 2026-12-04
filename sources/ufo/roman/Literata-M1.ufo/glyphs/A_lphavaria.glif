@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Alphavaria" format="2">
+  <advance height="1485" width="802"/>
+  <unicode hex="1FBA"/>
+  <anchor x="390" y="-30" name="bottom"/>
+  <anchor x="407" y="730" name="top"/>
+  <anchor x="813" y="217" name="side"/>
+  <anchor x="202" y="700" name="topleft"/>
+  <outline>
+    <component base="Alpha"/>
+    <component base="varia.case" xOffset="-117"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0.75,0.75,0.75,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

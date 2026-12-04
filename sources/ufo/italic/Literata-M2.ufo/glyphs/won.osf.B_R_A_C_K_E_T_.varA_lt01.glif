@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="won.osf.BRACKET.varAlt01" format="2">
+  <advance width="851"/>
+  <outline>
+    <contour>
+      <point x="234" y="-8" type="line"/>
+      <point x="309" y="-1" type="line"/>
+      <point x="444" y="325" type="line"/>
+      <point x="545" y="-8" type="line"/>
+      <point x="620" y="0" type="line"/>
+      <point x="689" y="226" type="line"/>
+      <point x="826" y="226" type="line"/>
+      <point x="827" y="244" type="line"/>
+      <point x="695" y="244" type="line"/>
+      <point x="728" y="351" type="line"/>
+      <point x="833" y="351" type="line"/>
+      <point x="834" y="369" type="line"/>
+      <point x="733" y="369" type="line"/>
+      <point x="784" y="534" type="line"/>
+      <point x="847" y="543" type="line"/>
+      <point x="850" y="563" type="line"/>
+      <point x="681" y="563" type="line"/>
+      <point x="679" y="543" type="line"/>
+      <point x="756" y="534" type="line"/>
+      <point x="613" y="49" type="line"/>
+      <point x="611" y="49" type="line"/>
+      <point x="460" y="569" type="line"/>
+      <point x="379" y="551" type="line"/>
+      <point x="432" y="363" type="line"/>
+      <point x="303" y="47" type="line"/>
+      <point x="301" y="47" type="line"/>
+      <point x="175" y="533" type="line"/>
+      <point x="247" y="543" type="line"/>
+      <point x="249" y="563" type="line"/>
+      <point x="25" y="563" type="line"/>
+      <point x="23" y="543" type="line"/>
+      <point x="84" y="534" type="line"/>
+      <point x="130" y="369" type="line"/>
+      <point x="28" y="369" type="line"/>
+      <point x="25" y="351" type="line"/>
+      <point x="135" y="351" type="line"/>
+      <point x="164" y="244" type="line"/>
+      <point x="22" y="244" type="line"/>
+      <point x="19" y="226" type="line"/>
+      <point x="169" y="226" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs._originalLayerName</key>
+      <string>6. Jan 22, 17:17</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

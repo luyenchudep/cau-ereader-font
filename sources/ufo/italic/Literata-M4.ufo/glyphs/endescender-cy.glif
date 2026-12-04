@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="endescender-cy" format="2">
+  <advance height="1485" width="726"/>
+  <unicode hex="04A3"/>
+  <outline>
+    <contour>
+      <point x="384" y="206" type="line"/>
+      <point x="374" y="105" type="line" smooth="yes"/>
+      <point x="367" y="31"/>
+      <point x="412" y="-14"/>
+      <point x="487" y="-14" type="curve" smooth="yes"/>
+      <point x="536" y="-14"/>
+      <point x="565" y="1"/>
+      <point x="588" y="18" type="curve"/>
+      <point x="593" y="17" type="line"/>
+      <point x="588" y="-45"/>
+      <point x="570" y="-116"/>
+      <point x="557" y="-166" type="curve"/>
+      <point x="625" y="-195" type="line"/>
+      <point x="677" y="-146"/>
+      <point x="734" y="-25"/>
+      <point x="740" y="98" type="curve"/>
+      <point x="662" y="124" type="line"/>
+      <point x="649" y="112"/>
+      <point x="636" y="99"/>
+      <point x="613" y="99" type="curve" smooth="yes"/>
+      <point x="599" y="99"/>
+      <point x="588" y="109"/>
+      <point x="589" y="129" type="curve" smooth="yes"/>
+      <point x="597" y="258"/>
+      <point x="606" y="388"/>
+      <point x="614" y="517" type="curve"/>
+      <point x="414" y="517" type="line"/>
+      <point x="394" y="307" type="line"/>
+      <point x="289" y="307" type="line"/>
+      <point x="293" y="346"/>
+      <point x="299" y="384"/>
+      <point x="302" y="423" type="curve" smooth="yes"/>
+      <point x="308" y="496"/>
+      <point x="246" y="531"/>
+      <point x="175" y="531" type="curve" smooth="yes"/>
+      <point x="106" y="531"/>
+      <point x="24" y="504"/>
+      <point x="2" y="492" type="curve"/>
+      <point x="27" y="407" type="line"/>
+      <point x="47" y="414"/>
+      <point x="59" y="418"/>
+      <point x="70" y="418" type="curve" smooth="yes"/>
+      <point x="84" y="418"/>
+      <point x="91" y="408"/>
+      <point x="89" y="388" type="curve" smooth="yes"/>
+      <point x="57" y="0" type="line"/>
+      <point x="254" y="0" type="line"/>
+      <point x="275" y="187" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

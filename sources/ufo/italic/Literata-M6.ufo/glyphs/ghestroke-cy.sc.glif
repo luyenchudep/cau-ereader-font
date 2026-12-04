@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ghestroke-cy.sc" format="2">
+  <advance height="1485" width="511"/>
+  <guideline x="26" y="177" angle="88.0104"/>
+  <outline>
+    <contour>
+      <point x="441" y="276" type="line"/>
+      <point x="442" y="298" type="line"/>
+      <point x="281" y="298" type="line"/>
+      <point x="292" y="557" type="line"/>
+      <point x="355" y="557" type="line" smooth="yes"/>
+      <point x="425" y="557"/>
+      <point x="451" y="546"/>
+      <point x="474" y="472" type="curve" smooth="yes"/>
+      <point x="494" y="407" type="line"/>
+      <point x="516" y="411" type="line"/>
+      <point x="498" y="578" type="line"/>
+      <point x="46" y="578" type="line"/>
+      <point x="43" y="561" type="line"/>
+      <point x="107" y="549" type="line"/>
+      <point x="96" y="298" type="line"/>
+      <point x="28" y="298" type="line"/>
+      <point x="26" y="276" type="line"/>
+      <point x="95" y="276" type="line"/>
+      <point x="83" y="24" type="line"/>
+      <point x="12" y="17" type="line"/>
+      <point x="11" y="0" type="line"/>
+      <point x="368" y="0" type="line"/>
+      <point x="370" y="17" type="line"/>
+      <point x="270" y="24" type="line"/>
+      <point x="280" y="276" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

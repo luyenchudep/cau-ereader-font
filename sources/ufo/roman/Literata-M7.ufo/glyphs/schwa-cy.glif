@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="schwa-cy" format="2">
+  <advance height="1485" width="615"/>
+  <unicode hex="04D9"/>
+  <outline>
+    <contour>
+      <point x="312" y="-14" type="curve" smooth="yes"/>
+      <point x="499" y="-14"/>
+      <point x="635" y="87"/>
+      <point x="635" y="282" type="curve" smooth="yes"/>
+      <point x="635" y="436"/>
+      <point x="533" y="542"/>
+      <point x="333" y="542" type="curve" smooth="yes"/>
+      <point x="201" y="542"/>
+      <point x="103" y="487"/>
+      <point x="40" y="415" type="curve"/>
+      <point x="105" y="337" type="line"/>
+      <point x="158" y="368"/>
+      <point x="205" y="388"/>
+      <point x="278" y="388" type="curve" smooth="yes"/>
+      <point x="349" y="388"/>
+      <point x="398" y="359"/>
+      <point x="404" y="299" type="curve"/>
+      <point x="60" y="299" type="line"/>
+      <point x="53" y="269"/>
+      <point x="50" y="231"/>
+      <point x="50" y="198" type="curve" smooth="yes"/>
+      <point x="50" y="58"/>
+      <point x="150" y="-14"/>
+    </contour>
+    <contour>
+      <point x="320" y="91" type="curve" smooth="yes"/>
+      <point x="281" y="91"/>
+      <point x="260" y="114"/>
+      <point x="260" y="147" type="curve" smooth="yes"/>
+      <point x="260" y="160"/>
+      <point x="261" y="176"/>
+      <point x="264" y="197" type="curve"/>
+      <point x="405" y="197" type="line"/>
+      <point x="403" y="141"/>
+      <point x="377" y="91"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="numbersign" format="2">
+  <advance height="1485" width="711"/>
+  <unicode hex="0023"/>
+  <outline>
+    <contour>
+      <point x="119" y="-18" type="line"/>
+      <point x="264" y="-18" type="line"/>
+      <point x="284" y="112" type="line"/>
+      <point x="365" y="112" type="line"/>
+      <point x="345" y="-18" type="line"/>
+      <point x="490" y="-18" type="line"/>
+      <point x="510" y="112" type="line"/>
+      <point x="652" y="112" type="line"/>
+      <point x="674" y="235" type="line"/>
+      <point x="529" y="235" type="line"/>
+      <point x="540" y="324" type="line"/>
+      <point x="681" y="324" type="line"/>
+      <point x="701" y="447" type="line"/>
+      <point x="563" y="447" type="line"/>
+      <point x="584" y="568" type="line"/>
+      <point x="441" y="568" type="line"/>
+      <point x="421" y="447" type="line"/>
+      <point x="336" y="447" type="line"/>
+      <point x="357" y="568" type="line"/>
+      <point x="212" y="568" type="line"/>
+      <point x="194" y="447" type="line"/>
+      <point x="66" y="447" type="line"/>
+      <point x="44" y="325" type="line"/>
+      <point x="174" y="325" type="line"/>
+      <point x="161" y="235" type="line"/>
+      <point x="32" y="235" type="line"/>
+      <point x="10" y="112" type="line"/>
+      <point x="141" y="112" type="line"/>
+    </contour>
+    <contour>
+      <point x="303" y="235" type="line"/>
+      <point x="315" y="325" type="line"/>
+      <point x="400" y="325" type="line"/>
+      <point x="387" y="235" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

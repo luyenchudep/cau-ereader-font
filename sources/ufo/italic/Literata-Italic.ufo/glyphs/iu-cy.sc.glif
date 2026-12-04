@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iu-cy.sc" format="2">
+  <advance height="1485" width="907"/>
+  <anchor x="438" y="587" name="top"/>
+  <outline>
+    <contour>
+      <point x="217" y="259" type="line"/>
+      <point x="346" y="259" type="line"/>
+      <point x="347" y="111"/>
+      <point x="432" y="-10"/>
+      <point x="597" y="-10" type="curve" smooth="yes"/>
+      <point x="753" y="-10"/>
+      <point x="866" y="118"/>
+      <point x="866" y="300" type="curve" smooth="yes"/>
+      <point x="866" y="464"/>
+      <point x="762" y="565"/>
+      <point x="621" y="565" type="curve" smooth="yes"/>
+      <point x="495" y="565"/>
+      <point x="367" y="494"/>
+      <point x="349" y="309" type="curve"/>
+      <point x="218" y="309" type="line"/>
+      <point x="226" y="500" type="line"/>
+      <point x="298" y="514" type="line"/>
+      <point x="303" y="553" type="line"/>
+      <point x="72" y="553" type="line"/>
+      <point x="67" y="514" type="line"/>
+      <point x="141" y="500" type="line"/>
+      <point x="123" y="50" type="line"/>
+      <point x="53" y="40" type="line"/>
+      <point x="48" y="0" type="line"/>
+      <point x="285" y="0" type="line"/>
+      <point x="290" y="40" type="line"/>
+      <point x="209" y="50" type="line"/>
+    </contour>
+    <contour>
+      <point x="438" y="278" type="curve" smooth="yes"/>
+      <point x="438" y="448"/>
+      <point x="519" y="512"/>
+      <point x="609" y="512" type="curve" smooth="yes"/>
+      <point x="710" y="512"/>
+      <point x="771" y="433"/>
+      <point x="771" y="285" type="curve" smooth="yes"/>
+      <point x="771" y="114"/>
+      <point x="701" y="45"/>
+      <point x="607" y="45" type="curve" smooth="yes"/>
+      <point x="499" y="45"/>
+      <point x="438" y="135"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

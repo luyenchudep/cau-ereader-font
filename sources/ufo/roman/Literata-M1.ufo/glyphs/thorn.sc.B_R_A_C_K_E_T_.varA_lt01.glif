@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="thorn.sc.BRACKET.varAlt01" format="2">
+  <advance width="580"/>
+  <outline>
+    <contour>
+      <point x="63" y="0" type="line"/>
+      <point x="340" y="0" type="line"/>
+      <point x="340" y="52" type="line"/>
+      <point x="273" y="56" type="line" smooth="yes"/>
+      <point x="245" y="58"/>
+      <point x="239" y="68"/>
+      <point x="239" y="98" type="curve" smooth="yes"/>
+      <point x="239" y="150" type="line"/>
+      <point x="266" y="150"/>
+      <point x="292" y="150"/>
+      <point x="319" y="150" type="curve" smooth="yes"/>
+      <point x="445" y="150"/>
+      <point x="540" y="200"/>
+      <point x="540" y="331" type="curve" smooth="yes"/>
+      <point x="540" y="453"/>
+      <point x="452" y="493"/>
+      <point x="309" y="493" type="curve" smooth="yes"/>
+      <point x="238" y="493" type="line"/>
+      <point x="238" y="569" type="line"/>
+      <point x="59" y="569" type="line"/>
+      <point x="59" y="516" type="line"/>
+      <point x="111" y="513" type="line" smooth="yes"/>
+      <point x="135" y="512"/>
+      <point x="143" y="504"/>
+      <point x="143" y="471" type="curve" smooth="yes"/>
+      <point x="143" y="98" type="line" smooth="yes"/>
+      <point x="143" y="65"/>
+      <point x="135" y="57"/>
+      <point x="111" y="56" type="curve" smooth="yes"/>
+      <point x="63" y="53" type="line"/>
+    </contour>
+    <contour>
+      <point x="239" y="210" type="curve"/>
+      <point x="239" y="433" type="line"/>
+      <point x="298" y="433" type="line" smooth="yes"/>
+      <point x="382" y="433"/>
+      <point x="442" y="413"/>
+      <point x="442" y="325" type="curve" smooth="yes"/>
+      <point x="442" y="239"/>
+      <point x="395" y="210"/>
+      <point x="302" y="210" type="curve" smooth="yes"/>
+      <point x="281" y="210"/>
+      <point x="260" y="210"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs._originalLayerName</key>
+      <string>22</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=h.sc</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=p.sc</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/19 12:19:24</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

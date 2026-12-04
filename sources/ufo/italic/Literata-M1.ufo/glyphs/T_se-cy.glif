@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tse-cy" format="2">
+  <advance height="1485" width="852"/>
+  <unicode hex="0426"/>
+  <outline>
+    <contour>
+      <point x="256" y="63" type="line"/>
+      <point x="277" y="637" type="line"/>
+      <point x="369" y="654" type="line"/>
+      <point x="376" y="700" type="line"/>
+      <point x="102" y="700" type="line"/>
+      <point x="95" y="654" type="line"/>
+      <point x="189" y="637" type="line"/>
+      <point x="166" y="59" type="line"/>
+      <point x="77" y="46" type="line"/>
+      <point x="71" y="0" type="line"/>
+      <point x="673" y="0" type="line" smooth="yes"/>
+      <point x="736" y="0"/>
+      <point x="746" y="-20"/>
+      <point x="746" y="-157" type="curve"/>
+      <point x="800" y="-160" type="line"/>
+      <point x="832" y="63" type="line"/>
+      <point x="689" y="63" type="line"/>
+      <point x="711" y="637" type="line"/>
+      <point x="803" y="654" type="line"/>
+      <point x="809" y="700" type="line"/>
+      <point x="536" y="700" type="line"/>
+      <point x="530" y="654" type="line"/>
+      <point x="623" y="637" type="line"/>
+      <point x="601" y="63" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

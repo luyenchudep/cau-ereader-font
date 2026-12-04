@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="obarred-cy.sc" format="2">
+  <advance height="1485" width="590"/>
+  <anchor x="297" y="-30" name="bottom"/>
+  <anchor x="295" y="583" name="top"/>
+  <outline>
+    <contour>
+      <point x="294" y="-15" type="curve" smooth="yes"/>
+      <point x="453" y="-15"/>
+      <point x="545" y="101"/>
+      <point x="545" y="290" type="curve" smooth="yes"/>
+      <point x="545" y="458"/>
+      <point x="457" y="572"/>
+      <point x="300" y="572" type="curve" smooth="yes"/>
+      <point x="129" y="572"/>
+      <point x="45" y="449"/>
+      <point x="45" y="274" type="curve" smooth="yes"/>
+      <point x="45" y="91"/>
+      <point x="143" y="-15"/>
+    </contour>
+    <contour>
+      <point x="301" y="1" type="curve" smooth="yes"/>
+      <point x="169" y="1"/>
+      <point x="101" y="94"/>
+      <point x="96" y="270" type="curve"/>
+      <point x="494" y="270" type="line"/>
+      <point x="492" y="96"/>
+      <point x="430" y="1"/>
+    </contour>
+    <contour>
+      <point x="96" y="286" type="line"/>
+      <point x="98" y="464"/>
+      <point x="166" y="556"/>
+      <point x="290" y="556" type="curve" smooth="yes"/>
+      <point x="421" y="556"/>
+      <point x="491" y="457"/>
+      <point x="494" y="286" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

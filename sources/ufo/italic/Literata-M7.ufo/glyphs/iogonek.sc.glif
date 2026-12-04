@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iogonek.sc" format="2">
+  <advance height="1485" width="451"/>
+  <anchor x="238" y="583" name="top"/>
+  <outline>
+    <contour>
+      <point x="188" y="-254" type="curve" smooth="yes"/>
+      <point x="258" y="-254"/>
+      <point x="313" y="-230"/>
+      <point x="359" y="-160" type="curve"/>
+      <point x="309" y="-121" type="line"/>
+      <point x="290" y="-143"/>
+      <point x="271" y="-155"/>
+      <point x="252" y="-155" type="curve" smooth="yes"/>
+      <point x="236" y="-155"/>
+      <point x="226" y="-147"/>
+      <point x="226" y="-132" type="curve" smooth="yes"/>
+      <point x="226" y="-105"/>
+      <point x="248" y="-64"/>
+      <point x="304" y="0" type="curve"/>
+      <point x="417" y="0" type="line"/>
+      <point x="423" y="88" type="line"/>
+      <point x="329" y="101" type="line"/>
+      <point x="348" y="470" type="line"/>
+      <point x="428" y="481" type="line"/>
+      <point x="435" y="567" type="line"/>
+      <point x="48" y="567" type="line"/>
+      <point x="42" y="481" type="line"/>
+      <point x="124" y="467" type="line"/>
+      <point x="105" y="98" type="line"/>
+      <point x="28" y="87" type="line"/>
+      <point x="23" y="0" type="line"/>
+      <point x="211" y="0" type="line"/>
+      <point x="110" y="-68"/>
+      <point x="73" y="-107"/>
+      <point x="73" y="-169" type="curve" smooth="yes"/>
+      <point x="73" y="-226"/>
+      <point x="131" y="-254"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sigma.sc" format="2">
+  <advance height="1485" width="514"/>
+  <outline>
+    <contour>
+      <point x="57" y="0" type="line"/>
+      <point x="452" y="0" type="line"/>
+      <point x="473" y="140" type="line"/>
+      <point x="439" y="140" type="line"/>
+      <point x="433" y="119" type="line" smooth="yes"/>
+      <point x="416" y="60"/>
+      <point x="410" y="45"/>
+      <point x="356" y="45" type="curve" smooth="yes"/>
+      <point x="122" y="45" type="line"/>
+      <point x="300" y="285" type="line"/>
+      <point x="300" y="293" type="line"/>
+      <point x="147" y="518" type="line"/>
+      <point x="359" y="518" type="line" smooth="yes"/>
+      <point x="413" y="518"/>
+      <point x="421" y="503"/>
+      <point x="436" y="448" type="curve" smooth="yes"/>
+      <point x="445" y="415" type="line"/>
+      <point x="478" y="420" type="line"/>
+      <point x="467" y="553" type="line"/>
+      <point x="96" y="553" type="line"/>
+      <point x="88" y="516" type="line"/>
+      <point x="248" y="281" type="line"/>
+      <point x="58" y="29" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>RMXScaler</key>
+      <dict>
+        <key>height</key>
+        <integer>79</integer>
+        <key>weight</key>
+        <integer>5</integer>
+        <key>width</key>
+        <integer>84</integer>
+      </dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="equal" format="2">
+  <advance width="582"/>
+  <unicode hex="003D"/>
+  <outline>
+    <contour>
+      <point x="118" y="204" type="line"/>
+      <point x="486" y="204" type="line"/>
+      <point x="487" y="223" type="line"/>
+      <point x="119" y="223" type="line"/>
+    </contour>
+    <contour>
+      <point x="124" y="384" type="line"/>
+      <point x="491" y="384" type="line"/>
+      <point x="492" y="403" type="line"/>
+      <point x="125" y="403" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

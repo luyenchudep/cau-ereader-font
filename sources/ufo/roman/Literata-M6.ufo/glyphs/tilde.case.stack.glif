@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tilde.case.stack" format="2">
+  <advance width="500"/>
+  <anchor x="250" y="730" name="_top"/>
+  <outline>
+    <contour>
+      <point x="325" y="795" type="curve" smooth="yes"/>
+      <point x="381" y="795"/>
+      <point x="412" y="820"/>
+      <point x="448" y="933" type="curve"/>
+      <point x="434" y="935" type="line"/>
+      <point x="416" y="909"/>
+      <point x="402" y="901"/>
+      <point x="375" y="901" type="curve" smooth="yes"/>
+      <point x="352" y="901"/>
+      <point x="325" y="906"/>
+      <point x="278" y="923" type="curve" smooth="yes"/>
+      <point x="246" y="934"/>
+      <point x="207" y="946"/>
+      <point x="172" y="946" type="curve" smooth="yes"/>
+      <point x="106" y="946"/>
+      <point x="66" y="911"/>
+      <point x="52" y="809" type="curve"/>
+      <point x="65" y="806" type="line"/>
+      <point x="85" y="833"/>
+      <point x="104" y="839"/>
+      <point x="124" y="839" type="curve" smooth="yes"/>
+      <point x="145" y="839"/>
+      <point x="171" y="834"/>
+      <point x="217" y="817" type="curve" smooth="yes"/>
+      <point x="260" y="801"/>
+      <point x="292" y="795"/>
+    </contour>
+  </outline>
+</glyph>

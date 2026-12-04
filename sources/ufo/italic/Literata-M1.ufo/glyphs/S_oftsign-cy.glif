@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Softsign-cy" format="2">
+  <advance height="1485" width="672"/>
+  <unicode hex="042C"/>
+  <outline>
+    <contour>
+      <point x="188" y="637" type="line"/>
+      <point x="163" y="59" type="line"/>
+      <point x="74" y="46" type="line"/>
+      <point x="68" y="0" type="line"/>
+      <point x="327" y="0" type="line" smooth="yes"/>
+      <point x="530" y="0"/>
+      <point x="640" y="91"/>
+      <point x="640" y="228" type="curve" smooth="yes"/>
+      <point x="640" y="329"/>
+      <point x="563" y="399"/>
+      <point x="427" y="399" type="curve" smooth="yes"/>
+      <point x="391" y="399"/>
+      <point x="363" y="398"/>
+      <point x="305" y="390" type="curve"/>
+      <point x="303" y="340" type="line"/>
+      <point x="329" y="345"/>
+      <point x="352" y="347"/>
+      <point x="379" y="347" type="curve" smooth="yes"/>
+      <point x="497" y="347"/>
+      <point x="540" y="298"/>
+      <point x="540" y="222" type="curve" smooth="yes"/>
+      <point x="540" y="122"/>
+      <point x="480" y="54"/>
+      <point x="338" y="54" type="curve" smooth="yes"/>
+      <point x="253" y="54" type="line"/>
+      <point x="274" y="637" type="line"/>
+      <point x="366" y="654" type="line"/>
+      <point x="373" y="700" type="line"/>
+      <point x="101" y="700" type="line"/>
+      <point x="95" y="654" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

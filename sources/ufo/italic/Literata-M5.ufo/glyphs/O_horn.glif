@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ohorn" format="2">
+  <advance height="1485" width="773"/>
+  <unicode hex="01A0"/>
+  <anchor x="359" y="730" name="top"/>
+  <outline>
+    <contour>
+      <point x="339" y="-14" type="curve" smooth="yes"/>
+      <point x="520" y="-14"/>
+      <point x="631" y="134"/>
+      <point x="631" y="395" type="curve" smooth="yes"/>
+      <point x="631" y="430"/>
+      <point x="629" y="462"/>
+      <point x="624" y="492" type="curve"/>
+      <point x="736" y="530"/>
+      <point x="768" y="606"/>
+      <point x="768" y="694" type="curve" smooth="yes"/>
+      <point x="768" y="733"/>
+      <point x="749" y="761"/>
+      <point x="715" y="761" type="curve" smooth="yes"/>
+      <point x="684" y="761"/>
+      <point x="668" y="742"/>
+      <point x="668" y="715" type="curve" smooth="yes"/>
+      <point x="668" y="703"/>
+      <point x="673" y="689"/>
+      <point x="679" y="681" type="curve"/>
+      <point x="722" y="672" type="line" smooth="yes"/>
+      <point x="736" y="669"/>
+      <point x="738" y="666"/>
+      <point x="738" y="653" type="curve" smooth="yes"/>
+      <point x="738" y="606"/>
+      <point x="722" y="542"/>
+      <point x="621" y="506" type="curve"/>
+      <point x="591" y="664"/>
+      <point x="494" y="745"/>
+      <point x="361" y="745" type="curve" smooth="yes"/>
+      <point x="177" y="745"/>
+      <point x="60" y="603"/>
+      <point x="61" y="344" type="curve" smooth="yes"/>
+      <point x="62" y="109"/>
+      <point x="173" y="-14"/>
+    </contour>
+    <contour>
+      <point x="345" y="5" type="curve" smooth="yes"/>
+      <point x="197" y="5"/>
+      <point x="111" y="99"/>
+      <point x="112" y="361" type="curve" smooth="yes"/>
+      <point x="113" y="627"/>
+      <point x="211" y="726"/>
+      <point x="359" y="726" type="curve" smooth="yes"/>
+      <point x="502" y="726"/>
+      <point x="581" y="638"/>
+      <point x="580" y="388" type="curve" smooth="yes"/>
+      <point x="579" y="106"/>
+      <point x="487" y="5"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

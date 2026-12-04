@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="breve.case" format="2">
+  <advance height="1485" width="500"/>
+  <anchor x="275" y="730" name="_top"/>
+  <outline>
+    <contour>
+      <point x="169" y="981" type="curve"/>
+      <point x="88" y="967" type="line"/>
+      <point x="91" y="825"/>
+      <point x="147" y="748"/>
+      <point x="276" y="748" type="curve" smooth="yes"/>
+      <point x="399" y="748"/>
+      <point x="463" y="824"/>
+      <point x="479" y="964" type="curve"/>
+      <point x="398" y="978" type="line"/>
+      <point x="379" y="910"/>
+      <point x="343" y="887"/>
+      <point x="280" y="887" type="curve" smooth="yes"/>
+      <point x="218" y="887"/>
+      <point x="182" y="909"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

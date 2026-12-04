@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sigmafinal" format="2">
+  <advance height="1485" width="488"/>
+  <unicode hex="03C2"/>
+  <outline>
+    <contour>
+      <point x="297" y="-234" type="line"/>
+      <point x="349" y="-179"/>
+      <point x="377" y="-123"/>
+      <point x="377" y="-74" type="curve" smooth="yes"/>
+      <point x="377" y="-13"/>
+      <point x="345" y="23"/>
+      <point x="262" y="59" type="curve" smooth="yes"/>
+      <point x="173" y="98"/>
+      <point x="141" y="143"/>
+      <point x="141" y="230" type="curve" smooth="yes"/>
+      <point x="141" y="377"/>
+      <point x="198" y="465"/>
+      <point x="293" y="465" type="curve" smooth="yes"/>
+      <point x="334" y="465"/>
+      <point x="361" y="450"/>
+      <point x="361" y="428" type="curve" smooth="yes"/>
+      <point x="361" y="419"/>
+      <point x="355" y="407"/>
+      <point x="345" y="396" type="curve" smooth="yes"/>
+      <point x="324" y="372" type="line"/>
+      <point x="335" y="346"/>
+      <point x="360" y="330"/>
+      <point x="386" y="330" type="curve" smooth="yes"/>
+      <point x="423" y="330"/>
+      <point x="447" y="355"/>
+      <point x="447" y="394" type="curve" smooth="yes"/>
+      <point x="447" y="470"/>
+      <point x="386" y="521"/>
+      <point x="295" y="521" type="curve" smooth="yes"/>
+      <point x="144" y="521"/>
+      <point x="47" y="406"/>
+      <point x="47" y="227" type="curve" smooth="yes"/>
+      <point x="47" y="104"/>
+      <point x="93" y="39"/>
+      <point x="226" y="-21" type="curve" smooth="yes"/>
+      <point x="285" y="-47"/>
+      <point x="309" y="-72"/>
+      <point x="309" y="-108" type="curve" smooth="yes"/>
+      <point x="309" y="-133"/>
+      <point x="292" y="-170"/>
+      <point x="262" y="-210" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

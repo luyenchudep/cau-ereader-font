@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresis.case" format="2">
+  <advance height="1485" width="500"/>
+  <anchor x="250" y="730" name="_top"/>
+  <outline>
+    <contour>
+      <point x="340" y="782" type="curve" smooth="yes"/>
+      <point x="369" y="782"/>
+      <point x="383" y="806"/>
+      <point x="383" y="832" type="curve" smooth="yes"/>
+      <point x="383" y="860"/>
+      <point x="370" y="876"/>
+      <point x="341" y="876" type="curve" smooth="yes"/>
+      <point x="312" y="876"/>
+      <point x="298" y="855"/>
+      <point x="298" y="827" type="curve" smooth="yes"/>
+      <point x="298" y="801"/>
+      <point x="311" y="782"/>
+    </contour>
+    <contour>
+      <point x="159" y="782" type="curve" smooth="yes"/>
+      <point x="188" y="782"/>
+      <point x="202" y="806"/>
+      <point x="202" y="832" type="curve" smooth="yes"/>
+      <point x="202" y="860"/>
+      <point x="189" y="876"/>
+      <point x="160" y="876" type="curve" smooth="yes"/>
+      <point x="131" y="876"/>
+      <point x="117" y="855"/>
+      <point x="117" y="827" type="curve" smooth="yes"/>
+      <point x="117" y="801"/>
+      <point x="130" y="782"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

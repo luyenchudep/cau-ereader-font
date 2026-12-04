@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Etapsilivariaprosgegrammeni" format="2">
+  <advance height="1485" width="917"/>
+  <unicode hex="1F9A"/>
+  <anchor x="458" y="-30" name="bottom"/>
+  <anchor x="460" y="730" name="top"/>
+  <anchor x="898" y="217" name="side"/>
+  <anchor x="0" y="700" name="topleft"/>
+  <outline>
+    <component base="Eta"/>
+    <component base="psilivaria.case" xOffset="-537"/>
+    <component base="ypogegrammeni" xOffset="344"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0.75,0.75,0.75,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

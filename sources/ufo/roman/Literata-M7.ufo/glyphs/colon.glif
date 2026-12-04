@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="colon" format="2">
+  <advance height="1485" width="357"/>
+  <unicode hex="003A"/>
+  <outline>
+    <contour>
+      <point x="179" y="-15" type="curve" smooth="yes"/>
+      <point x="255" y="-15"/>
+      <point x="302" y="26"/>
+      <point x="302" y="89" type="curve" smooth="yes"/>
+      <point x="302" y="153"/>
+      <point x="260" y="193"/>
+      <point x="179" y="193" type="curve" smooth="yes"/>
+      <point x="99" y="193"/>
+      <point x="55" y="152"/>
+      <point x="55" y="90" type="curve" smooth="yes"/>
+      <point x="55" y="25"/>
+      <point x="100" y="-15"/>
+    </contour>
+    <contour>
+      <point x="179" y="335" type="curve" smooth="yes"/>
+      <point x="255" y="335"/>
+      <point x="302" y="376"/>
+      <point x="302" y="439" type="curve" smooth="yes"/>
+      <point x="302" y="503"/>
+      <point x="260" y="543"/>
+      <point x="179" y="543" type="curve" smooth="yes"/>
+      <point x="99" y="543"/>
+      <point x="55" y="502"/>
+      <point x="55" y="440" type="curve" smooth="yes"/>
+      <point x="55" y="375"/>
+      <point x="100" y="335"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

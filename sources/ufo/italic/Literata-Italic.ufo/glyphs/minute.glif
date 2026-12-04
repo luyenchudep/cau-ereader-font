@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="minute" format="2">
+  <advance height="1485" width="216"/>
+  <unicode hex="2032"/>
+  <outline>
+    <contour>
+      <point x="82" y="580" type="line"/>
+      <point x="162" y="777" type="line"/>
+      <point x="152" y="795"/>
+      <point x="133" y="809"/>
+      <point x="114" y="809" type="curve" smooth="yes"/>
+      <point x="77" y="809"/>
+      <point x="63" y="779"/>
+      <point x="61" y="747" type="curve" smooth="yes"/>
+      <point x="49" y="588" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="won" format="2">
+  <advance width="1022"/>
+  <unicode hex="20A9"/>
+  <outline>
+    <contour>
+      <point x="303" y="-11" type="line"/>
+      <point x="379" y="0" type="line"/>
+      <point x="502" y="309" type="line"/>
+      <point x="592" y="309" type="line"/>
+      <point x="682" y="-11" type="line"/>
+      <point x="758" y="0" type="line"/>
+      <point x="848" y="309" type="line"/>
+      <point x="987" y="309" type="line"/>
+      <point x="987" y="332" type="line"/>
+      <point x="855" y="332" type="line"/>
+      <point x="887" y="444" type="line"/>
+      <point x="987" y="444" type="line"/>
+      <point x="987" y="467" type="line"/>
+      <point x="894" y="467" type="line"/>
+      <point x="962" y="700" type="line"/>
+      <point x="1041" y="711" type="line"/>
+      <point x="1044" y="730" type="line"/>
+      <point x="841" y="730" type="line"/>
+      <point x="838" y="711" type="line"/>
+      <point x="934" y="700" type="line"/>
+      <point x="870" y="467" type="line"/>
+      <point x="635" y="467" type="line"/>
+      <point x="561" y="739" type="line"/>
+      <point x="479" y="715" type="line"/>
+      <point x="544" y="481" type="line"/>
+      <point x="539" y="467" type="line"/>
+      <point x="272" y="467" type="line"/>
+      <point x="217" y="699" type="line"/>
+      <point x="304" y="711" type="line"/>
+      <point x="307" y="730" type="line"/>
+      <point x="49" y="730" type="line"/>
+      <point x="46" y="711" type="line"/>
+      <point x="123" y="700" type="line"/>
+      <point x="182" y="467" type="line"/>
+      <point x="60" y="467" type="line"/>
+      <point x="61" y="444" type="line"/>
+      <point x="188" y="444" type="line"/>
+      <point x="216" y="332" type="line"/>
+      <point x="59" y="332" type="line"/>
+      <point x="59" y="309" type="line"/>
+      <point x="222" y="309" type="line"/>
+    </contour>
+    <contour>
+      <point x="371" y="46" type="line"/>
+      <point x="309" y="309" type="line"/>
+      <point x="477" y="309" type="line"/>
+      <point x="374" y="46" type="line"/>
+    </contour>
+    <contour>
+      <point x="304" y="332" type="line"/>
+      <point x="277" y="444" type="line"/>
+      <point x="529" y="444" type="line"/>
+      <point x="529" y="443" type="line"/>
+      <point x="486" y="332" type="line"/>
+    </contour>
+    <contour>
+      <point x="511" y="332" type="line"/>
+      <point x="555" y="441" type="line"/>
+      <point x="556" y="441" type="line"/>
+      <point x="586" y="332" type="line"/>
+    </contour>
+    <contour>
+      <point x="750" y="46" type="line"/>
+      <point x="678" y="309" type="line"/>
+      <point x="826" y="309" type="line"/>
+      <point x="753" y="46" type="line"/>
+    </contour>
+    <contour>
+      <point x="672" y="332" type="line"/>
+      <point x="641" y="444" type="line"/>
+      <point x="863" y="444" type="line"/>
+      <point x="832" y="332" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=W+15</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>=W+15</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

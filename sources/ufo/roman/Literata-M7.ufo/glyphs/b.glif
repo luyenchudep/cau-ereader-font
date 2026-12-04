@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="b" format="2">
+  <advance height="1485" width="751"/>
+  <unicode hex="0062"/>
+  <anchor x="399" y="-31" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="215" y="0" type="line"/>
+      <point x="268" y="40" type="line"/>
+      <point x="310" y="5"/>
+      <point x="365" y="-14"/>
+      <point x="433" y="-14" type="curve" smooth="yes"/>
+      <point x="622" y="-14"/>
+      <point x="715" y="103"/>
+      <point x="715" y="288" type="curve" smooth="yes"/>
+      <point x="715" y="455"/>
+      <point x="626" y="543"/>
+      <point x="488" y="543" type="curve" smooth="yes"/>
+      <point x="419" y="543"/>
+      <point x="355" y="511"/>
+      <point x="319" y="464" type="curve"/>
+      <point x="313" y="464" type="line"/>
+      <point x="313" y="757" type="line"/>
+      <point x="293" y="768" type="line"/>
+      <point x="22" y="754" type="line"/>
+      <point x="15" y="648" type="line"/>
+      <point x="48" y="646" type="line" smooth="yes"/>
+      <point x="85" y="644"/>
+      <point x="88" y="625"/>
+      <point x="88" y="584" type="curve" smooth="yes"/>
+      <point x="88" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="390" y="113" type="curve" smooth="yes"/>
+      <point x="362" y="113"/>
+      <point x="337" y="120"/>
+      <point x="313" y="133" type="curve"/>
+      <point x="313" y="316" type="line" smooth="yes"/>
+      <point x="313" y="377"/>
+      <point x="339" y="415"/>
+      <point x="395" y="415" type="curve" smooth="yes"/>
+      <point x="450" y="415"/>
+      <point x="481" y="376"/>
+      <point x="481" y="271" type="curve" smooth="yes"/>
+      <point x="481" y="153"/>
+      <point x="453" y="113"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

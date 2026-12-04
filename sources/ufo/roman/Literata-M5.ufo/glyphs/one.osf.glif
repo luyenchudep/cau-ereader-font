@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.osf" format="2">
+  <advance height="1485" width="376"/>
+  <outline>
+    <contour>
+      <point x="43" y="0" type="line"/>
+      <point x="352" y="0" type="line"/>
+      <point x="352" y="12" type="line"/>
+      <point x="258" y="17" type="line" smooth="yes"/>
+      <point x="223" y="19"/>
+      <point x="220" y="37"/>
+      <point x="220" y="70" type="curve"/>
+      <point x="220" y="563" type="line"/>
+      <point x="213" y="571" type="line"/>
+      <point x="42" y="537" type="line"/>
+      <point x="43" y="526" type="line"/>
+      <point x="125" y="522" type="line" smooth="yes"/>
+      <point x="168" y="520"/>
+      <point x="173" y="506"/>
+      <point x="173" y="452" type="curve" smooth="yes"/>
+      <point x="173" y="73" type="line"/>
+      <point x="173" y="39"/>
+      <point x="166" y="19"/>
+      <point x="135" y="17" type="curve" smooth="yes"/>
+      <point x="43" y="12" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

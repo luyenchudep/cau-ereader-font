@@ -1,0 +1,7 @@
+# This is the list of contributors to the Cau font project and upstream Literata.
+
+# Cau Project
+The Cau Project Authors
+
+# Upstream Literata 3.103
+TypeTogether / The Literata Project Authors (https://github.com/googlefonts/literata)

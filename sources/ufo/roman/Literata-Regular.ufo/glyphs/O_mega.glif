@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omega" format="2">
+  <advance height="1485" width="835"/>
+  <unicode hex="03A9"/>
+  <guideline x="89" y="418" angle="90"/>
+  <anchor x="417" y="-45" name="bottom"/>
+  <anchor x="835" y="217" name="side"/>
+  <anchor x="69" y="700" name="topleft"/>
+  <outline>
+    <contour>
+      <point x="85" y="0" type="line"/>
+      <point x="376" y="0" type="line"/>
+      <point x="376" y="162" type="line"/>
+      <point x="252" y="204"/>
+      <point x="195" y="284"/>
+      <point x="195" y="417" type="curve" smooth="yes"/>
+      <point x="195" y="565"/>
+      <point x="276" y="650"/>
+      <point x="418" y="650" type="curve" smooth="yes"/>
+      <point x="547" y="650"/>
+      <point x="640" y="556"/>
+      <point x="640" y="424" type="curve" smooth="yes"/>
+      <point x="640" y="283"/>
+      <point x="586" y="205"/>
+      <point x="458" y="161" type="curve"/>
+      <point x="458" y="0" type="line"/>
+      <point x="750" y="0" type="line"/>
+      <point x="775" y="214" type="line"/>
+      <point x="720" y="214" type="line"/>
+      <point x="685" y="104"/>
+      <point x="674" y="64"/>
+      <point x="578" y="64" type="curve" smooth="yes"/>
+      <point x="517" y="64" type="line"/>
+      <point x="517" y="121" type="line"/>
+      <point x="651" y="164"/>
+      <point x="745" y="288"/>
+      <point x="745" y="421" type="curve" smooth="yes"/>
+      <point x="745" y="597"/>
+      <point x="617" y="714"/>
+      <point x="424" y="714" type="curve" smooth="yes"/>
+      <point x="229" y="714"/>
+      <point x="89" y="587"/>
+      <point x="89" y="410" type="curve" smooth="yes"/>
+      <point x="89" y="277"/>
+      <point x="182" y="159"/>
+      <point x="317" y="122" type="curve"/>
+      <point x="317" y="64" type="line"/>
+      <point x="249" y="64" type="line" smooth="yes"/>
+      <point x="153" y="64"/>
+      <point x="144" y="123"/>
+      <point x="115" y="214" type="curve"/>
+      <point x="60" y="214" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

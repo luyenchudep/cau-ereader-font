@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macron" format="2">
+  <advance height="1485" width="501"/>
+  <unicode hex="00AF"/>
+  <anchor x="269" y="550" name="_top"/>
+  <outline>
+    <contour>
+      <point x="135" y="708" type="line"/>
+      <point x="131" y="635" type="line"/>
+      <point x="414" y="635" type="line"/>
+      <point x="418" y="708" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

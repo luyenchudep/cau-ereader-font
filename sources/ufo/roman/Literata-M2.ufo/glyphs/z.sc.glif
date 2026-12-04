@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="z.sc" format="2">
+  <advance height="1485" width="515"/>
+  <anchor x="256" y="-30" name="bottom"/>
+  <anchor x="264" y="583" name="top"/>
+  <outline>
+    <contour>
+      <point x="34" y="0" type="line"/>
+      <point x="462" y="0" type="line"/>
+      <point x="478" y="165" type="line"/>
+      <point x="457" y="165" type="line"/>
+      <point x="422" y="32"/>
+      <point x="390" y="19"/>
+      <point x="330" y="19" type="curve" smooth="yes"/>
+      <point x="139" y="19" type="line"/>
+      <point x="477" y="542" type="line"/>
+      <point x="477" y="562" type="line"/>
+      <point x="69" y="562" type="line"/>
+      <point x="59" y="379" type="line"/>
+      <point x="79" y="381" type="line"/>
+      <point x="123" y="525"/>
+      <point x="140" y="543"/>
+      <point x="184" y="543" type="curve" smooth="yes"/>
+      <point x="377" y="543" type="line"/>
+      <point x="34" y="19" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>RMXScaler</key>
+      <dict>
+        <key>height</key>
+        <integer>77</integer>
+        <key>weight</key>
+        <integer>-18</integer>
+        <key>width</key>
+        <integer>82</integer>
+      </dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

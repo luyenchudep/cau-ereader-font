@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="naira.osf.BRACKET.varAlt01" format="2">
+  <advance width="645"/>
+  <outline>
+    <contour>
+      <point x="52" y="0" type="line"/>
+      <point x="229" y="0" type="line"/>
+      <point x="229" y="11" type="line"/>
+      <point x="178" y="15" type="line" smooth="yes"/>
+      <point x="152" y="17"/>
+      <point x="149" y="28"/>
+      <point x="149" y="55" type="curve" smooth="yes"/>
+      <point x="149" y="531" type="line"/>
+      <point x="150" y="531" type="line"/>
+      <point x="500" y="0" type="line"/>
+      <point x="523" y="0" type="line"/>
+      <point x="523" y="217" type="line"/>
+      <point x="611" y="217" type="line"/>
+      <point x="611" y="232" type="line"/>
+      <point x="523" y="232" type="line"/>
+      <point x="523" y="351" type="line"/>
+      <point x="611" y="351" type="line"/>
+      <point x="611" y="366" type="line"/>
+      <point x="523" y="366" type="line"/>
+      <point x="523" y="502" type="line" smooth="yes"/>
+      <point x="523" y="529"/>
+      <point x="526" y="540"/>
+      <point x="552" y="542" type="curve" smooth="yes"/>
+      <point x="603" y="546" type="line"/>
+      <point x="603" y="557" type="line"/>
+      <point x="426" y="557" type="line"/>
+      <point x="426" y="546" type="line"/>
+      <point x="477" y="542" type="line" smooth="yes"/>
+      <point x="503" y="540"/>
+      <point x="506" y="529"/>
+      <point x="506" y="502" type="curve" smooth="yes"/>
+      <point x="506" y="73" type="line"/>
+      <point x="505" y="73" type="line"/>
+      <point x="188" y="557" type="line"/>
+      <point x="53" y="557" type="line"/>
+      <point x="53" y="546" type="line"/>
+      <point x="104" y="542" type="line" smooth="yes"/>
+      <point x="130" y="540"/>
+      <point x="132" y="529"/>
+      <point x="132" y="502" type="curve" smooth="yes"/>
+      <point x="132" y="366" type="line"/>
+      <point x="44" y="366" type="line"/>
+      <point x="42" y="351" type="line"/>
+      <point x="132" y="351" type="line"/>
+      <point x="132" y="232" type="line"/>
+      <point x="44" y="232" type="line"/>
+      <point x="42" y="217" type="line"/>
+      <point x="132" y="217" type="line"/>
+      <point x="132" y="55" type="line" smooth="yes"/>
+      <point x="132" y="28"/>
+      <point x="129" y="17"/>
+      <point x="103" y="15" type="curve" smooth="yes"/>
+      <point x="52" y="11" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs._originalLayerName</key>
+      <string>22</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/19 12:29:14</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

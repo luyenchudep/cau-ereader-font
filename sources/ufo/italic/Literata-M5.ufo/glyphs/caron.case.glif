@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caron.case" format="2">
+  <advance height="1485" width="500"/>
+  <anchor x="275" y="730" name="_top"/>
+  <outline>
+    <contour>
+      <point x="143" y="914" type="line"/>
+      <point x="255" y="791" type="line"/>
+      <point x="261" y="788"/>
+      <point x="268" y="786"/>
+      <point x="277" y="786" type="curve" smooth="yes"/>
+      <point x="289" y="786"/>
+      <point x="301" y="794"/>
+      <point x="316" y="809" type="curve" smooth="yes"/>
+      <point x="420" y="913" type="line"/>
+      <point x="412" y="923" type="line"/>
+      <point x="277" y="838" type="line"/>
+      <point x="150" y="923" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

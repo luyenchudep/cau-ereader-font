@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotaccent.case" format="2">
+  <advance height="1485" width="500"/>
+  <anchor x="275" y="730" name="_top"/>
+  <outline>
+    <contour>
+      <point x="237" y="826" type="curve" smooth="yes"/>
+      <point x="237" y="799"/>
+      <point x="254" y="780"/>
+      <point x="278" y="780" type="curve" smooth="yes"/>
+      <point x="306" y="780"/>
+      <point x="321" y="804"/>
+      <point x="321" y="830" type="curve" smooth="yes"/>
+      <point x="321" y="859"/>
+      <point x="307" y="877"/>
+      <point x="279" y="877" type="curve" smooth="yes"/>
+      <point x="254" y="877"/>
+      <point x="237" y="855"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

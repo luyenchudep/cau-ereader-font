@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parenrightsuperior" format="2">
+  <advance height="1485" width="257"/>
+  <unicode hex="207E"/>
+  <outline>
+    <contour>
+      <point x="72" y="276" type="line"/>
+      <point x="132" y="327"/>
+      <point x="207" y="441"/>
+      <point x="207" y="583" type="curve" smooth="yes"/>
+      <point x="207" y="726"/>
+      <point x="127" y="839"/>
+      <point x="67" y="890" type="curve"/>
+      <point x="30" y="869" type="line"/>
+      <point x="83" y="795"/>
+      <point x="127" y="692"/>
+      <point x="127" y="576" type="curve" smooth="yes"/>
+      <point x="127" y="470"/>
+      <point x="92" y="380"/>
+      <point x="36" y="297" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

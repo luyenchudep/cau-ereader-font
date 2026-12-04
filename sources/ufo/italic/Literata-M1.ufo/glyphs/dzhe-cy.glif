@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dzhe-cy" format="2">
+  <advance height="1485" width="600"/>
+  <unicode hex="045F"/>
+  <anchor x="339" y="-30" name="bottom"/>
+  <anchor x="326" y="550" name="top"/>
+  <outline>
+    <contour>
+      <point x="407" y="-22" type="curve"/>
+      <point x="336" y="-8" type="line"/>
+      <point x="318" y="-92"/>
+      <point x="302" y="-130"/>
+      <point x="252" y="-215" type="curve"/>
+      <point x="285" y="-245" type="line"/>
+      <point x="347" y="-193"/>
+      <point x="404" y="-89"/>
+    </contour>
+    <component base="u" xOffset="8"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

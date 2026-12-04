@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="V" format="2">
+  <advance height="1485" width="739"/>
+  <unicode hex="0056"/>
+  <anchor x="413" y="730" name="top"/>
+  <outline>
+    <contour>
+      <point x="385" y="86" type="line"/>
+      <point x="212" y="642" type="line"/>
+      <point x="307" y="654" type="line"/>
+      <point x="314" y="700" type="line"/>
+      <point x="36" y="700" type="line"/>
+      <point x="29" y="654" type="line"/>
+      <point x="112" y="642" type="line"/>
+      <point x="321" y="-11" type="line"/>
+      <point x="425" y="2" type="line"/>
+      <point x="677" y="641" type="line"/>
+      <point x="762" y="653" type="line"/>
+      <point x="769" y="700" type="line"/>
+      <point x="517" y="700" type="line"/>
+      <point x="511" y="657" type="line"/>
+      <point x="609" y="642" type="line"/>
+      <point x="393" y="86" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

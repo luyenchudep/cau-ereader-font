@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="W" format="2">
+  <advance height="1485" width="1184"/>
+  <unicode hex="0057"/>
+  <anchor x="680" y="730" name="top"/>
+  <outline>
+    <contour>
+      <point x="921" y="64" type="line"/>
+      <point x="777" y="747" type="line"/>
+      <point x="555" y="713" type="line"/>
+      <point x="630" y="404" type="line"/>
+      <point x="504" y="64" type="line"/>
+      <point x="503" y="64" type="line"/>
+      <point x="334" y="703" type="line"/>
+      <point x="430" y="712" type="line"/>
+      <point x="432" y="730" type="line"/>
+      <point x="23" y="730" type="line"/>
+      <point x="21" y="712" type="line"/>
+      <point x="104" y="702" type="line"/>
+      <point x="295" y="-14" type="line"/>
+      <point x="513" y="13" type="line"/>
+      <point x="641" y="358" type="line"/>
+      <point x="731" y="-14" type="line"/>
+      <point x="934" y="13" type="line"/>
+      <point x="1117" y="703" type="line"/>
+      <point x="1193" y="712" type="line"/>
+      <point x="1195" y="730" type="line"/>
+      <point x="992" y="730" type="line"/>
+      <point x="989" y="712" type="line"/>
+      <point x="1089" y="703" type="line"/>
+      <point x="922" y="64" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

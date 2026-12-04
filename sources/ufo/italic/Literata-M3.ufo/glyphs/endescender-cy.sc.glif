@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="endescender-cy.sc" format="2">
+  <advance height="1485" width="623"/>
+  <outline>
+    <contour>
+      <point x="47" y="0" type="line"/>
+      <point x="246" y="0" type="line"/>
+      <point x="250" y="30" type="line"/>
+      <point x="169" y="40" type="line"/>
+      <point x="178" y="266" type="line"/>
+      <point x="462" y="266" type="line"/>
+      <point x="453" y="40" type="line"/>
+      <point x="383" y="30" type="line"/>
+      <point x="379" y="0" type="line"/>
+      <point x="497" y="0" type="line" smooth="yes"/>
+      <point x="533" y="0"/>
+      <point x="549" y="-22"/>
+      <point x="546" y="-70" type="curve" smooth="yes"/>
+      <point x="543" y="-124" type="line"/>
+      <point x="575" y="-126" type="line"/>
+      <point x="600" y="36" type="line"/>
+      <point x="501" y="36" type="line"/>
+      <point x="521" y="512" type="line"/>
+      <point x="592" y="523" type="line"/>
+      <point x="595" y="553" type="line"/>
+      <point x="404" y="553" type="line"/>
+      <point x="400" y="523" type="line"/>
+      <point x="473" y="512" type="line"/>
+      <point x="463" y="303" type="line"/>
+      <point x="179" y="303" type="line"/>
+      <point x="188" y="512" type="line"/>
+      <point x="260" y="523" type="line"/>
+      <point x="263" y="553" type="line"/>
+      <point x="71" y="553" type="line"/>
+      <point x="67" y="523" type="line"/>
+      <point x="140" y="512" type="line"/>
+      <point x="121" y="40" type="line"/>
+      <point x="51" y="30" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>RMXScaler</key>
+      <dict>
+        <key>height</key>
+        <integer>79</integer>
+        <key>weight</key>
+        <integer>5</integer>
+        <key>width</key>
+        <integer>84</integer>
+      </dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

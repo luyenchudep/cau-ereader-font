@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ndotaccent" format="2">
+  <advance height="1485" width="625"/>
+  <unicode hex="1E45"/>
+  <anchor x="321" y="-30" name="bottom"/>
+  <anchor x="314" y="550" name="top"/>
+  <outline>
+    <component base="n"/>
+    <component base="dotaccent" xOffset="64"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0.75,0.75,0.75,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

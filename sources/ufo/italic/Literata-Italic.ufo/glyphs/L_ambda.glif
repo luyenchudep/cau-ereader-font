@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lambda" format="2">
+  <advance height="1485" width="671"/>
+  <unicode hex="039B"/>
+  <outline>
+    <contour>
+      <point x="12" y="0" type="line"/>
+      <point x="246" y="0" type="line"/>
+      <point x="252" y="46" type="line"/>
+      <point x="161" y="58" type="line"/>
+      <point x="346" y="619" type="line"/>
+      <point x="349" y="619" type="line"/>
+      <point x="487" y="58" type="line"/>
+      <point x="406" y="46" type="line"/>
+      <point x="400" y="0" type="line"/>
+      <point x="666" y="0" type="line"/>
+      <point x="672" y="46" type="line"/>
+      <point x="587" y="57" type="line"/>
+      <point x="415" y="706" type="line"/>
+      <point x="316" y="695" type="line"/>
+      <point x="97" y="58" type="line"/>
+      <point x="18" y="46" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

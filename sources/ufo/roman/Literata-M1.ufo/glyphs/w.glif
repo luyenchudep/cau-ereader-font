@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="w" format="2">
+  <advance height="1485" width="940"/>
+  <unicode hex="0077"/>
+  <anchor x="487" y="550" name="top"/>
+  <outline>
+    <contour>
+      <point x="234" y="0" type="line"/>
+      <point x="349" y="0" type="line"/>
+      <point x="471" y="417" type="line"/>
+      <point x="476" y="417" type="line"/>
+      <point x="599" y="0" type="line"/>
+      <point x="710" y="0" type="line"/>
+      <point x="844" y="410" type="line" smooth="yes"/>
+      <point x="858" y="453"/>
+      <point x="871" y="462"/>
+      <point x="894" y="464" type="curve" smooth="yes"/>
+      <point x="935" y="467" type="line"/>
+      <point x="935" y="519" type="line"/>
+      <point x="717" y="519" type="line"/>
+      <point x="711" y="468" type="line"/>
+      <point x="748" y="463" type="line" smooth="yes"/>
+      <point x="779" y="459"/>
+      <point x="784" y="444"/>
+      <point x="773" y="409" type="curve" smooth="yes"/>
+      <point x="674" y="88" type="line"/>
+      <point x="668" y="88" type="line"/>
+      <point x="539" y="519" type="line"/>
+      <point x="435" y="519" type="line"/>
+      <point x="304" y="86" type="line"/>
+      <point x="298" y="86" type="line"/>
+      <point x="197" y="416" type="line" smooth="yes"/>
+      <point x="186" y="452"/>
+      <point x="191" y="465"/>
+      <point x="221" y="466" type="curve" smooth="yes"/>
+      <point x="269" y="468" type="line"/>
+      <point x="269" y="519" type="line"/>
+      <point x="21" y="519" type="line"/>
+      <point x="10" y="465" type="line"/>
+      <point x="49" y="462" type="line" smooth="yes"/>
+      <point x="80" y="460"/>
+      <point x="85" y="446"/>
+      <point x="97" y="411" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

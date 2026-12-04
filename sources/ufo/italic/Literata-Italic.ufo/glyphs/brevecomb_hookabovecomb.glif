@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecomb_hookabovecomb" format="2">
+  <anchor x="0" y="550" name="_top"/>
+  <outline>
+    <component base="breve" xOffset="-269" yOffset="-27"/>
+    <component base="hook.case.stack" xOffset="-258" yOffset="-43"/>
+  </outline>
+</glyph>

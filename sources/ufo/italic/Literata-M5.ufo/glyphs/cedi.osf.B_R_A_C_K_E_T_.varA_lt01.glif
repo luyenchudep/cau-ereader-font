@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cedi.osf.BRACKET.varAlt01" format="2">
+  <advance width="483"/>
+  <outline>
+    <contour>
+      <point x="253" y="-105" type="line"/>
+      <point x="273" y="-105" type="line"/>
+      <point x="276" y="-14" type="line"/>
+      <point x="364" y="-17"/>
+      <point x="453" y="35"/>
+      <point x="453" y="88" type="curve" smooth="yes"/>
+      <point x="453" y="117"/>
+      <point x="439" y="136"/>
+      <point x="416" y="136" type="curve" smooth="yes"/>
+      <point x="397" y="136"/>
+      <point x="383" y="127"/>
+      <point x="369" y="115" type="curve"/>
+      <point x="381" y="89" type="line" smooth="yes"/>
+      <point x="410" y="26"/>
+      <point x="350" y="4"/>
+      <point x="281" y="4" type="curve" smooth="yes"/>
+      <point x="181" y="4"/>
+      <point x="99" y="72"/>
+      <point x="99" y="267" type="curve" smooth="yes"/>
+      <point x="99" y="466"/>
+      <point x="181" y="554"/>
+      <point x="293" y="554" type="curve" smooth="yes"/>
+      <point x="372" y="554"/>
+      <point x="421" y="518"/>
+      <point x="393" y="462" type="curve" smooth="yes"/>
+      <point x="380" y="436" type="line"/>
+      <point x="395" y="424"/>
+      <point x="413" y="418"/>
+      <point x="427" y="418" type="curve" smooth="yes"/>
+      <point x="447" y="418"/>
+      <point x="464" y="435"/>
+      <point x="464" y="464" type="curve" smooth="yes"/>
+      <point x="464" y="518"/>
+      <point x="385" y="570"/>
+      <point x="296" y="571" type="curve"/>
+      <point x="300" y="665" type="line"/>
+      <point x="280" y="665" type="line"/>
+      <point x="276" y="571" type="line"/>
+      <point x="133" y="562"/>
+      <point x="49" y="444"/>
+      <point x="49" y="262" type="curve" smooth="yes"/>
+      <point x="49" y="96"/>
+      <point x="123" y="-3"/>
+      <point x="256" y="-13" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs._originalLayerName</key>
+      <string>6. Jan 22, 17:17</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>c.smcp</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>euro</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

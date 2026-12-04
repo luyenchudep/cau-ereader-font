@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="liraTurkish.osf" format="2">
+  <advance height="1485" width="715"/>
+  <outline>
+    <contour>
+      <point x="61" y="0" type="line"/>
+      <point x="413" y="0" type="line" smooth="yes"/>
+      <point x="579" y="0"/>
+      <point x="685" y="100"/>
+      <point x="685" y="229" type="curve" smooth="yes"/>
+      <point x="685" y="292"/>
+      <point x="645" y="341"/>
+      <point x="576" y="341" type="curve" smooth="yes"/>
+      <point x="527" y="341"/>
+      <point x="484" y="314"/>
+      <point x="484" y="263" type="curve" smooth="yes"/>
+      <point x="484" y="234"/>
+      <point x="496" y="209"/>
+      <point x="535" y="174" type="curve"/>
+      <point x="515" y="145"/>
+      <point x="480" y="122"/>
+      <point x="406" y="122" type="curve" smooth="yes"/>
+      <point x="345" y="122" type="line"/>
+      <point x="345" y="240" type="line"/>
+      <point x="449" y="261" type="line"/>
+      <point x="460" y="358" type="line"/>
+      <point x="345" y="335" type="line"/>
+      <point x="345" y="389" type="line"/>
+      <point x="464" y="413" type="line"/>
+      <point x="475" y="510" type="line"/>
+      <point x="345" y="484" type="line"/>
+      <point x="345" y="567" type="line"/>
+      <point x="120" y="567" type="line"/>
+      <point x="120" y="439" type="line"/>
+      <point x="46" y="424" type="line"/>
+      <point x="35" y="327" type="line"/>
+      <point x="120" y="344" type="line"/>
+      <point x="120" y="290" type="line"/>
+      <point x="36" y="273" type="line"/>
+      <point x="25" y="176" type="line"/>
+      <point x="120" y="195" type="line"/>
+      <point x="120" y="155" type="line" smooth="yes"/>
+      <point x="120" y="115"/>
+      <point x="114" y="109"/>
+      <point x="90" y="104" type="curve" smooth="yes"/>
+      <point x="61" y="98" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

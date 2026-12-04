@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hungarumlautcomb" format="2">
+  <advance height="1485"/>
+  <unicode hex="030B"/>
+  <anchor x="0" y="550" name="_top"/>
+  <outline>
+    <contour>
+      <point x="82" y="577" type="line"/>
+      <point x="270" y="682" type="line" smooth="yes"/>
+      <point x="299" y="698"/>
+      <point x="311" y="728"/>
+      <point x="311" y="753" type="curve" smooth="yes"/>
+      <point x="311" y="778"/>
+      <point x="293" y="824"/>
+      <point x="246" y="824" type="curve" smooth="yes"/>
+      <point x="224" y="824"/>
+      <point x="203" y="812"/>
+      <point x="187" y="785" type="curve" smooth="yes"/>
+      <point x="72" y="587" type="line"/>
+    </contour>
+    <contour>
+      <point x="-132" y="577" type="line"/>
+      <point x="49" y="688" type="line" smooth="yes"/>
+      <point x="79" y="706"/>
+      <point x="87" y="732"/>
+      <point x="87" y="754" type="curve" smooth="yes"/>
+      <point x="87" y="777"/>
+      <point x="73" y="824"/>
+      <point x="26" y="824" type="curve" smooth="yes"/>
+      <point x="2" y="824"/>
+      <point x="-20" y="811"/>
+      <point x="-34" y="785" type="curve" smooth="yes"/>
+      <point x="-142" y="587" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

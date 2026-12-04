@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ze-cy.sc" format="2">
+  <advance height="1485" width="527"/>
+  <guideline x="792" y="55" angle="0"/>
+  <guideline x="798" y="521" angle="0"/>
+  <outline>
+    <contour>
+      <point x="254" y="-11" type="curve" smooth="yes"/>
+      <point x="398" y="-11"/>
+      <point x="487" y="67"/>
+      <point x="487" y="164" type="curve" smooth="yes"/>
+      <point x="487" y="248"/>
+      <point x="410" y="293"/>
+      <point x="310" y="301" type="curve"/>
+      <point x="310" y="305" type="line"/>
+      <point x="388" y="318"/>
+      <point x="466" y="365"/>
+      <point x="466" y="450" type="curve" smooth="yes"/>
+      <point x="466" y="544"/>
+      <point x="378" y="581"/>
+      <point x="283" y="581" type="curve" smooth="yes"/>
+      <point x="211" y="581"/>
+      <point x="152" y="555"/>
+      <point x="128" y="531" type="curve"/>
+      <point x="114" y="577" type="line"/>
+      <point x="60" y="577" type="line"/>
+      <point x="77" y="399" type="line"/>
+      <point x="119" y="399" type="line"/>
+      <point x="122" y="475"/>
+      <point x="176" y="521"/>
+      <point x="259" y="521" type="curve" smooth="yes"/>
+      <point x="320" y="521"/>
+      <point x="366" y="498"/>
+      <point x="366" y="433" type="curve" smooth="yes"/>
+      <point x="366" y="359"/>
+      <point x="285" y="325"/>
+      <point x="206" y="325" type="curve" smooth="yes"/>
+      <point x="141" y="325" type="line"/>
+      <point x="141" y="263" type="line"/>
+      <point x="226" y="263" type="line" smooth="yes"/>
+      <point x="307" y="263"/>
+      <point x="386" y="243"/>
+      <point x="386" y="164" type="curve" smooth="yes"/>
+      <point x="386" y="95"/>
+      <point x="333" y="55"/>
+      <point x="248" y="55" type="curve" smooth="yes"/>
+      <point x="179" y="55"/>
+      <point x="110" y="74"/>
+      <point x="88" y="159" type="curve"/>
+      <point x="30" y="141" type="line"/>
+      <point x="56" y="24"/>
+      <point x="154" y="-11"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>RMXScaler</key>
+      <dict>
+        <key>height</key>
+        <real>81.5</real>
+        <key>weight</key>
+        <integer>-23</integer>
+        <key>width</key>
+        <integer>89</integer>
+      </dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

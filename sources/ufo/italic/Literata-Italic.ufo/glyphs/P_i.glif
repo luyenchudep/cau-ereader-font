@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Pi" format="2">
+  <advance height="1485" width="750"/>
+  <unicode hex="03A0"/>
+  <outline>
+    <contour>
+      <point x="52" y="0" type="line"/>
+      <point x="317" y="0" type="line"/>
+      <point x="323" y="46" type="line"/>
+      <point x="228" y="59" type="line"/>
+      <point x="250" y="637" type="line"/>
+      <point x="555" y="637" type="line"/>
+      <point x="531" y="59" type="line"/>
+      <point x="449" y="46" type="line"/>
+      <point x="443" y="0" type="line"/>
+      <point x="708" y="0" type="line"/>
+      <point x="714" y="46" type="line"/>
+      <point x="619" y="59" type="line"/>
+      <point x="641" y="637" type="line"/>
+      <point x="726" y="654" type="line"/>
+      <point x="732" y="700" type="line"/>
+      <point x="83" y="700" type="line"/>
+      <point x="77" y="654" type="line"/>
+      <point x="163" y="637" type="line"/>
+      <point x="140" y="59" type="line"/>
+      <point x="58" y="46" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

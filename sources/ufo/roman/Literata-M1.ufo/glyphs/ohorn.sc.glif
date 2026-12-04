@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ohorn.sc" format="2">
+  <advance height="1485" width="797"/>
+  <anchor x="353" y="-30" name="bottom"/>
+  <anchor x="352" y="583" name="top"/>
+  <outline>
+    <contour>
+      <point x="349" y="-14" type="curve" smooth="yes"/>
+      <point x="536" y="-14"/>
+      <point x="640" y="121"/>
+      <point x="640" y="302" type="curve" smooth="yes"/>
+      <point x="640" y="318"/>
+      <point x="639" y="333"/>
+      <point x="638" y="347" type="curve"/>
+      <point x="733" y="386"/>
+      <point x="779" y="486"/>
+      <point x="779" y="552" type="curve" smooth="yes"/>
+      <point x="779" y="601"/>
+      <point x="762" y="643"/>
+      <point x="706" y="643" type="curve" smooth="yes"/>
+      <point x="667" y="643"/>
+      <point x="638" y="617"/>
+      <point x="638" y="574" type="curve" smooth="yes"/>
+      <point x="638" y="540"/>
+      <point x="655" y="520"/>
+      <point x="701" y="520" type="curve" smooth="yes"/>
+      <point x="708" y="520" type="line"/>
+      <point x="704" y="476"/>
+      <point x="682" y="437"/>
+      <point x="625" y="408" type="curve"/>
+      <point x="590" y="521"/>
+      <point x="495" y="583"/>
+      <point x="359" y="583" type="curve" smooth="yes"/>
+      <point x="178" y="583"/>
+      <point x="62" y="467"/>
+      <point x="62" y="273" type="curve" smooth="yes"/>
+      <point x="62" y="101"/>
+      <point x="164" y="-14"/>
+    </contour>
+    <contour>
+      <point x="356" y="51" type="curve" smooth="yes"/>
+      <point x="229" y="51"/>
+      <point x="164" y="138"/>
+      <point x="164" y="281" type="curve" smooth="yes"/>
+      <point x="164" y="443"/>
+      <point x="228" y="519"/>
+      <point x="349" y="519" type="curve" smooth="yes"/>
+      <point x="474" y="519"/>
+      <point x="538" y="436"/>
+      <point x="538" y="296" type="curve" smooth="yes"/>
+      <point x="538" y="136"/>
+      <point x="474" y="51"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

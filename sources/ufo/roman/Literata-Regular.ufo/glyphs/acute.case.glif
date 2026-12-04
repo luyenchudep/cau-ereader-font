@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acute.case" format="2">
+  <advance height="1485" width="500"/>
+  <anchor x="250" y="730" name="_top"/>
+  <outline>
+    <contour>
+      <point x="175" y="752" type="line"/>
+      <point x="326" y="818" type="line" smooth="yes"/>
+      <point x="352" y="829"/>
+      <point x="368" y="846"/>
+      <point x="368" y="874" type="curve" smooth="yes"/>
+      <point x="368" y="896"/>
+      <point x="350" y="922"/>
+      <point x="325" y="922" type="curve" smooth="yes"/>
+      <point x="313" y="922"/>
+      <point x="303" y="914"/>
+      <point x="286" y="899" type="curve" smooth="yes"/>
+      <point x="155" y="780" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

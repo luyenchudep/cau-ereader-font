@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresistonos" format="2">
+  <advance height="1485" width="665"/>
+  <unicode hex="0385"/>
+  <anchor x="318" y="550" name="_top"/>
+  <outline>
+    <contour>
+      <point x="310" y="586" type="line"/>
+      <point x="462" y="758" type="line"/>
+      <point x="462" y="769" type="line"/>
+      <point x="451" y="805"/>
+      <point x="420" y="828"/>
+      <point x="387" y="828" type="curve" smooth="yes"/>
+      <point x="348" y="828"/>
+      <point x="320" y="812"/>
+      <point x="311" y="753" type="curve" smooth="yes"/>
+      <point x="288" y="595" type="line"/>
+    </contour>
+    <contour>
+      <point x="144" y="602" type="curve" smooth="yes"/>
+      <point x="204" y="602"/>
+      <point x="248" y="637"/>
+      <point x="248" y="695" type="curve" smooth="yes"/>
+      <point x="248" y="751"/>
+      <point x="212" y="783"/>
+      <point x="149" y="783" type="curve" smooth="yes"/>
+      <point x="91" y="783"/>
+      <point x="46" y="747"/>
+      <point x="46" y="690" type="curve" smooth="yes"/>
+      <point x="46" y="634"/>
+      <point x="83" y="602"/>
+    </contour>
+    <contour>
+      <point x="572" y="603" type="curve" smooth="yes"/>
+      <point x="631" y="603"/>
+      <point x="675" y="638"/>
+      <point x="675" y="696" type="curve" smooth="yes"/>
+      <point x="675" y="752"/>
+      <point x="639" y="784"/>
+      <point x="577" y="784" type="curve" smooth="yes"/>
+      <point x="519" y="784"/>
+      <point x="473" y="748"/>
+      <point x="473" y="691" type="curve" smooth="yes"/>
+      <point x="473" y="635"/>
+      <point x="510" y="603"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="exclam" format="2">
+  <advance height="1485" width="337"/>
+  <unicode hex="0021"/>
+  <outline>
+    <contour>
+      <point x="146" y="533" type="curve" smooth="yes"/>
+      <point x="146" y="194" type="line"/>
+      <point x="194" y="194" type="line"/>
+      <point x="211" y="486"/>
+      <point x="239" y="605"/>
+      <point x="268" y="691" type="curve"/>
+      <point x="256" y="703"/>
+      <point x="234" y="715"/>
+      <point x="209" y="715" type="curve" smooth="yes"/>
+      <point x="173" y="715"/>
+      <point x="147" y="695"/>
+      <point x="147" y="651" type="curve" smooth="yes"/>
+      <point x="147" y="615"/>
+      <point x="146" y="571"/>
+    </contour>
+    <contour>
+      <point x="97" y="50" type="curve" smooth="yes"/>
+      <point x="97" y="9"/>
+      <point x="124" y="-14"/>
+      <point x="165" y="-14" type="curve" smooth="yes"/>
+      <point x="206" y="-14"/>
+      <point x="238" y="10"/>
+      <point x="238" y="51" type="curve" smooth="yes"/>
+      <point x="238" y="92"/>
+      <point x="211" y="119"/>
+      <point x="170" y="119" type="curve" smooth="yes"/>
+      <point x="129" y="119"/>
+      <point x="97" y="92"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

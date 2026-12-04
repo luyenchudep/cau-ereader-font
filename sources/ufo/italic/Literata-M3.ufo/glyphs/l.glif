@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="l" format="2">
+  <advance height="1485" width="267"/>
+  <unicode hex="006C"/>
+  <anchor x="145" y="-30" name="bottom"/>
+  <anchor x="106" y="780" name="top"/>
+  <outline>
+    <contour>
+      <point x="117" y="721" type="line"/>
+      <point x="92" y="79" type="line" smooth="yes"/>
+      <point x="90" y="19"/>
+      <point x="103" y="-14"/>
+      <point x="150" y="-14" type="curve" smooth="yes"/>
+      <point x="188" y="-14"/>
+      <point x="225" y="7"/>
+      <point x="249" y="28" type="curve"/>
+      <point x="231" y="56" type="line"/>
+      <point x="206" y="39"/>
+      <point x="187" y="30"/>
+      <point x="166" y="30" type="curve" smooth="yes"/>
+      <point x="147" y="30"/>
+      <point x="138" y="38"/>
+      <point x="139" y="68" type="curve" smooth="yes"/>
+      <point x="168" y="756" type="line"/>
+      <point x="152" y="767" type="line"/>
+      <point x="35" y="767" type="line"/>
+      <point x="32" y="734" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

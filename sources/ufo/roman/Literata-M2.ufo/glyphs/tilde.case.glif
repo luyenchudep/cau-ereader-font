@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tilde.case" format="2">
+  <advance height="1485" width="500"/>
+  <anchor x="250" y="730" name="_top"/>
+  <outline>
+    <contour>
+      <point x="322" y="788" type="curve" smooth="yes"/>
+      <point x="362" y="788"/>
+      <point x="382" y="808"/>
+      <point x="397" y="891" type="curve"/>
+      <point x="386" y="894" type="line"/>
+      <point x="373" y="864"/>
+      <point x="362" y="858"/>
+      <point x="344" y="858" type="curve" smooth="yes"/>
+      <point x="327" y="858"/>
+      <point x="317" y="863"/>
+      <point x="265" y="885" type="curve" smooth="yes"/>
+      <point x="225" y="902"/>
+      <point x="206" y="910"/>
+      <point x="180" y="910" type="curve" smooth="yes"/>
+      <point x="137" y="910"/>
+      <point x="118" y="887"/>
+      <point x="104" y="807" type="curve"/>
+      <point x="115" y="804" type="line"/>
+      <point x="128" y="834"/>
+      <point x="139" y="839"/>
+      <point x="158" y="839" type="curve" smooth="yes"/>
+      <point x="170" y="839"/>
+      <point x="176" y="837"/>
+      <point x="234" y="813" type="curve" smooth="yes"/>
+      <point x="273" y="797"/>
+      <point x="295" y="788"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

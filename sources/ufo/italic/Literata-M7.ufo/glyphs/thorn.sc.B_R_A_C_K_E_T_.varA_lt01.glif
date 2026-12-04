@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="thorn.sc.BRACKET.varAlt01" format="2">
+  <advance width="734"/>
+  <outline>
+    <contour>
+      <point x="23" y="0" type="line"/>
+      <point x="433" y="0" type="line"/>
+      <point x="436" y="89" type="line"/>
+      <point x="334" y="101" type="line"/>
+      <point x="338" y="161" type="line"/>
+      <point x="438" y="161" type="line" smooth="yes"/>
+      <point x="611" y="161"/>
+      <point x="708" y="231"/>
+      <point x="708" y="338" type="curve" smooth="yes"/>
+      <point x="708" y="437"/>
+      <point x="617" y="486"/>
+      <point x="466" y="486" type="curve" smooth="yes"/>
+      <point x="355" y="486" type="line"/>
+      <point x="358" y="567" type="line"/>
+      <point x="56" y="567" type="line"/>
+      <point x="51" y="481" type="line"/>
+      <point x="130" y="467" type="line"/>
+      <point x="110" y="100" type="line"/>
+      <point x="28" y="87" type="line"/>
+    </contour>
+    <contour>
+      <point x="343" y="258" type="line"/>
+      <point x="350" y="390" type="line"/>
+      <point x="374" y="390" type="line" smooth="yes"/>
+      <point x="427" y="390"/>
+      <point x="477" y="383"/>
+      <point x="477" y="325" type="curve" smooth="yes"/>
+      <point x="477" y="276"/>
+      <point x="446" y="256"/>
+      <point x="386" y="257" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs._originalLayerName</key>
+      <string>6. Jan 22, 17:17</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>=h.smcp</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

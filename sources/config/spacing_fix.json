@@ -1,0 +1,67 @@
+{
+  "horn_rsb_add": {
+    "roman": {
+      "lc": 18,
+      "cap": 18,
+      "sc": 18
+    },
+    "italic": {
+      "lc": 20,
+      "cap": 20,
+      "sc": 20
+    }
+  },
+  "horn_min_gap": {
+    "roman": {
+      "lc": 46,
+      "cap": 41
+    },
+    "italic": {
+      "lc": 41,
+      "cap": 41
+    }
+  },
+  "horn_soft_neg_kern": {
+    "roman": {
+      "public.kern2.o": -10,
+      "public.kern2.a": -10
+    },
+    "italic": {
+      "public.kern2.o": -8
+    }
+  },
+  "horn_italic_skip_pos_kern_right": [
+    "public.kern2.f",
+    "public.kern2.j",
+    "f",
+    "j"
+  ],
+  "confusables": {
+    "max_delta": 25,
+    "roman": {
+      "rn_rm_delta": 17,
+      "ru_delta": 24,
+      "c_asc_delta": 15,
+      "cb_delta": 25,
+      "vv_delta": 20,
+      "wv_delta": 20
+    },
+    "italic": {
+      "rn_rm_delta": 16,
+      "ru_delta": 8,
+      "c_asc_delta": 20,
+      "cb_delta": 18,
+      "vv_delta": 0,
+      "wv_delta": 0
+    }
+  },
+  "stack_marks": {
+    "y_scale": {
+      "hook.case": 0.80,
+      "tilde.case": 0.80,
+      "hookabovecomb": 0.80,
+      "tildecomb": 0.80
+    },
+    "use_hook_stack_in_cap_side_by_side": true
+  }
+}

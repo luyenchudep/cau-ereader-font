@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="G" format="2">
+  <advance height="1485" width="642"/>
+  <unicode hex="0047"/>
+  <anchor x="357" y="-30" name="bottom"/>
+  <anchor x="379" y="730" name="top"/>
+  <outline>
+    <contour>
+      <point x="600" y="332" type="line"/>
+      <point x="431" y="332" type="line"/>
+      <point x="425" y="286" type="line"/>
+      <point x="510" y="266" type="line"/>
+      <point x="503" y="88" type="line"/>
+      <point x="468" y="65"/>
+      <point x="415" y="51"/>
+      <point x="363" y="51" type="curve" smooth="yes"/>
+      <point x="235" y="51"/>
+      <point x="153" y="161"/>
+      <point x="153" y="333" type="curve" smooth="yes"/>
+      <point x="153" y="535"/>
+      <point x="240" y="652"/>
+      <point x="391" y="652" type="curve" smooth="yes"/>
+      <point x="480" y="652"/>
+      <point x="531" y="617"/>
+      <point x="508" y="571" type="curve" smooth="yes"/>
+      <point x="491" y="537" type="line"/>
+      <point x="510" y="518"/>
+      <point x="536" y="507"/>
+      <point x="563" y="507" type="curve" smooth="yes"/>
+      <point x="595" y="507"/>
+      <point x="618" y="531"/>
+      <point x="618" y="566" type="curve" smooth="yes"/>
+      <point x="618" y="650"/>
+      <point x="520" y="715"/>
+      <point x="392" y="715" type="curve" smooth="yes"/>
+      <point x="189" y="715"/>
+      <point x="59" y="562"/>
+      <point x="59" y="325" type="curve" smooth="yes"/>
+      <point x="59" y="118"/>
+      <point x="176" y="-14"/>
+      <point x="359" y="-14" type="curve" smooth="yes"/>
+      <point x="436" y="-14"/>
+      <point x="530" y="16"/>
+      <point x="588" y="59" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gcircumflex" format="2">
+  <advance height="1485" width="522"/>
+  <unicode hex="011D"/>
+  <anchor x="259" y="550" name="top"/>
+  <outline>
+    <contour>
+      <point x="114" y="580" type="line"/>
+      <point x="241" y="680" type="line"/>
+      <point x="364" y="580" type="line"/>
+      <point x="391" y="606" type="line"/>
+      <point x="282" y="751" type="line" smooth="yes"/>
+      <point x="265" y="774"/>
+      <point x="255" y="779"/>
+      <point x="241" y="779" type="curve" smooth="yes"/>
+      <point x="227" y="779"/>
+      <point x="214" y="772"/>
+      <point x="202" y="757" type="curve" smooth="yes"/>
+      <point x="88" y="605" type="line"/>
+    </contour>
+    <component base="g"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>PC</string>
+      <key>public.markColor</key>
+      <string>0.97,1,0,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

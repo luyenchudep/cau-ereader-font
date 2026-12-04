@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="grave.case" format="2">
+  <advance height="1485" width="500"/>
+  <anchor x="274" y="730" name="_top"/>
+  <outline>
+    <contour>
+      <point x="393" y="793" type="line"/>
+      <point x="190" y="965" type="line"/>
+      <point x="147" y="958"/>
+      <point x="99" y="931"/>
+      <point x="99" y="879" type="curve" smooth="yes"/>
+      <point x="99" y="847"/>
+      <point x="109" y="821"/>
+      <point x="165" y="801" type="curve" smooth="yes"/>
+      <point x="355" y="733" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

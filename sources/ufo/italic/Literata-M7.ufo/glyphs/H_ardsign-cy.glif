@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hardsign-cy" format="2">
+  <advance height="1485" width="828"/>
+  <unicode hex="042A"/>
+  <anchor x="329" y="730" name="top"/>
+  <outline>
+    <contour>
+      <point x="262" y="606" type="line"/>
+      <point x="238" y="107" type="line"/>
+      <point x="145" y="93" type="line"/>
+      <point x="138" y="0" type="line"/>
+      <point x="505" y="0" type="line" smooth="yes"/>
+      <point x="724" y="0"/>
+      <point x="854" y="86"/>
+      <point x="854" y="243" type="curve" smooth="yes"/>
+      <point x="854" y="359"/>
+      <point x="761" y="429"/>
+      <point x="615" y="429" type="curve" smooth="yes"/>
+      <point x="565" y="429"/>
+      <point x="542" y="426"/>
+      <point x="505" y="419" type="curve"/>
+      <point x="503" y="328" type="line"/>
+      <point x="513" y="329"/>
+      <point x="523" y="329"/>
+      <point x="542" y="329" type="curve" smooth="yes"/>
+      <point x="599" y="329"/>
+      <point x="632" y="296"/>
+      <point x="632" y="232" type="curve" smooth="yes"/>
+      <point x="632" y="141"/>
+      <point x="566" y="106"/>
+      <point x="484" y="106" type="curve" smooth="yes"/>
+      <point x="467" y="106" type="line"/>
+      <point x="491" y="598" type="line"/>
+      <point x="568" y="612" type="line"/>
+      <point x="572" y="700" type="line"/>
+      <point x="28" y="700" type="line"/>
+      <point x="-5" y="469" type="line"/>
+      <point x="109" y="458" type="line"/>
+      <point x="133" y="537" type="line" smooth="yes"/>
+      <point x="149" y="590"/>
+      <point x="166" y="606"/>
+      <point x="221" y="606" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

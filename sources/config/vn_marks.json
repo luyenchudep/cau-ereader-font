@@ -1,0 +1,37 @@
+{
+  "side_by_side": {
+    "cap_y_frac": {
+      "acute": 0.39,
+      "grave": 0.395,
+      "hook": 0.28
+    },
+    "lc_y_frac": {
+      "acute": 0.42,
+      "grave": 0.44,
+      "hook": 0.255
+    },
+    "ink_gap": 28.0,
+    "bottom_edge_h_gap": 28.0,
+    "bottom_edge_band_frac": 0.20,
+    "center_shift_ratio": 0.50,
+    "max_shift_ratio": 0.40,
+    "max_right_overhang": 60.0
+  },
+  "stacked": {
+    "ink_gap": 26.5,
+    "cap_base_max_gap": 26.0,
+    "lc_base_max_gap": 39.0,
+    "breve_tip_band_frac": 0.16,
+    "breve_tip_align_weight": 0.65,
+    "breve_hook_stem_band_frac": 0.20,
+    "breve_hook_x_nudge": 8.0,
+    "max_right_overhang": 60.0
+  },
+  "stack_marks": {
+    "use_stack_in_ccmp": true,
+    "use_hook_stack_in_cap_side_by_side": true
+  },
+  "anchors": {
+    "top_clearance": 30.0
+  }
+}

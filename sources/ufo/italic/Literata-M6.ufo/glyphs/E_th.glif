@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eth" format="2">
+  <advance height="1485" width="838"/>
+  <unicode hex="00D0"/>
+  <anchor x="404" y="-30" name="bottom"/>
+  <anchor x="424" y="730" name="top"/>
+  <outline>
+    <contour>
+      <point x="412" y="730" type="curve" smooth="yes"/>
+      <point x="51" y="730" type="line"/>
+      <point x="47" y="712" type="line"/>
+      <point x="121" y="697" type="line"/>
+      <point x="108" y="383" type="line"/>
+      <point x="23" y="383" type="line"/>
+      <point x="21" y="359" type="line"/>
+      <point x="107" y="359" type="line"/>
+      <point x="93" y="27" type="line"/>
+      <point x="12" y="18" type="line"/>
+      <point x="10" y="0" type="line"/>
+      <point x="336" y="0" type="line" smooth="yes"/>
+      <point x="623" y="0"/>
+      <point x="803" y="137"/>
+      <point x="803" y="407" type="curve" smooth="yes"/>
+      <point x="803" y="627"/>
+      <point x="652" y="730"/>
+    </contour>
+    <contour>
+      <point x="330" y="23" type="curve" smooth="yes"/>
+      <point x="317" y="23" type="line"/>
+      <point x="331" y="359" type="line"/>
+      <point x="458" y="359" type="line"/>
+      <point x="460" y="383" type="line"/>
+      <point x="332" y="383" type="line"/>
+      <point x="345" y="708" type="line"/>
+      <point x="377" y="708" type="line" smooth="yes"/>
+      <point x="531" y="708"/>
+      <point x="567" y="621"/>
+      <point x="567" y="398" type="curve" smooth="yes"/>
+      <point x="567" y="143"/>
+      <point x="470" y="23"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="four" format="2">
+  <advance height="1485" width="601"/>
+  <unicode hex="0034"/>
+  <outline>
+    <contour>
+      <point x="456" y="242" type="line"/>
+      <point x="473" y="701" type="line"/>
+      <point x="461" y="710" type="line"/>
+      <point x="372" y="695" type="line"/>
+      <point x="29" y="224" type="line"/>
+      <point x="37" y="172" type="line"/>
+      <point x="365" y="172" type="line"/>
+      <point x="360" y="59" type="line"/>
+      <point x="214" y="46" type="line"/>
+      <point x="208" y="0" type="line"/>
+      <point x="539" y="0" type="line"/>
+      <point x="544" y="46" type="line"/>
+      <point x="449" y="59" type="line"/>
+      <point x="453" y="172" type="line"/>
+      <point x="568" y="172" type="line"/>
+      <point x="574" y="242" type="line"/>
+    </contour>
+    <contour>
+      <point x="368" y="242" type="line"/>
+      <point x="115" y="242" type="line"/>
+      <point x="385" y="610" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,7 @@
+.venv/
+build/
+__pycache__/
+*.pyc
+proof/tmp/
+.DS_Store
+Thumbs.db

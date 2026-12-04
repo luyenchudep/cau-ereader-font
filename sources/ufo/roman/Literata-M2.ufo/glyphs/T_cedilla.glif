@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tcedilla" format="2">
+  <advance height="1485" width="658"/>
+  <unicode hex="0162"/>
+  <anchor x="329" y="-30" name="bottom"/>
+  <anchor x="329" y="730" name="top"/>
+  <outline>
+    <contour>
+      <point x="326" y="-220" type="curve" smooth="yes"/>
+      <point x="396" y="-220"/>
+      <point x="433" y="-182"/>
+      <point x="433" y="-139" type="curve" smooth="yes"/>
+      <point x="433" y="-86"/>
+      <point x="392" y="-53"/>
+      <point x="310" y="-63" type="curve"/>
+      <point x="335" y="0" type="line"/>
+      <point x="482" y="0" type="line"/>
+      <point x="482" y="12" type="line"/>
+      <point x="413" y="16" type="line" smooth="yes"/>
+      <point x="385" y="18"/>
+      <point x="379" y="29"/>
+      <point x="379" y="62" type="curve" smooth="yes"/>
+      <point x="379" y="714" type="line"/>
+      <point x="445" y="714" type="line" smooth="yes"/>
+      <point x="536" y="714"/>
+      <point x="575" y="666"/>
+      <point x="618" y="528" type="curve"/>
+      <point x="633" y="532" type="line"/>
+      <point x="607" y="730" type="line"/>
+      <point x="53" y="730" type="line"/>
+      <point x="25" y="532" type="line"/>
+      <point x="39" y="528" type="line"/>
+      <point x="83" y="666"/>
+      <point x="123" y="714"/>
+      <point x="215" y="714" type="curve" smooth="yes"/>
+      <point x="280" y="714" type="line"/>
+      <point x="280" y="66" type="line" smooth="yes"/>
+      <point x="280" y="33"/>
+      <point x="273" y="17"/>
+      <point x="247" y="16" type="curve" smooth="yes"/>
+      <point x="177" y="12" type="line"/>
+      <point x="177" y="0" type="line"/>
+      <point x="316" y="0" type="line"/>
+      <point x="284" y="-80" type="line"/>
+      <point x="288" y="-90" type="line"/>
+      <point x="297" y="-87"/>
+      <point x="304" y="-86"/>
+      <point x="316" y="-86" type="curve" smooth="yes"/>
+      <point x="346" y="-86"/>
+      <point x="364" y="-102"/>
+      <point x="364" y="-131" type="curve" smooth="yes"/>
+      <point x="364" y="-170"/>
+      <point x="334" y="-194"/>
+      <point x="297" y="-194" type="curve" smooth="yes"/>
+      <point x="268" y="-194"/>
+      <point x="250" y="-182"/>
+      <point x="232" y="-168" type="curve"/>
+      <point x="223" y="-180" type="line"/>
+      <point x="245" y="-202"/>
+      <point x="275" y="-220"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

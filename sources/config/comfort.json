@@ -1,0 +1,27 @@
+{
+  "family_name": "Cau Comfort",
+  "x_height": {
+    "scale": 1.02,
+    "overshoot_margin": 20.0,
+    "scale_small_caps": false
+  },
+  "spacing": {
+    "letter_sb_add": 7,
+    "figure_sb_add": 5,
+    "space_add": {
+      "roman": 15,
+      "italic": 15
+    },
+    "kern_scale": 0.9
+  },
+  "marks": {
+    "acute": 1.05,
+    "grave": 1.05,
+    "tilde": 1.08,
+    "tilde_stack": 1.05,
+    "hook": 1.10,
+    "hook_stack": 1.05,
+    "dotbelow": 1.10
+  },
+  "vn_marks_config": "sources/config/vn_marks.json"
+}

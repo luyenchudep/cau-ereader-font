@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflex.case" format="2">
+  <advance height="1485" width="502"/>
+  <anchor x="275" y="730" name="_top"/>
+  <outline>
+    <contour>
+      <point x="414" y="777" type="line"/>
+      <point x="302" y="900" type="line"/>
+      <point x="296" y="903"/>
+      <point x="289" y="905"/>
+      <point x="280" y="905" type="curve" smooth="yes"/>
+      <point x="268" y="905"/>
+      <point x="256" y="897"/>
+      <point x="241" y="882" type="curve" smooth="yes"/>
+      <point x="137" y="778" type="line"/>
+      <point x="145" y="768" type="line"/>
+      <point x="280" y="853" type="line"/>
+      <point x="407" y="768" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

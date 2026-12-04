@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="psili" format="2">
+  <advance height="1485" width="491"/>
+  <unicode hex="1FBF"/>
+  <anchor x="226" y="550" name="_top"/>
+  <outline>
+    <contour>
+      <point x="194" y="579" type="line"/>
+      <point x="302" y="605"/>
+      <point x="340" y="683"/>
+      <point x="340" y="733" type="curve" smooth="yes"/>
+      <point x="340" y="774"/>
+      <point x="329" y="828"/>
+      <point x="256" y="828" type="curve" smooth="yes"/>
+      <point x="212" y="828"/>
+      <point x="174" y="806"/>
+      <point x="174" y="756" type="curve" smooth="yes"/>
+      <point x="174" y="712"/>
+      <point x="201" y="687"/>
+      <point x="259" y="694" type="curve"/>
+      <point x="262" y="665"/>
+      <point x="245" y="633"/>
+      <point x="186" y="594" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

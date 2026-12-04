@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="six.osf" format="2">
+  <advance height="1485" width="550"/>
+  <outline>
+    <contour>
+      <point x="271" y="-14" type="curve" smooth="yes"/>
+      <point x="410" y="-14"/>
+      <point x="508" y="109"/>
+      <point x="508" y="269" type="curve" smooth="yes"/>
+      <point x="508" y="391"/>
+      <point x="446" y="464"/>
+      <point x="342" y="464" type="curve" smooth="yes"/>
+      <point x="263" y="464"/>
+      <point x="207" y="432"/>
+      <point x="144" y="351" type="curve"/>
+      <point x="142" y="352" type="line"/>
+      <point x="163" y="552"/>
+      <point x="252" y="728"/>
+      <point x="368" y="728" type="curve" smooth="yes"/>
+      <point x="423" y="728"/>
+      <point x="436" y="697"/>
+      <point x="414" y="654" type="curve" smooth="yes"/>
+      <point x="395" y="617" type="line"/>
+      <point x="409" y="603"/>
+      <point x="436" y="593"/>
+      <point x="460" y="593" type="curve" smooth="yes"/>
+      <point x="496" y="593"/>
+      <point x="520" y="619"/>
+      <point x="520" y="657" type="curve" smooth="yes"/>
+      <point x="520" y="696"/>
+      <point x="470" y="745"/>
+      <point x="371" y="745" type="curve" smooth="yes"/>
+      <point x="181" y="745"/>
+      <point x="56" y="535"/>
+      <point x="56" y="287" type="curve" smooth="yes"/>
+      <point x="56" y="94"/>
+      <point x="136" y="-14"/>
+    </contour>
+    <contour>
+      <point x="273" y="4" type="curve" smooth="yes"/>
+      <point x="183" y="4"/>
+      <point x="142" y="141"/>
+      <point x="146" y="319" type="curve"/>
+      <point x="199" y="398"/>
+      <point x="255" y="429"/>
+      <point x="312" y="429" type="curve" smooth="yes"/>
+      <point x="382" y="429"/>
+      <point x="415" y="369"/>
+      <point x="415" y="256" type="curve" smooth="yes"/>
+      <point x="415" y="102"/>
+      <point x="371" y="4"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

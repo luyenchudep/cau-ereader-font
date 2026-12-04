@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecomb_acutecomb.case" format="2">
+  <anchor x="0" y="730" name="_top"/>
+  <outline>
+    <component base="breve.case" xOffset="-250" yOffset="-22"/>
+    <component base="acute.case" xOffset="-214" yOffset="195"/>
+  </outline>
+</glyph>

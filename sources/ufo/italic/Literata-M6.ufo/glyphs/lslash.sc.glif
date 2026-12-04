@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lslash.sc" format="2">
+  <advance height="1485" width="584"/>
+  <outline>
+    <contour>
+      <point x="11" y="0" type="line"/>
+      <point x="530" y="0" type="line"/>
+      <point x="560" y="183" type="line"/>
+      <point x="546" y="183" type="line"/>
+      <point x="515" y="94" type="line" smooth="yes"/>
+      <point x="496" y="38"/>
+      <point x="465" y="21"/>
+      <point x="391" y="21" type="curve" smooth="yes"/>
+      <point x="305" y="21" type="line"/>
+      <point x="316" y="308" type="line"/>
+      <point x="417" y="360" type="line"/>
+      <point x="418" y="389" type="line"/>
+      <point x="317" y="335" type="line"/>
+      <point x="326" y="552" type="line"/>
+      <point x="398" y="562" type="line"/>
+      <point x="400" y="579" type="line"/>
+      <point x="46" y="579" type="line"/>
+      <point x="42" y="562" type="line"/>
+      <point x="106" y="550" type="line"/>
+      <point x="92" y="253" type="line"/>
+      <point x="8" y="208" type="line"/>
+      <point x="7" y="180" type="line"/>
+      <point x="91" y="225" type="line"/>
+      <point x="82" y="24" type="line"/>
+      <point x="12" y="17" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

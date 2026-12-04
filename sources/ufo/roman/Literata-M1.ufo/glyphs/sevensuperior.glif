@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sevensuperior" format="2">
+  <advance height="1485" width="389"/>
+  <unicode hex="2077"/>
+  <outline>
+    <contour>
+      <point x="133" y="374" type="line"/>
+      <point x="220" y="374" type="line"/>
+      <point x="220" y="543"/>
+      <point x="253" y="633"/>
+      <point x="369" y="779" type="curve"/>
+      <point x="364" y="825" type="line"/>
+      <point x="33" y="825" type="line"/>
+      <point x="20" y="694" type="line"/>
+      <point x="65" y="694" type="line"/>
+      <point x="89" y="756"/>
+      <point x="96" y="761"/>
+      <point x="154" y="761" type="curve" smooth="yes"/>
+      <point x="276" y="761" type="line"/>
+      <point x="171" y="643"/>
+      <point x="123" y="503"/>
+      <point x="123" y="380" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

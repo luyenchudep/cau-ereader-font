@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parenleft" format="2">
+  <advance height="1485" width="471"/>
+  <unicode hex="0028"/>
+  <outline>
+    <contour>
+      <point x="84" y="284" type="curve" smooth="yes"/>
+      <point x="84" y="95"/>
+      <point x="171" y="-52"/>
+      <point x="334" y="-225" type="curve"/>
+      <point x="424" y="-173" type="line"/>
+      <point x="355" y="-76"/>
+      <point x="312" y="76"/>
+      <point x="312" y="249" type="curve" smooth="yes"/>
+      <point x="312" y="428"/>
+      <point x="361" y="652"/>
+      <point x="468" y="786" type="curve"/>
+      <point x="392" y="839" type="line"/>
+      <point x="228" y="716"/>
+      <point x="84" y="480"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

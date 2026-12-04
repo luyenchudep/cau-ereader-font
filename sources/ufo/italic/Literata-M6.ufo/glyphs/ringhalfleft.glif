@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ringhalfleft" format="2">
+  <advance height="1485" width="500"/>
+  <unicode hex="02BF"/>
+  <anchor x="276" y="550" name="_top"/>
+  <outline>
+    <contour>
+      <point x="311" y="578" type="curve" smooth="yes"/>
+      <point x="337" y="578" type="line"/>
+      <point x="337" y="596" type="line"/>
+      <point x="328" y="596" type="line" smooth="yes"/>
+      <point x="300" y="596"/>
+      <point x="280" y="616"/>
+      <point x="280" y="696" type="curve" smooth="yes"/>
+      <point x="280" y="776"/>
+      <point x="304" y="804"/>
+      <point x="333" y="804" type="curve" smooth="yes"/>
+      <point x="344" y="804" type="line"/>
+      <point x="345" y="822" type="line"/>
+      <point x="316" y="822" type="line" smooth="yes"/>
+      <point x="216" y="822"/>
+      <point x="148" y="776"/>
+      <point x="148" y="694" type="curve" smooth="yes"/>
+      <point x="148" y="625"/>
+      <point x="192" y="578"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

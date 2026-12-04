@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tenge.osf" format="2">
+  <advance height="1485" width="609"/>
+  <outline>
+    <contour>
+      <point x="189" y="0" type="line"/>
+      <point x="418" y="0" type="line"/>
+      <point x="418" y="26" type="line"/>
+      <point x="355" y="33" type="line" smooth="yes"/>
+      <point x="333" y="35"/>
+      <point x="328" y="44"/>
+      <point x="328" y="70" type="curve" smooth="yes"/>
+      <point x="328" y="405" type="line"/>
+      <point x="407" y="405" type="line" smooth="yes"/>
+      <point x="475" y="405"/>
+      <point x="500" y="396"/>
+      <point x="539" y="279" type="curve"/>
+      <point x="569" y="286" type="line"/>
+      <point x="536" y="443" type="line"/>
+      <point x="73" y="443" type="line"/>
+      <point x="40" y="286" type="line"/>
+      <point x="69" y="279" type="line"/>
+      <point x="108" y="391"/>
+      <point x="124" y="405"/>
+      <point x="202" y="405" type="curve" smooth="yes"/>
+      <point x="279" y="405" type="line"/>
+      <point x="279" y="73" type="line" smooth="yes"/>
+      <point x="279" y="40"/>
+      <point x="271" y="35"/>
+      <point x="253" y="33" type="curve" smooth="yes"/>
+      <point x="189" y="26" type="line"/>
+    </contour>
+    <contour>
+      <point x="73" y="528" type="line"/>
+      <point x="537" y="528" type="line"/>
+      <point x="537" y="567" type="line"/>
+      <point x="78" y="567" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

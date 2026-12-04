@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asciicircum" format="2">
+  <advance height="1485" width="701"/>
+  <unicode hex="005E"/>
+  <outline>
+    <contour>
+      <point x="657" y="369" type="line"/>
+      <point x="433" y="712" type="line"/>
+      <point x="326" y="712" type="line"/>
+      <point x="61" y="369" type="line"/>
+      <point x="182" y="294" type="line"/>
+      <point x="368" y="535" type="line"/>
+      <point x="529" y="294" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

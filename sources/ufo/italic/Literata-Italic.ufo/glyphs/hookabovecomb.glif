@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hookabovecomb" format="2">
+  <advance height="1485"/>
+  <unicode hex="0309"/>
+  <anchor x="18" y="550" name="_top"/>
+  <outline>
+    <contour>
+      <point x="22" y="765" type="curve" smooth="yes"/>
+      <point x="53" y="765"/>
+      <point x="68" y="753"/>
+      <point x="68" y="732" type="curve" smooth="yes"/>
+      <point x="68" y="685"/>
+      <point x="-9" y="676"/>
+      <point x="-11" y="627" type="curve" smooth="yes"/>
+      <point x="-13" y="575" type="line"/>
+      <point x="52" y="575" type="line"/>
+      <point x="53" y="603" type="line" smooth="yes"/>
+      <point x="54" y="636"/>
+      <point x="145" y="661"/>
+      <point x="145" y="729" type="curve" smooth="yes"/>
+      <point x="145" y="782"/>
+      <point x="93" y="808"/>
+      <point x="29" y="808" type="curve" smooth="yes"/>
+      <point x="-42" y="808"/>
+      <point x="-93" y="774"/>
+      <point x="-93" y="727" type="curve" smooth="yes"/>
+      <point x="-93" y="712"/>
+      <point x="-82" y="689"/>
+      <point x="-52" y="689" type="curve" smooth="yes"/>
+      <point x="-27" y="689"/>
+      <point x="-10" y="707"/>
+      <point x="-12" y="728" type="curve"/>
+      <point x="-24" y="739" type="line" smooth="yes"/>
+      <point x="-26" y="741"/>
+      <point x="-27" y="743"/>
+      <point x="-27" y="745" type="curve" smooth="yes"/>
+      <point x="-27" y="756"/>
+      <point x="-12" y="765"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

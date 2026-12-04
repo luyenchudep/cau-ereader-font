@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="delta.sc" format="2">
+  <advance height="1485" width="602"/>
+  <outline>
+    <contour>
+      <point x="24" y="0" type="line"/>
+      <point x="579" y="0" type="line"/>
+      <point x="584" y="89" type="line"/>
+      <point x="430" y="580" type="line"/>
+      <point x="209" y="559" type="line"/>
+      <point x="14" y="88" type="line"/>
+    </contour>
+    <contour>
+      <point x="152" y="119" type="line"/>
+      <point x="268" y="457" type="line"/>
+      <point x="272" y="457" type="line"/>
+      <point x="342" y="119" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>RMXScaler</key>
+      <dict>
+        <key>height</key>
+        <integer>80</integer>
+        <key>weight</key>
+        <integer>-25</integer>
+        <key>width</key>
+        <integer>87</integer>
+      </dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

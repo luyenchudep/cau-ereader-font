@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Epsilonpsili" format="2">
+  <advance height="1485" width="567"/>
+  <unicode hex="1F18"/>
+  <anchor x="322" y="-30" name="bottom"/>
+  <anchor x="294" y="730" name="top"/>
+  <anchor x="20" y="730" name="topleft"/>
+  <outline>
+    <component base="Epsilon"/>
+    <component base="psili.case" xOffset="-289"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0.75,0.75,0.75,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="varia" format="2">
+  <advance height="1485" width="472"/>
+  <unicode hex="1FEF"/>
+  <anchor x="269" y="550" name="_top"/>
+  <outline>
+    <contour>
+      <point x="276" y="572" type="line"/>
+      <point x="285" y="576" type="line"/>
+      <point x="215" y="772" type="line"/>
+      <point x="208" y="777" type="line"/>
+      <point x="203" y="780"/>
+      <point x="193" y="782"/>
+      <point x="184" y="782" type="curve" smooth="yes"/>
+      <point x="161" y="782"/>
+      <point x="146" y="768"/>
+      <point x="146" y="746" type="curve" smooth="yes"/>
+      <point x="146" y="735"/>
+      <point x="151" y="724"/>
+      <point x="161" y="711" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

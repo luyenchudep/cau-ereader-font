@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="f_f_i" format="2">
+  <advance height="1485" width="900"/>
+  <outline>
+    <contour>
+      <point x="50" y="0" type="line"/>
+      <point x="285" y="0" type="line"/>
+      <point x="285" y="24" type="line"/>
+      <point x="203" y="35" type="line" smooth="yes"/>
+      <point x="180" y="38"/>
+      <point x="173" y="47"/>
+      <point x="173" y="80" type="curve" smooth="yes"/>
+      <point x="173" y="461" type="line"/>
+      <point x="439" y="461" type="line"/>
+      <point x="439" y="84" type="line" smooth="yes"/>
+      <point x="439" y="44"/>
+      <point x="433" y="36"/>
+      <point x="408" y="32" type="curve" smooth="yes"/>
+      <point x="365" y="25" type="line"/>
+      <point x="365" y="0" type="line"/>
+      <point x="590" y="0" type="line"/>
+      <point x="590" y="24" type="line"/>
+      <point x="518" y="35" type="line" smooth="yes"/>
+      <point x="495" y="39"/>
+      <point x="488" y="47"/>
+      <point x="488" y="80" type="curve" smooth="yes"/>
+      <point x="488" y="461" type="line"/>
+      <point x="693" y="461" type="line" smooth="yes"/>
+      <point x="732" y="461"/>
+      <point x="737" y="447"/>
+      <point x="737" y="399" type="curve" smooth="yes"/>
+      <point x="737" y="82" type="line" smooth="yes"/>
+      <point x="737" y="47"/>
+      <point x="732" y="37"/>
+      <point x="711" y="33" type="curve" smooth="yes"/>
+      <point x="663" y="25" type="line"/>
+      <point x="663" y="0" type="line"/>
+      <point x="860" y="0" type="line"/>
+      <point x="860" y="25" type="line"/>
+      <point x="811" y="34" type="line" smooth="yes"/>
+      <point x="791" y="38"/>
+      <point x="786" y="47"/>
+      <point x="786" y="78" type="curve" smooth="yes"/>
+      <point x="786" y="497" type="line"/>
+      <point x="775" y="503" type="line"/>
+      <point x="488" y="503" type="line"/>
+      <point x="488" y="582" type="line" smooth="yes"/>
+      <point x="488" y="690"/>
+      <point x="547" y="742"/>
+      <point x="630" y="742" type="curve" smooth="yes"/>
+      <point x="674" y="742"/>
+      <point x="701" y="736"/>
+      <point x="723" y="726" type="curve"/>
+      <point x="709" y="699"/>
+      <point x="702" y="680"/>
+      <point x="702" y="668" type="curve" smooth="yes"/>
+      <point x="702" y="650"/>
+      <point x="718" y="638"/>
+      <point x="738" y="638" type="curve" smooth="yes"/>
+      <point x="772" y="638"/>
+      <point x="787" y="661"/>
+      <point x="787" y="695" type="curve" smooth="yes"/>
+      <point x="787" y="757"/>
+      <point x="716" y="782"/>
+      <point x="634" y="782" type="curve" smooth="yes"/>
+      <point x="559" y="782"/>
+      <point x="494" y="748"/>
+      <point x="462" y="677" type="curve"/>
+      <point x="436" y="723"/>
+      <point x="392" y="752"/>
+      <point x="316" y="752" type="curve" smooth="yes"/>
+      <point x="214" y="752"/>
+      <point x="124" y="697"/>
+      <point x="124" y="548" type="curve" smooth="yes"/>
+      <point x="124" y="503" type="line"/>
+      <point x="50" y="493" type="line"/>
+      <point x="50" y="461" type="line"/>
+      <point x="124" y="461" type="line"/>
+      <point x="124" y="84" type="line" smooth="yes"/>
+      <point x="124" y="44"/>
+      <point x="118" y="36"/>
+      <point x="93" y="32" type="curve" smooth="yes"/>
+      <point x="50" y="25" type="line"/>
+    </contour>
+    <contour>
+      <point x="173" y="503" type="line"/>
+      <point x="173" y="552" type="line" smooth="yes"/>
+      <point x="173" y="660"/>
+      <point x="223" y="711"/>
+      <point x="319" y="711" type="curve" smooth="yes"/>
+      <point x="411" y="711"/>
+      <point x="439" y="658"/>
+      <point x="439" y="572" type="curve" smooth="yes"/>
+      <point x="439" y="503" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

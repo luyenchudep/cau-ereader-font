@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tcedilla" format="2">
+  <advance height="1485" width="621"/>
+  <unicode hex="0162"/>
+  <outline>
+    <contour>
+      <point x="292" y="-229" type="curve" smooth="yes"/>
+      <point x="359" y="-229"/>
+      <point x="410" y="-190"/>
+      <point x="410" y="-130" type="curve" smooth="yes"/>
+      <point x="410" y="-74"/>
+      <point x="367" y="-54"/>
+      <point x="311" y="-52" type="curve"/>
+      <point x="328" y="0" type="line"/>
+      <point x="456" y="0" type="line"/>
+      <point x="462" y="46" type="line"/>
+      <point x="353" y="58" type="line"/>
+      <point x="375" y="643" type="line"/>
+      <point x="464" y="643" type="line" smooth="yes"/>
+      <point x="519" y="643"/>
+      <point x="537" y="628"/>
+      <point x="559" y="562" type="curve" smooth="yes"/>
+      <point x="572" y="523" type="line"/>
+      <point x="626" y="533" type="line"/>
+      <point x="612" y="700" type="line"/>
+      <point x="59" y="700" type="line"/>
+      <point x="35" y="534" type="line"/>
+      <point x="91" y="523" type="line"/>
+      <point x="104" y="562" type="line" smooth="yes"/>
+      <point x="129" y="637"/>
+      <point x="149" y="643"/>
+      <point x="202" y="643" type="curve" smooth="yes"/>
+      <point x="290" y="643" type="line"/>
+      <point x="269" y="59" type="line"/>
+      <point x="164" y="46" type="line"/>
+      <point x="158" y="0" type="line"/>
+      <point x="282" y="0" type="line"/>
+      <point x="258" y="-76" type="line"/>
+      <point x="266" y="-97" type="line"/>
+      <point x="295" y="-94"/>
+      <point x="334" y="-98"/>
+      <point x="334" y="-135" type="curve" smooth="yes"/>
+      <point x="334" y="-164"/>
+      <point x="313" y="-177"/>
+      <point x="282" y="-177" type="curve" smooth="yes"/>
+      <point x="262" y="-177"/>
+      <point x="236" y="-170"/>
+      <point x="225" y="-166" type="curve"/>
+      <point x="210" y="-212" type="line"/>
+      <point x="231" y="-222"/>
+      <point x="264" y="-229"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

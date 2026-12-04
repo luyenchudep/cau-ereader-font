@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sigma.sc" format="2">
+  <advance height="1485" width="579"/>
+  <outline>
+    <contour>
+      <point x="57" y="0" type="line"/>
+      <point x="503" y="0" type="line"/>
+      <point x="521" y="182" type="line"/>
+      <point x="471" y="182" type="line"/>
+      <point x="435" y="84"/>
+      <point x="416" y="66"/>
+      <point x="348" y="66" type="curve" smooth="yes"/>
+      <point x="163" y="66" type="line"/>
+      <point x="336" y="280" type="line"/>
+      <point x="336" y="291" type="line"/>
+      <point x="176" y="509" type="line"/>
+      <point x="341" y="509" type="line" smooth="yes"/>
+      <point x="402" y="509"/>
+      <point x="422" y="490"/>
+      <point x="453" y="399" type="curve"/>
+      <point x="506" y="395" type="line"/>
+      <point x="496" y="557" type="line"/>
+      <point x="55" y="557" type="line"/>
+      <point x="55" y="511" type="line"/>
+      <point x="236" y="263" type="line"/>
+      <point x="57" y="41" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

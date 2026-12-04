@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="numeral-greek" format="2">
+  <advance height="1485" width="342"/>
+  <unicode hex="0374"/>
+  <outline>
+    <contour>
+      <point x="81" y="537" type="line"/>
+      <point x="207" y="736" type="line"/>
+      <point x="207" y="741" type="line"/>
+      <point x="192" y="761"/>
+      <point x="182" y="768"/>
+      <point x="170" y="768" type="curve" smooth="yes"/>
+      <point x="150" y="768"/>
+      <point x="147" y="757"/>
+      <point x="138" y="732" type="curve" smooth="yes"/>
+      <point x="72" y="542" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hbar" format="2">
+  <advance height="1485" width="760"/>
+  <unicode hex="0126"/>
+  <outline>
+    <contour>
+      <point x="52" y="0" type="line"/>
+      <point x="317" y="0" type="line"/>
+      <point x="323" y="46" type="line"/>
+      <point x="228" y="59" type="line"/>
+      <point x="238" y="328" type="line"/>
+      <point x="552" y="328" type="line"/>
+      <point x="541" y="59" type="line"/>
+      <point x="459" y="46" type="line"/>
+      <point x="453" y="0" type="line"/>
+      <point x="718" y="0" type="line"/>
+      <point x="724" y="46" type="line"/>
+      <point x="629" y="59" type="line"/>
+      <point x="645" y="489" type="line"/>
+      <point x="754" y="489" type="line"/>
+      <point x="760" y="546" type="line"/>
+      <point x="648" y="546" type="line"/>
+      <point x="651" y="637" type="line"/>
+      <point x="736" y="654" type="line"/>
+      <point x="742" y="700" type="line"/>
+      <point x="485" y="700" type="line"/>
+      <point x="479" y="654" type="line"/>
+      <point x="565" y="637" type="line"/>
+      <point x="561" y="546" type="line"/>
+      <point x="246" y="546" type="line"/>
+      <point x="250" y="637" type="line"/>
+      <point x="335" y="654" type="line"/>
+      <point x="341" y="700" type="line"/>
+      <point x="83" y="700" type="line"/>
+      <point x="77" y="654" type="line"/>
+      <point x="163" y="637" type="line"/>
+      <point x="159" y="546" type="line"/>
+      <point x="50" y="546" type="line"/>
+      <point x="43" y="489" type="line"/>
+      <point x="157" y="489" type="line"/>
+      <point x="140" y="59" type="line"/>
+      <point x="58" y="46" type="line"/>
+    </contour>
+    <contour>
+      <point x="240" y="391" type="line"/>
+      <point x="244" y="489" type="line"/>
+      <point x="558" y="489" type="line"/>
+      <point x="554" y="391" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

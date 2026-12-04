@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="idotless" format="2">
+  <advance height="1485" width="372"/>
+  <unicode hex="0131"/>
+  <anchor x="189" y="-30" name="bottom"/>
+  <anchor x="154" y="550" name="top"/>
+  <outline>
+    <contour>
+      <point x="47" y="0" type="line"/>
+      <point x="342" y="0" type="line"/>
+      <point x="342" y="53" type="line"/>
+      <point x="276" y="57" type="line" smooth="yes"/>
+      <point x="243" y="59"/>
+      <point x="241" y="78"/>
+      <point x="241" y="104" type="curve" smooth="yes"/>
+      <point x="241" y="519" type="line"/>
+      <point x="228" y="526" type="line"/>
+      <point x="57" y="516" type="line"/>
+      <point x="49" y="462" type="line"/>
+      <point x="109" y="458" type="line" smooth="yes"/>
+      <point x="141" y="456"/>
+      <point x="148" y="446"/>
+      <point x="148" y="398" type="curve" smooth="yes"/>
+      <point x="148" y="108" type="line" smooth="yes"/>
+      <point x="148" y="70"/>
+      <point x="142" y="59"/>
+      <point x="114" y="57" type="curve" smooth="yes"/>
+      <point x="47" y="53" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gravecomb" format="2">
+  <advance height="1485"/>
+  <unicode hex="0300"/>
+  <anchor x="1" y="550" name="_top"/>
+  <outline>
+    <contour>
+      <point x="56" y="585" type="line"/>
+      <point x="64" y="593" type="line"/>
+      <point x="-24" y="746" type="line" smooth="yes"/>
+      <point x="-36" y="767"/>
+      <point x="-49" y="775"/>
+      <point x="-63" y="775" type="curve" smooth="yes"/>
+      <point x="-90" y="775"/>
+      <point x="-103" y="753"/>
+      <point x="-103" y="731" type="curve" smooth="yes"/>
+      <point x="-103" y="711"/>
+      <point x="-86" y="694"/>
+      <point x="-68" y="680" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

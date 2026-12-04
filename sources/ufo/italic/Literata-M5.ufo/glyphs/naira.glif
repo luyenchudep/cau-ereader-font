@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="naira" format="2">
+  <advance width="712"/>
+  <unicode hex="20A6"/>
+  <outline>
+    <contour>
+      <point x="548" y="-9" type="line"/>
+      <point x="571" y="0" type="line"/>
+      <point x="583" y="296" type="line"/>
+      <point x="697" y="296" type="line"/>
+      <point x="699" y="314" type="line"/>
+      <point x="583" y="314" type="line"/>
+      <point x="590" y="468" type="line"/>
+      <point x="701" y="468" type="line"/>
+      <point x="703" y="487" type="line"/>
+      <point x="590" y="487" type="line"/>
+      <point x="599" y="707" type="line"/>
+      <point x="684" y="720" type="line"/>
+      <point x="684" y="730" type="line"/>
+      <point x="496" y="730" type="line"/>
+      <point x="495" y="720" type="line"/>
+      <point x="580" y="707" type="line"/>
+      <point x="572" y="487" type="line"/>
+      <point x="345" y="487" type="line"/>
+      <point x="220" y="730" type="line"/>
+      <point x="93" y="730" type="line"/>
+      <point x="92" y="718" type="line"/>
+      <point x="177" y="707" type="line"/>
+      <point x="168" y="487" type="line"/>
+      <point x="53" y="487" type="line"/>
+      <point x="54" y="468" type="line"/>
+      <point x="168" y="468" type="line"/>
+      <point x="162" y="315" type="line"/>
+      <point x="48" y="315" type="line"/>
+      <point x="47" y="296" type="line"/>
+      <point x="161" y="296" type="line"/>
+      <point x="150" y="23" type="line"/>
+      <point x="65" y="10" type="line"/>
+      <point x="64" y="0" type="line"/>
+      <point x="265" y="0" type="line"/>
+      <point x="266" y="10" type="line"/>
+      <point x="169" y="22" type="line"/>
+      <point x="179" y="296" type="line"/>
+      <point x="392" y="296" type="line"/>
+    </contour>
+    <contour>
+      <point x="180" y="315" type="line"/>
+      <point x="186" y="468" type="line"/>
+      <point x="303" y="468" type="line"/>
+      <point x="382" y="314" type="line"/>
+    </contour>
+    <contour>
+      <point x="556" y="77" type="line"/>
+      <point x="443" y="296" type="line"/>
+      <point x="564" y="296" type="line"/>
+    </contour>
+    <contour>
+      <point x="187" y="487" type="line"/>
+      <point x="194" y="681" type="line"/>
+      <point x="294" y="487" type="line"/>
+    </contour>
+    <contour>
+      <point x="434" y="314" type="line"/>
+      <point x="355" y="468" type="line"/>
+      <point x="571" y="468" type="line"/>
+      <point x="565" y="314" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

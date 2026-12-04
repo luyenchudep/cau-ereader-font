@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ring" format="2">
+  <advance height="1485" width="500"/>
+  <unicode hex="02DA"/>
+  <anchor x="250" y="550" name="_top"/>
+  <outline>
+    <contour>
+      <point x="250" y="592" type="curve" smooth="yes"/>
+      <point x="314" y="592"/>
+      <point x="349" y="632"/>
+      <point x="349" y="689" type="curve" smooth="yes"/>
+      <point x="349" y="741"/>
+      <point x="312" y="780"/>
+      <point x="251" y="780" type="curve" smooth="yes"/>
+      <point x="183" y="780"/>
+      <point x="151" y="734"/>
+      <point x="151" y="687" type="curve" smooth="yes"/>
+      <point x="151" y="632"/>
+      <point x="181" y="592"/>
+    </contour>
+    <contour>
+      <point x="252" y="604" type="curve" smooth="yes"/>
+      <point x="208" y="604"/>
+      <point x="192" y="636"/>
+      <point x="192" y="686" type="curve" smooth="yes"/>
+      <point x="192" y="736"/>
+      <point x="206" y="768"/>
+      <point x="248" y="768" type="curve" smooth="yes"/>
+      <point x="289" y="768"/>
+      <point x="308" y="737"/>
+      <point x="308" y="686" type="curve" smooth="yes"/>
+      <point x="308" y="633"/>
+      <point x="295" y="604"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

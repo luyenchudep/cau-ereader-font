@@ -1,0 +1,5 @@
+# This is the official list of authors for copyright purposes.
+# Cau is a derivative of Literata 3.103, licensed under the SIL Open Font License 1.1.
+
+The Cau Project Authors
+TypeTogether / The Literata Project Authors (upstream: https://github.com/googlefonts/literata)

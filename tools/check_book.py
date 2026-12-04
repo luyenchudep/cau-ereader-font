@@ -1,0 +1,788 @@
+#!/usr/bin/env python3
+"""
+Validate e-reader Vietnamese book fonts (.ttf and .otf).
+
+Checks per font:
+  - All 134 Vietnamese letters + 8 combining marks (U+0300,0301,0302,0303,0306,0309,031B,0323) + U+20AB present
+  - No glyph yMax > usWinAscent or yMin < -usWinDescent (checked via BoundsPen & glyf bbox)
+  - Legacy Format 0 `kern` table present and <= 10,920 pairs
+  - No GPOS `cpsp` feature
+  - PANOSE non-zero
+  - OS/2.fsSelection bit 7 (USE_TYPO_METRICS) enabled
+  - RIBBI naming / fsSelection / macStyle / usWeightClass consistency (per font and across 4-style family)
+  - NFD Vietnamese strings shape with uharfbuzz to the exact same glyph advances as NFC
+  - Vietnamese mark height targets (side-by-side and stacked) and outline ink-distance checks
+  - Horn and confusable-pair shaped bbox gaps and Comfort x-height target
+
+Usage:
+  python tools/check_book.py
+  python tools/check_book.py build/ttf
+  python tools/check_book.py fonts/ttf
+"""
+
+from __future__ import annotations
+
+import argparse
+import math
+import sys
+import unicodedata
+from collections import defaultdict
+from pathlib import Path
+from typing import Dict, List, Optional, Sequence, Tuple
+
+import pathops
+import uharfbuzz as hb
+from fontTools.pens.basePen import BasePen
+from fontTools.pens.boundsPen import BoundsPen
+from fontTools.pens.recordingPen import DecomposingRecordingPen
+from fontTools.ttLib import TTFont
+
+
+# 134 Vietnamese precomposed letters
+VN_LETTERS_134: Tuple[str, ...] = tuple(
+    sorted(
+        set(
+            "ĂÂĐÊÔƠƯăâđêôơư"
+            "ÀÁÃÈÉÌÍÒÓÕÙÚÝàáãèéìíòóõùúý"
+            "ĨĩŨũ"
+            + "".join(chr(c) for c in range(0x1EA0, 0x1EFA))
+        )
+    )
+)
+assert len(VN_LETTERS_134) == 134, f"Expected 134 VN letters, got {len(VN_LETTERS_134)}"
+
+VN_COMBINING_8: Tuple[str, ...] = (
+    "\u0300",  # grave
+    "\u0301",  # acute
+    "\u0302",  # circumflex
+    "\u0303",  # tilde
+    "\u0306",  # breve
+    "\u0309",  # hook above
+    "\u031B",  # horn
+    "\u0323",  # dot below
+)
+
+VN_REQUIRED_ALL: Tuple[str, ...] = VN_LETTERS_134 + VN_COMBINING_8 + ("\u20AB",)
+
+NFD_TEST_STRINGS: Tuple[str, ...] = (
+    "Người Việt Nam đẹp lắm, được Thượng đế ban quyển sử ký ngữ âm.",
+    "Ấ Ầ Ẩ Ẫ Ậ Ắ Ằ Ẳ Ẵ Ặ Ế Ề Ể Ễ Ệ Ố Ồ Ổ Ỗ Ộ Ớ Ờ Ở Ỡ Ợ Ứ Ừ Ử Ữ Ự",
+    "ấ ầ ẩ ẫ ậ ắ ằ ẳ ẵ ặ ế ề ể ễ ệ ố ồ ổ ỗ ộ ớ ờ ở ỡ ợ ứ ừ ử ữ ự",
+    "À Á Ả Ã Ạ à á ả ã ạ È É Ẻ Ẽ Ẹ è é ẻ ẽ ẹ Ì Í Ỉ Ĩ Ị ì í ỉ ĩ ị",
+    "Ò Ó Ỏ Õ Ọ ò ó ỏ õ ọ Ù Ú Ủ Ũ Ụ ù ú ủ ũ ụ Ỳ Ý Ỷ Ỹ Ỵ ỳ ý ỷ ỹ ỵ Đ đ",
+)
+
+PANOSE_FIELDS = (
+    "bFamilyType",
+    "bSerifStyle",
+    "bWeight",
+    "bProportion",
+    "bContrast",
+    "bStrokeVariation",
+    "bArmStyle",
+    "bLetterForm",
+    "bMidline",
+    "bXHeight",
+)
+
+EXPECTED_RIBBI: Dict[str, Dict[str, int]] = {
+    "Regular": {"fs_style": 1 << 6, "mac": 0, "weight": 400},
+    "Italic": {"fs_style": 1 << 0, "mac": 1 << 1, "weight": 400},
+    "Bold": {"fs_style": 1 << 5, "mac": 1 << 0, "weight": 700},
+    "Bold Italic": {"fs_style": (1 << 0) | (1 << 5), "mac": (1 << 0) | (1 << 1), "weight": 700},
+}
+
+MAX_LEGACY_KERN = 10920
+
+CAP_SIDE_BY_SIDE = "ẤẦẨẾỀỂỐỒỔ"
+CAP_STACKED = "ẪỄỖẮẰẲẴ"
+LC_SIDE_BY_SIDE = "ấầẩếềểốồổ"
+LC_STACKED = "ẫễỗắằẳẵ"
+
+SIDE_BY_SIDE_BASE_MAP: Dict[str, str] = {
+    "Ấ": "A", "Ầ": "A", "Ẩ": "A",
+    "Ế": "E", "Ề": "E", "Ể": "E",
+    "Ố": "O", "Ồ": "O", "Ổ": "O",
+    "ấ": "a", "ầ": "a", "ẩ": "a",
+    "ế": "e", "ề": "e", "ể": "e",
+    "ố": "o", "ồ": "o", "ổ": "o",
+}
+
+SC_SIDE_BY_SIDE_MAP: List[Tuple[str, str]] = [
+    ("acircumflexacute.sc", "a.sc"),
+    ("acircumflexgrave.sc", "a.sc"),
+    ("acircumflexhookabove.sc", "a.sc"),
+    ("ecircumflexacute.sc", "e.sc"),
+    ("ecircumflexgrave.sc", "e.sc"),
+    ("ecircumflexhookabove.sc", "e.sc"),
+    ("ocircumflexacute.sc", "o.sc"),
+    ("ocircumflexgrave.sc", "o.sc"),
+    ("ocircumflexhookabove.sc", "o.sc"),
+]
+
+# Vietnamese mark height targets keyed by (family_name, is_bold)
+HEIGHT_TARGETS: Dict[Tuple[str, bool], Dict[str, Optional[int]]] = {
+    ("Cau", False): {"cap_side": 1000, "cap_stack": 1060, "lc_side": 860, "lc_stack": 940},
+    ("Cau", True): {"cap_side": 1030, "cap_stack": 1090, "lc_side": 890, "lc_stack": 975},
+    ("Cau Comfort", False): {"cap_side": 1050, "cap_stack": 1110, "lc_side": None, "lc_stack": 990},
+    ("Cau Comfort", True): {"cap_side": 1050, "cap_stack": 1110, "lc_side": None, "lc_stack": 990},
+}
+
+STACKED_BASE_MAP: Dict[str, str] = {
+    "Ẫ": "A", "Ễ": "E", "Ỗ": "O",
+    "Ắ": "A", "Ằ": "A", "Ẳ": "A", "Ẵ": "A",
+    "ẫ": "a", "ễ": "e", "ỗ": "o",
+    "ắ": "a", "ằ": "a", "ẳ": "a", "ẵ": "a",
+}
+
+ASCII_LC_ALL = "abcdefghijklmnopqrstuvwxyz"
+ASCII_LC_NO_FJ = "abcdeghiklmnopqrstuvwxyz"
+ASCII_UC_ALL = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+CONFUSABLE_PAIRS: Tuple[str, ...] = ("rn", "rm", "ru", "cl", "cb", "ch", "ck", "vv", "wv")
+
+
+class _FlattenPen(BasePen):
+    def __init__(self, glyph_set, steps: int = 12):
+        super().__init__(glyph_set)
+        self.steps = steps
+        self.contours: List[List[Tuple[float, float]]] = []
+        self._cur: List[Tuple[float, float]] = []
+
+    def _moveTo(self, p):
+        if self._cur:
+            self.contours.append(self._cur)
+        self._cur = [(float(p[0]), float(p[1]))]
+
+    def _lineTo(self, p):
+        self._cur.append((float(p[0]), float(p[1])))
+
+    def _curveToOne(self, p1, p2, p3):
+        x0, y0 = self._cur[-1]
+        for i in range(1, self.steps + 1):
+            t = i / self.steps
+            mt = 1.0 - t
+            x = mt**3 * x0 + 3 * mt**2 * t * p1[0] + 3 * mt * t**2 * p2[0] + t**3 * p3[0]
+            y = mt**3 * y0 + 3 * mt**2 * t * p1[1] + 3 * mt * t**2 * p2[1] + t**3 * p3[1]
+            self._cur.append((x, y))
+
+    def _qCurveToOne(self, p1, p2):
+        x0, y0 = self._cur[-1]
+        for i in range(1, self.steps + 1):
+            t = i / self.steps
+            mt = 1.0 - t
+            x = mt * mt * x0 + 2 * mt * t * p1[0] + t * t * p2[0]
+            y = mt * mt * y0 + 2 * mt * t * p1[1] + t * t * p2[1]
+            self._cur.append((x, y))
+
+    def _closePath(self):
+        if self._cur:
+            self.contours.append(self._cur)
+            self._cur = []
+
+    def _endPath(self):
+        self._closePath()
+
+
+def _seg_dist_sq(px: float, py: float, ax: float, ay: float, bx: float, by: float) -> float:
+    vx, vy = bx - ax, by - ay
+    wx, wy = px - ax, py - ay
+    c1 = vx * wx + vy * wy
+    if c1 <= 0.0:
+        return (px - ax) ** 2 + (py - ay) ** 2
+    c2 = vx * vx + vy * vy
+    if c2 <= c1:
+        return (px - bx) ** 2 + (py - by) ** 2
+    t = c1 / c2
+    qx, qy = ax + t * vx, ay + t * vy
+    return (px - qx) ** 2 + (py - qy) ** 2
+
+
+def _extract_contour_paths(gset, gname: str) -> List[Tuple[pathops.Path, Tuple[float, float, float, float]]]:
+    """Split a glyph's decomposed drawing into individual closed pathops.Paths with bboxes."""
+    rp = DecomposingRecordingPen(gset)
+    gset[gname].draw(rp)
+    out: List[Tuple[pathops.Path, Tuple[float, float, float, float]]] = []
+    cur: List[Tuple[str, tuple]] = []
+    for op, args in rp.value:
+        cur.append((op, args))
+        if op in ("closePath", "endPath"):
+            p = pathops.Path()
+            pen = p.getPen()
+            for cop, cargs in cur:
+                getattr(pen, cop)(*cargs)
+            bp = BoundsPen(None)
+            p.draw(bp)
+            if bp.bounds is not None:
+                out.append((p, tuple(float(v) for v in bp.bounds)))  # type: ignore
+            cur = []
+    return out
+
+
+def _min_path_ink_dist(p1: pathops.Path, p2: pathops.Path) -> float:
+    inter = pathops.Path()
+    pathops.intersection([p1], [p2], inter.getPen())
+    if len(inter) > 0:
+        return 0.0
+    f1 = _FlattenPen(None, steps=12)
+    p1.draw(f1)
+    f2 = _FlattenPen(None, steps=12)
+    p2.draw(f2)
+    pts1 = [pt for c in f1.contours for pt in c]
+    pts2 = [pt for c in f2.contours for pt in c]
+    best = 1e18
+    for c in f1.contours:
+        n = len(c)
+        for i in range(n):
+            ax, ay = c[i]
+            bx, by = c[(i + 1) % n]
+            for px, py in pts2:
+                d2 = _seg_dist_sq(px, py, ax, ay, bx, by)
+                if d2 < best:
+                    best = d2
+    for c in f2.contours:
+        n = len(c)
+        for i in range(n):
+            ax, ay = c[i]
+            bx, by = c[(i + 1) % n]
+            for px, py in pts1:
+                d2 = _seg_dist_sq(px, py, ax, ay, bx, by)
+                if d2 < best:
+                    best = d2
+    return math.sqrt(best)
+
+
+def check_side_by_side_ink_gaps(tt: TTFont, cmap: Dict[int, str], gset) -> Tuple[float, List[str]]:
+    glyph_set_names = set(tt.getGlyphOrder())
+    pairs_to_check: List[Tuple[str, str, str]] = []
+    for ch, base_ch in SIDE_BY_SIDE_BASE_MAP.items():
+        gn = cmap.get(ord(ch))
+        bgn = cmap.get(ord(base_ch))
+        if gn and bgn:
+            pairs_to_check.append((ch, gn, bgn))
+    for sc_gn, sc_base in SC_SIDE_BY_SIDE_MAP:
+        if sc_gn in glyph_set_names and sc_base in glyph_set_names:
+            pairs_to_check.append((sc_gn, sc_gn, sc_base))
+
+    min_gap = 999999.0
+    col_errors: List[str] = []
+    base_ymax_cache: Dict[str, float] = {}
+
+    for label, gn, bgn in pairs_to_check:
+        if bgn not in base_ymax_cache:
+            bp = BoundsPen(gset)
+            gset[bgn].draw(bp)
+            base_ymax_cache[bgn] = float(bp.bounds[3]) if bp.bounds else 0.0
+        base_ymax = base_ymax_cache[bgn]
+
+        cpaths = _extract_contour_paths(gset, gn)
+        mark_paths = [(p, b) for p, b in cpaths if b[1] >= base_ymax - 5.0]
+        if len(mark_paths) < 2:
+            col_errors.append(f"{label}(merged_or_missing_marks:{len(mark_paths)})")
+            min_gap = 0.0
+            continue
+        mark_paths.sort(key=lambda pb: 0.5 * (pb[1][0] + pb[1][2]))
+        d = _min_path_ink_dist(mark_paths[0][0], mark_paths[-1][0])
+        min_gap = min(min_gap, d)
+        if d <= 0.5:
+            col_errors.append(f"{label}(touch/overlap:gap={d:.1f})")
+
+    if min_gap == 999999.0:
+        min_gap = 0.0
+    return min_gap, col_errors
+
+
+def check_stacked_ink_gaps(cmap: Dict[int, str], gset) -> Tuple[float, List[str]]:
+    min_gap = 999999.0
+    col_errors: List[str] = []
+    base_ymax_cache: Dict[str, float] = {}
+
+    for ch, base_ch in STACKED_BASE_MAP.items():
+        gn = cmap.get(ord(ch))
+        bgn = cmap.get(ord(base_ch))
+        if not gn or not bgn:
+            continue
+        if bgn not in base_ymax_cache:
+            bp = BoundsPen(gset)
+            gset[bgn].draw(bp)
+            base_ymax_cache[bgn] = float(bp.bounds[3]) if bp.bounds else 0.0
+        base_ymax = base_ymax_cache[bgn]
+
+        cpaths = _extract_contour_paths(gset, gn)
+        mark_paths = [(p, b) for p, b in cpaths if b[1] >= base_ymax - 5.0]
+        if len(mark_paths) < 2:
+            col_errors.append(f"{ch}(merged_or_missing:{len(mark_paths)})")
+            min_gap = 0.0
+            continue
+        mark_paths.sort(key=lambda pb: 0.5 * (pb[1][1] + pb[1][3]))
+        d = _min_path_ink_dist(mark_paths[0][0], mark_paths[-1][0])
+        min_gap = min(min_gap, d)
+        if d < 25.0:
+            col_errors.append(f"{ch}(gap={d:.1f}<25)")
+
+    if min_gap == 999999.0:
+        min_gap = 0.0
+    return min_gap, col_errors
+
+
+def measure_shaped_bbox_gap(
+    hb_font: hb.Font,
+    gset,
+    gorder: Sequence[str],
+    pair: str,
+    bounds_cache: Dict[str, Tuple[float, float, float, float]],
+) -> Optional[Tuple[float, int]]:
+    buf = hb.Buffer()
+    buf.add_str(pair)
+    buf.guess_segment_properties()
+    hb.shape(hb_font, buf, {"kern": True})
+    if len(buf.glyph_infos) != 2:
+        return None
+    i1, i2 = buf.glyph_infos[0], buf.glyph_infos[1]
+    p1, p2 = buf.glyph_positions[0], buf.glyph_positions[1]
+
+    buf0 = hb.Buffer()
+    buf0.add_str(pair)
+    buf0.guess_segment_properties()
+    hb.shape(hb_font, buf0, {"kern": False})
+    kern_val = int(p1.x_advance - buf0.glyph_positions[0].x_advance)
+
+    gn1 = gorder[i1.codepoint]
+    gn2 = gorder[i2.codepoint]
+    for gn in (gn1, gn2):
+        if gn not in bounds_cache:
+            bp = BoundsPen(gset)
+            gset[gn].draw(bp)
+            bounds_cache[gn] = tuple(float(v) for v in bp.bounds) if bp.bounds else (0.0, 0.0, 0.0, 0.0)
+    b1 = bounds_cache[gn1]
+    b2 = bounds_cache[gn2]
+    gap = (p1.x_advance + p2.x_offset + b2[0]) - (p1.x_offset + b1[2])
+    return gap, kern_val
+
+
+def check_spacing_gaps(
+    hb_font: hb.Font,
+    gset,
+    gorder: Sequence[str],
+    subfamily: str,
+) -> Tuple[Dict[str, object], List[str]]:
+    is_italic = "Italic" in subfamily
+    is_bold = "Bold" in subfamily
+    bcache: Dict[str, Tuple[float, float, float, float]] = {}
+
+    lc_horn_target = 40.0 if is_italic else 45.0
+    cap_horn_target = 40.0
+    conf_target = 52.0 if is_italic else 72.0
+    lc_set = (ASCII_LC_NO_FJ if is_italic else ASCII_LC_ALL) + "ơư"
+    cap_follow_set = lc_set + ASCII_UC_ALL + "ƠƯ"
+
+    gap_over: List[str] = []
+
+    lc_min = (9999.0, "")
+    lc_fails = []
+    for h in ("ư", "ơ"):
+        for ch in lc_set:
+            m = measure_shaped_bbox_gap(hb_font, gset, gorder, h + ch, bcache)
+            if m is None:
+                continue
+            g, _ = m
+            if g < lc_min[0]:
+                lc_min = (g, h + ch)
+            if g < lc_horn_target - 0.01:
+                lc_fails.append(f"{h}{ch}={g:.0f}<{lc_horn_target:.0f}")
+    if lc_fails:
+        gap_over.append(f"A1_lc({len(lc_fails)}):{','.join(lc_fails[:5])}")
+
+    cap_min = (9999.0, "")
+    cap_fails = []
+    for h in ("Ư", "Ơ"):
+        for ch in cap_follow_set:
+            m = measure_shaped_bbox_gap(hb_font, gset, gorder, h + ch, bcache)
+            if m is None:
+                continue
+            g, _ = m
+            if g < cap_min[0]:
+                cap_min = (g, h + ch)
+            if g < cap_horn_target - 0.01:
+                cap_fails.append(f"{h}{ch}={g:.0f}<{cap_horn_target:.0f}")
+    if cap_fails:
+        gap_over.append(f"A1_cap({len(cap_fails)}):{','.join(cap_fails[:5])}")
+
+    conf_vals: Dict[str, Tuple[float, int]] = {}
+    conf_fails = []
+    for pr in CONFUSABLE_PAIRS:
+        m = measure_shaped_bbox_gap(hb_font, gset, gorder, pr, bcache)
+        if m is None:
+            continue
+        g, kv = m
+        conf_vals[pr] = (g, kv)
+        if pr in ("vv", "wv"):
+            if g < 20.0:
+                conf_fails.append(f"{pr}={g:.0f}<20")
+        elif not is_bold:
+            if g < conf_target - 0.01:
+                conf_fails.append(f"{pr}={g:.0f}<{conf_target:.0f}")
+    if conf_fails:
+        gap_over.append(f"A2:{','.join(conf_fails)}")
+
+    key_pairs = {}
+    for pr in ("ươ", "ưc", "ơc", "ưa", "rn", "rm", "ru", "cl", "cb", "ch", "ck", "vv", "wv"):
+        m = measure_shaped_bbox_gap(hb_font, gset, gorder, pr, bcache)
+        if m is not None:
+            key_pairs[pr] = m
+
+    info = {
+        "lc_horn_min": lc_min,
+        "cap_horn_min": cap_min,
+        "conf_vals": conf_vals,
+        "key_pairs": key_pairs,
+    }
+    return info, gap_over
+
+
+def check_height_targets(
+    cmap: Dict[int, str],
+    gset,
+    family: str,
+    subfamily: str,
+) -> Tuple[Dict[str, Tuple[int, str, Optional[int]]], List[str]]:
+    is_bold = "Bold" in subfamily
+    targets = HEIGHT_TARGETS.get((family, is_bold), {})
+    groups = (
+        ("cap_side", CAP_SIDE_BY_SIDE),
+        ("cap_stack", CAP_STACKED),
+        ("lc_side", LC_SIDE_BY_SIDE),
+        ("lc_stack", LC_STACKED),
+    )
+    summary: Dict[str, Tuple[int, str, Optional[int]]] = {}
+    over_list: List[str] = []
+
+    for key, chars in groups:
+        lim = targets.get(key)
+        best_y = 0
+        best_ch = ""
+        for ch in chars:
+            gn = cmap.get(ord(ch))
+            if not gn:
+                continue
+            bp = BoundsPen(gset)
+            gset[gn].draw(bp)
+            if bp.bounds is not None:
+                y1 = int(math.ceil(bp.bounds[3]))
+                if y1 > best_y:
+                    best_y, best_ch = y1, ch
+                if lim is not None and y1 > lim:
+                    over_list.append(f"{ch}={y1}>{lim}")
+        summary[key] = (best_y, best_ch, lim)
+    return summary, over_list
+
+
+def get_name_str(tt: TTFont, name_id: int) -> str:
+    rec = tt["name"].getName(name_id, 3, 1, 0x409)
+    if rec is not None:
+        return rec.toUnicode()
+    return tt["name"].getDebugName(name_id) or ""
+
+
+def shape_advances(hb_font: hb.Font, text: str) -> List[int]:
+    buf = hb.Buffer()
+    buf.add_str(text)
+    buf.guess_segment_properties()
+    hb.shape(hb_font, buf, {})
+    return [pos.x_advance for pos in buf.glyph_positions]
+
+
+def check_font(path: Path) -> Dict[str, object]:
+    tt = TTFont(str(path))
+    errors: List[str] = []
+
+    cmap = tt.getBestCmap() or {}
+    missing = [ch for ch in VN_REQUIRED_ALL if ord(ch) not in cmap]
+    if missing:
+        errors.append(f"missing_vn={len(missing)}({''.join(missing[:8])})")
+
+    os2 = tt["OS/2"]
+    win_asc = int(os2.usWinAscent)
+    win_desc = int(os2.usWinDescent)
+    max_y = -999999.0
+    min_y = 999999.0
+    worst_hi = ""
+    worst_lo = ""
+
+    glyph_order = tt.getGlyphOrder()
+    if "glyf" in tt:
+        glyf = tt["glyf"]
+        for gn in glyph_order:
+            g = glyf[gn]
+            if g.numberOfContours != 0:
+                if g.yMax > max_y:
+                    max_y, worst_hi = float(g.yMax), gn
+                if g.yMin < min_y:
+                    min_y, worst_lo = float(g.yMin), gn
+
+    gset = tt.getGlyphSet()
+    for gn in glyph_order:
+        bp = BoundsPen(gset)
+        gset[gn].draw(bp)
+        if bp.bounds is not None:
+            _, y0, _, y1 = bp.bounds
+            if y1 > max_y:
+                max_y, worst_hi = float(y1), gn
+            if y0 < min_y:
+                min_y, worst_lo = float(y0), gn
+
+    if max_y > win_asc:
+        errors.append(f"yMax({max_y:.1f}:{worst_hi})>winAsc({win_asc})")
+    if min_y < -win_desc:
+        errors.append(f"yMin({min_y:.1f}:{worst_lo})<-winDesc(-{win_desc})")
+
+    kern_pairs = -1
+    if "kern" not in tt:
+        errors.append("no_legacy_kern")
+    else:
+        fmt0_tables = [st for st in tt["kern"].kernTables if getattr(st, "format", None) == 0]
+        if not fmt0_tables:
+            errors.append("no_kern_fmt0")
+            kern_pairs = 0
+        else:
+            kern_pairs = sum(len(st.kernTable) for st in fmt0_tables)
+            if kern_pairs == 0:
+                errors.append("kern_empty")
+            elif kern_pairs > MAX_LEGACY_KERN:
+                errors.append(f"kern_pairs({kern_pairs})>{MAX_LEGACY_KERN}")
+
+    has_cpsp = False
+    if "GPOS" in tt and tt["GPOS"].table.FeatureList:
+        for fr in tt["GPOS"].table.FeatureList.FeatureRecord:
+            if fr.FeatureTag == "cpsp":
+                has_cpsp = True
+                break
+    if has_cpsp:
+        errors.append("has_cpsp")
+
+    panose_vals = [int(getattr(os2.panose, f)) for f in PANOSE_FIELDS]
+    if not any(panose_vals):
+        errors.append("panose_zero")
+
+    fs_sel = int(os2.fsSelection)
+    use_typo = bool(fs_sel & (1 << 7))
+    if not use_typo:
+        errors.append("USE_TYPO_METRICS_off")
+
+    fam_id1 = get_name_str(tt, 1)
+    sub_id2 = get_name_str(tt, 2)
+    full_id4 = get_name_str(tt, 4)
+    ps_id6 = get_name_str(tt, 6)
+    mac_style = int(tt["head"].macStyle)
+    weight_cls = int(os2.usWeightClass)
+    italic_angle = float(tt["post"].italicAngle)
+
+    present_ids = {r.nameID for r in tt["name"].names}
+    bad_ids = sorted(present_ids & {16, 17, 21, 22, 25})
+    if bad_ids:
+        errors.append(f"unexpected_nameIDs={bad_ids}")
+
+    var_tables = [t for t in ("fvar", "gvar", "STAT", "avar", "MVAR") if t in tt]
+    if var_tables:
+        errors.append(f"var_tables={var_tables}")
+
+    if sub_id2 not in EXPECTED_RIBBI:
+        errors.append(f"bad_subfamily={sub_id2!r}")
+    else:
+        exp = EXPECTED_RIBBI[sub_id2]
+        style_bits = fs_sel & ((1 << 0) | (1 << 5) | (1 << 6))
+        if style_bits != exp["fs_style"]:
+            errors.append(f"fsSelection={fs_sel:#x}_exp_style={exp['fs_style']:#x}")
+        if (mac_style & 0x3) != exp["mac"]:
+            errors.append(f"macStyle={mac_style:#x}_exp={exp['mac']:#x}")
+        if weight_cls != exp["weight"]:
+            errors.append(f"usWeightClass={weight_cls}_exp={exp['weight']}")
+        is_italic = "Italic" in sub_id2
+        if is_italic and italic_angle == 0.0:
+            errors.append("italic_angle_zero")
+        if (not is_italic) and italic_angle != 0.0:
+            errors.append(f"roman_italic_angle={italic_angle}")
+
+    blob = hb.Blob.from_file_path(str(path))
+    face = hb.Face(blob)
+    hb_font = hb.Font(face)
+    upm = int(tt["head"].unitsPerEm)
+    hb_font.scale = (upm, upm)
+
+    nfd_mismatches = 0
+    for s in NFD_TEST_STRINGS:
+        nfc_s = unicodedata.normalize("NFC", s)
+        nfd_s = unicodedata.normalize("NFD", s)
+        adv_nfc = shape_advances(hb_font, nfc_s)
+        adv_nfd = shape_advances(hb_font, nfd_s)
+        if adv_nfc != adv_nfd:
+            nfd_mismatches += 1
+    if nfd_mismatches:
+        errors.append(f"nfd_mismatch={nfd_mismatches}/{len(NFD_TEST_STRINGS)}")
+
+    sbs_min_gap, sbs_errors = check_side_by_side_ink_gaps(tt, cmap, gset)
+    if sbs_errors:
+        errors.append(f"sbs_collision={','.join(sbs_errors[:6])}")
+
+    stk_min_gap, stk_errors = check_stacked_ink_gaps(cmap, gset)
+    if stk_errors:
+        errors.append(f"stk_gap={','.join(stk_errors[:6])}")
+
+    height_summary, height_over = check_height_targets(cmap, gset, fam_id1, sub_id2)
+    gap_info, gap_over = check_spacing_gaps(hb_font, gset, glyph_order, sub_id2)
+
+    sx_height = int(getattr(os2, "sxHeight", 0))
+    bp_x = BoundsPen(gset)
+    gset["x"].draw(bp_x)
+    x_ymax = int(round(bp_x.bounds[3])) if bp_x.bounds else 0
+    comfort_xh_ok = True
+    if fam_id1 == "Cau Comfort" and sub_id2 == "Regular":
+        if not (526 <= sx_height <= 530 and 526 <= x_ymax <= 530):
+            comfort_xh_ok = False
+            errors.append(f"comfort_xh={sx_height}/x={x_ymax}_not_in_526..530")
+
+    return {
+        "path": path,
+        "family": fam_id1,
+        "subfamily": sub_id2,
+        "full_name": full_id4,
+        "ps_name": ps_id6,
+        "missing_vn": len(missing),
+        "max_y": int(math.ceil(max_y)),
+        "min_y": int(math.floor(min_y)),
+        "win_asc": win_asc,
+        "win_desc": win_desc,
+        "hhea_asc": int(tt["hhea"].ascent),
+        "hhea_desc": int(tt["hhea"].descent),
+        "typo_asc": int(os2.sTypoAscender),
+        "typo_desc": int(os2.sTypoDescender),
+        "sx_height": sx_height,
+        "x_ymax": x_ymax,
+        "comfort_xh_ok": comfort_xh_ok,
+        "kern_pairs": kern_pairs,
+        "has_cpsp": has_cpsp,
+        "panose": panose_vals,
+        "use_typo": use_typo,
+        "fs_sel": fs_sel,
+        "mac_style": mac_style,
+        "weight_cls": weight_cls,
+        "nfd_ok": nfd_mismatches == 0,
+        "sbs_min_gap": sbs_min_gap,
+        "stk_min_gap": stk_min_gap,
+        "height_summary": height_summary,
+        "height_over": height_over,
+        "gap_info": gap_info,
+        "gap_over": gap_over,
+        "errors": errors,
+    }
+
+
+def check_family_consistency(results: Sequence[Dict[str, object]]) -> List[str]:
+    fam_groups: Dict[str, List[Dict[str, object]]] = defaultdict(list)
+    for r in results:
+        fam_groups[str(r["family"])].append(r)
+
+    fam_errors: List[str] = []
+    for fam, items in sorted(fam_groups.items()):
+        subfamilies = [str(r["subfamily"]) for r in items]
+        expected_set = set(EXPECTED_RIBBI.keys())
+        if len(items) != 4 or set(subfamilies) != expected_set:
+            fam_errors.append(
+                f"Family {fam!r}: expected 4 RIBBI styles {sorted(expected_set)}, got {subfamilies}"
+            )
+        win_pairs = {(r["win_asc"], r["win_desc"]) for r in items}
+        if len(win_pairs) != 1:
+            fam_errors.append(f"Family {fam!r}: inconsistent usWin metrics across styles: {win_pairs}")
+        v_metrics = {
+            (r["hhea_asc"], r["hhea_desc"], r["typo_asc"], r["typo_desc"]) for r in items
+        }
+        if len(v_metrics) != 1:
+            fam_errors.append(f"Family {fam!r}: inconsistent hhea/sTypo metrics across styles: {v_metrics}")
+        ps_names = [str(r["ps_name"]) for r in items]
+        if len(set(ps_names)) != len(ps_names):
+            fam_errors.append(f"Family {fam!r}: duplicate PostScript names: {ps_names}")
+    return fam_errors
+
+
+def collect_fonts(target: Path) -> List[Path]:
+    if target.is_file():
+        return [target]
+    fonts = sorted(
+        p for p in target.rglob("*") if p.is_file() and p.suffix.lower() in (".ttf", ".otf")
+    )
+    return fonts
+
+
+def main(argv: Sequence[str] | None = None) -> int:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+    parser = argparse.ArgumentParser(description="Check Vietnamese & e-reader compliance of TTF/OTF fonts.")
+    parser.add_argument(
+        "target",
+        nargs="?",
+        type=Path,
+        default=Path("build/ttf"),
+        help="Folder (searched recursively) or single font file (default: build/ttf)",
+    )
+    args = parser.parse_args(argv)
+
+    fonts = collect_fonts(args.target)
+    if not fonts:
+        print(f"No .ttf/.otf fonts found in {args.target}", file=sys.stderr)
+        return 2
+
+    results = [check_font(p) for p in fonts]
+    fam_errors = check_family_consistency(results)
+
+    for r in results:
+        status = "PASS" if not r["errors"] else "FAIL"
+        rel = r["path"]
+        try:
+            rel = Path(r["path"]).relative_to(args.target) if args.target.is_dir() else Path(r["path"]).name
+        except ValueError:
+            pass
+        hs = r["height_summary"]
+        def fmt_h(k: str) -> str:
+            y, _ch, lim = hs[k]
+            return f"{y}/{lim}" if lim is not None else f"{y}/-"
+        h_str = f"cS={fmt_h('cap_side')} cSt={fmt_h('cap_stack')} lS={fmt_h('lc_side')} lSt={fmt_h('lc_stack')}"
+        gi = r["gap_info"]
+        lc_m_g, lc_m_p = gi["lc_horn_min"]
+        cp_m_g, cp_m_p = gi["cap_horn_min"]
+        kp = gi["key_pairs"]
+        kp_str = (
+            f"h_lc={lc_m_g:.0f}({lc_m_p}) h_uc={cp_m_g:.0f}({cp_m_p}) "
+            f"rn={kp['rn'][0]:.0f} cl={kp['cl'][0]:.0f} cb={kp['cb'][0]:.0f} vv={kp['vv'][0]:.0f}"
+        )
+        err_str = f" | ERR: {'; '.join(r['errors'])}" if r["errors"] else ""
+        print(
+            f"[{status}] {str(rel):34s} | vn={r['missing_vn']:2d} | xH={r['sx_height']}/{r['x_ymax']} | "
+            f"y=[{r['min_y']:4d},{r['max_y']:4d}] win=[-{r['win_desc']},{r['win_asc']}] | "
+            f"kern={r['kern_pairs']:5d} | nfd={'OK' if r['nfd_ok'] else 'BAD'} | "
+            f"gap(sbs/stk)={r['sbs_min_gap']:4.1f}/{r['stk_min_gap']:4.1f}u | {h_str}{err_str}"
+        )
+        print(f"       gaps: {kp_str}")
+        if r["height_over"]:
+            print(f"       Height over-target: {', '.join(r['height_over'])}")
+        if r["gap_over"]:
+            print(f"       Gap over-target:    {' | '.join(r['gap_over'])}")
+
+    for fe in fam_errors:
+        print(f"[FAIL] FAMILY: {fe}")
+
+    n_pass = sum(1 for r in results if not r["errors"])
+    n_fail = len(results) - n_pass
+    n_h_fonts = sum(1 for r in results if r["height_over"])
+    n_g_fonts = sum(1 for r in results if r["gap_over"])
+    min_sbs_all = min(r["sbs_min_gap"] for r in results)
+    min_stk_all = min(r["stk_min_gap"] for r in results)
+    print(
+        f"Summary: {n_pass}/{len(results)} fonts passed core+mark-gap+xh checks ({n_fail} failures, "
+        f"{len(fam_errors)} family RIBBI errors, min sbs/stk gap={min_sbs_all:.1f}/{min_stk_all:.1f}u, "
+        f"{n_h_fonts}/{len(results)} fonts with height target overages, "
+        f"{n_g_fonts}/{len(results)} fonts with spacing gap target notes)."
+    )
+    return 0 if (n_fail == 0 and not fam_errors) else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

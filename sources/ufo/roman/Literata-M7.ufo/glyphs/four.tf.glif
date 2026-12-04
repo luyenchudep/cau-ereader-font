@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="four.tf" format="2">
+  <advance height="1485" width="620"/>
+  <outline>
+    <contour>
+      <point x="190" y="0" type="line"/>
+      <point x="601" y="0" type="line"/>
+      <point x="601" y="93" type="line"/>
+      <point x="564" y="97" type="line" smooth="yes"/>
+      <point x="537" y="100"/>
+      <point x="523" y="108"/>
+      <point x="523" y="130" type="curve" smooth="yes"/>
+      <point x="523" y="158" type="line"/>
+      <point x="615" y="158" type="line"/>
+      <point x="615" y="281" type="line"/>
+      <point x="523" y="281" type="line"/>
+      <point x="523" y="691" type="line"/>
+      <point x="493" y="711" type="line"/>
+      <point x="288" y="690" type="line"/>
+      <point x="0" y="254" type="line"/>
+      <point x="15" y="158" type="line"/>
+      <point x="289" y="158" type="line"/>
+      <point x="289" y="140" type="line" smooth="yes"/>
+      <point x="289" y="115"/>
+      <point x="283" y="101"/>
+      <point x="250" y="98" type="curve" smooth="yes"/>
+      <point x="190" y="93" type="line"/>
+    </contour>
+    <contour>
+      <point x="145" y="281" type="line"/>
+      <point x="285" y="515" type="line"/>
+      <point x="289" y="515" type="line"/>
+      <point x="289" y="281" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

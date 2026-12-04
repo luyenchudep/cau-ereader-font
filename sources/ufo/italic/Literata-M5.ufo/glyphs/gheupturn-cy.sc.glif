@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gheupturn-cy.sc" format="2">
+  <advance height="1485" width="411"/>
+  <outline>
+    <contour>
+      <point x="49" y="10" type="line"/>
+      <point x="48" y="0" type="line"/>
+      <point x="268" y="0" type="line"/>
+      <point x="269" y="10" type="line"/>
+      <point x="171" y="21" type="line"/>
+      <point x="190" y="539" type="line"/>
+      <point x="402" y="539" type="line"/>
+      <point x="425" y="664" type="line"/>
+      <point x="415" y="665" type="line"/>
+      <point x="398" y="614" type="line" smooth="yes"/>
+      <point x="382" y="565"/>
+      <point x="360" y="557"/>
+      <point x="315" y="557" type="curve" smooth="yes"/>
+      <point x="70" y="557" type="line"/>
+      <point x="69" y="547" type="line"/>
+      <point x="143" y="536" type="line"/>
+      <point x="123" y="21" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

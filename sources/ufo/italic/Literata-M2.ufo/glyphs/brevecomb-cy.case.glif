@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecomb-cy.case" format="2">
+  <advance height="1485"/>
+  <anchor x="275" y="730" name="_top"/>
+  <outline>
+    <contour>
+      <point x="237" y="781" type="curve" smooth="yes"/>
+      <point x="313" y="781"/>
+      <point x="388" y="815"/>
+      <point x="452" y="878" type="curve"/>
+      <point x="445" y="885"/>
+      <point x="438" y="892"/>
+      <point x="438" y="893" type="curve"/>
+      <point x="386" y="839"/>
+      <point x="317" y="810"/>
+      <point x="269" y="810" type="curve" smooth="yes"/>
+      <point x="235" y="810"/>
+      <point x="224" y="825"/>
+      <point x="225" y="868" type="curve" smooth="yes"/>
+      <point x="226" y="923" type="line"/>
+      <point x="213" y="927"/>
+      <point x="204" y="929"/>
+      <point x="192" y="929" type="curve" smooth="yes"/>
+      <point x="150" y="929"/>
+      <point x="123" y="904"/>
+      <point x="123" y="865" type="curve" smooth="yes"/>
+      <point x="123" y="817"/>
+      <point x="165" y="781"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>500</integer>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lambda.sc" format="2">
+  <advance height="1485" width="618"/>
+  <outline>
+    <contour>
+      <point x="269" y="569" type="line"/>
+      <point x="93" y="96" type="line" smooth="yes"/>
+      <point x="82" y="67"/>
+      <point x="73" y="58"/>
+      <point x="52" y="56" type="curve" smooth="yes"/>
+      <point x="5" y="52" type="line"/>
+      <point x="5" y="0" type="line"/>
+      <point x="236" y="0" type="line"/>
+      <point x="236" y="52" type="line"/>
+      <point x="181" y="55" type="line" smooth="yes"/>
+      <point x="158" y="56"/>
+      <point x="154" y="67"/>
+      <point x="163" y="94" type="curve" smooth="yes"/>
+      <point x="298" y="486" type="line"/>
+      <point x="300" y="486" type="line"/>
+      <point x="432" y="92" type="line" smooth="yes"/>
+      <point x="441" y="66"/>
+      <point x="437" y="56"/>
+      <point x="416" y="55" type="curve" smooth="yes"/>
+      <point x="358" y="52" type="line"/>
+      <point x="358" y="0" type="line"/>
+      <point x="613" y="0" type="line"/>
+      <point x="613" y="52" type="line"/>
+      <point x="572" y="55" type="line" smooth="yes"/>
+      <point x="547" y="57"/>
+      <point x="541" y="62"/>
+      <point x="530" y="93" type="curve" smooth="yes"/>
+      <point x="357" y="569" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="prosgegrammeni" format="2">
+  <advance height="1485" width="283"/>
+  <unicode hex="1FBE"/>
+  <anchor x="1" y="217" name="_side"/>
+  <outline>
+    <contour>
+      <point x="131" y="-14" type="curve" smooth="yes"/>
+      <point x="174" y="-14"/>
+      <point x="204" y="-2"/>
+      <point x="242" y="29" type="curve"/>
+      <point x="221" y="68" type="line"/>
+      <point x="200" y="56"/>
+      <point x="186" y="52"/>
+      <point x="162" y="52" type="curve" smooth="yes"/>
+      <point x="123" y="52"/>
+      <point x="107" y="71"/>
+      <point x="107" y="120" type="curve" smooth="yes"/>
+      <point x="107" y="167"/>
+      <point x="52" y="-197"/>
+      <point x="151" y="411" type="curve"/>
+      <point x="140" y="416" type="line"/>
+      <point x="47" y="408" type="line"/>
+      <point x="20" y="-63"/>
+      <point x="30" y="122"/>
+      <point x="30" y="91" type="curve" smooth="yes"/>
+      <point x="30" y="23"/>
+      <point x="65" y="-14"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

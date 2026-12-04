@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="p.sc" format="2">
+  <advance height="1485" width="505"/>
+  <outline>
+    <contour>
+      <point x="57" y="0" type="line"/>
+      <point x="291" y="0" type="line"/>
+      <point x="291" y="26" type="line"/>
+      <point x="215" y="33" type="line" smooth="yes"/>
+      <point x="192" y="35"/>
+      <point x="185" y="43"/>
+      <point x="185" y="70" type="curve" smooth="yes"/>
+      <point x="185" y="228" type="line"/>
+      <point x="201" y="226"/>
+      <point x="223" y="225"/>
+      <point x="258" y="225" type="curve" smooth="yes"/>
+      <point x="411" y="225"/>
+      <point x="470" y="291"/>
+      <point x="470" y="398" type="curve" smooth="yes"/>
+      <point x="470" y="504"/>
+      <point x="397" y="553"/>
+      <point x="255" y="553" type="curve" smooth="yes"/>
+      <point x="57" y="553" type="line"/>
+      <point x="57" y="526" type="line"/>
+      <point x="108" y="519" type="line" smooth="yes"/>
+      <point x="133" y="516"/>
+      <point x="136" y="507"/>
+      <point x="136" y="482" type="curve" smooth="yes"/>
+      <point x="136" y="73" type="line" smooth="yes"/>
+      <point x="136" y="45"/>
+      <point x="132" y="36"/>
+      <point x="110" y="33" type="curve" smooth="yes"/>
+      <point x="57" y="26" type="line"/>
+    </contour>
+    <contour>
+      <point x="185" y="515" type="line"/>
+      <point x="249" y="515" type="line" smooth="yes"/>
+      <point x="338" y="515"/>
+      <point x="419" y="496"/>
+      <point x="419" y="395" type="curve" smooth="yes"/>
+      <point x="419" y="301"/>
+      <point x="363" y="263"/>
+      <point x="255" y="263" type="curve" smooth="yes"/>
+      <point x="223" y="263"/>
+      <point x="200" y="264"/>
+      <point x="185" y="266" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>RMXScaler</key>
+      <dict>
+        <key>height</key>
+        <integer>79</integer>
+        <key>weight</key>
+        <integer>5</integer>
+        <key>width</key>
+        <integer>84</integer>
+      </dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

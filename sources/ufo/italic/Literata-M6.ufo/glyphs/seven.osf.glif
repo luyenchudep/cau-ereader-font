@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="seven.osf" format="2">
+  <advance height="1485" width="621"/>
+  <outline>
+    <contour>
+      <point x="110" y="-11" type="curve" smooth="yes"/>
+      <point x="110" y="-114"/>
+      <point x="181" y="-175"/>
+      <point x="289" y="-175" type="curve" smooth="yes"/>
+      <point x="340" y="-175"/>
+      <point x="439" y="-148"/>
+      <point x="439" y="-67" type="curve" smooth="yes"/>
+      <point x="439" y="-22"/>
+      <point x="412" y="13"/>
+      <point x="368" y="24" type="curve"/>
+      <point x="335" y="-11" type="line" smooth="yes"/>
+      <point x="295" y="-53"/>
+      <point x="241" y="-30"/>
+      <point x="241" y="34" type="curve" smooth="yes"/>
+      <point x="241" y="94"/>
+      <point x="259" y="195"/>
+      <point x="576" y="414" type="curve"/>
+      <point x="560" y="576" type="line"/>
+      <point x="82" y="576" type="line"/>
+      <point x="52" y="392" type="line"/>
+      <point x="510" y="392" type="line"/>
+      <point x="216" y="242"/>
+      <point x="110" y="124"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

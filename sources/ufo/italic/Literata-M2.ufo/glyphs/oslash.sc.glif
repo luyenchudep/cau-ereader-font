@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oslash.sc" format="2">
+  <advance height="1485" width="610"/>
+  <outline>
+    <contour>
+      <point x="70" y="-38" type="line"/>
+      <point x="97" y="-38" type="line"/>
+      <point x="148" y="34" type="line"/>
+      <point x="187" y="2"/>
+      <point x="239" y="-14"/>
+      <point x="301" y="-14" type="curve" smooth="yes"/>
+      <point x="467" y="-14"/>
+      <point x="570" y="105"/>
+      <point x="570" y="307" type="curve" smooth="yes"/>
+      <point x="570" y="405"/>
+      <point x="542" y="477"/>
+      <point x="492" y="523" type="curve"/>
+      <point x="542" y="594" type="line"/>
+      <point x="515" y="594" type="line"/>
+      <point x="474" y="536" type="line"/>
+      <point x="436" y="563"/>
+      <point x="388" y="577"/>
+      <point x="330" y="577" type="curve" smooth="yes"/>
+      <point x="158" y="577"/>
+      <point x="57" y="462"/>
+      <point x="57" y="263" type="curve" smooth="yes"/>
+      <point x="57" y="168"/>
+      <point x="83" y="95"/>
+      <point x="131" y="48" type="curve"/>
+    </contour>
+    <contour>
+      <point x="312" y="7" type="curve" smooth="yes"/>
+      <point x="255" y="7"/>
+      <point x="212" y="32"/>
+      <point x="184" y="86" type="curve"/>
+      <point x="451" y="464" type="line"/>
+      <point x="466" y="424"/>
+      <point x="474" y="369"/>
+      <point x="474" y="299" type="curve" smooth="yes"/>
+      <point x="474" y="88"/>
+      <point x="418" y="7"/>
+    </contour>
+    <contour>
+      <point x="174" y="110" type="line"/>
+      <point x="159" y="152"/>
+      <point x="151" y="207"/>
+      <point x="151" y="278" type="curve" smooth="yes"/>
+      <point x="151" y="465"/>
+      <point x="206" y="557"/>
+      <point x="319" y="557" type="curve" smooth="yes"/>
+      <point x="374" y="557"/>
+      <point x="414" y="536"/>
+      <point x="440" y="488" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

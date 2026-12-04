@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lslash" format="2">
+  <advance height="1485" width="637"/>
+  <unicode hex="0141"/>
+  <anchor x="331" y="-30" name="bottom"/>
+  <anchor x="201" y="730" name="top"/>
+  <outline>
+    <contour>
+      <point x="522" y="214" type="line"/>
+      <point x="482" y="83"/>
+      <point x="454" y="55"/>
+      <point x="363" y="55" type="curve" smooth="yes"/>
+      <point x="250" y="55" type="line"/>
+      <point x="250" y="350" type="line"/>
+      <point x="432" y="447" type="line"/>
+      <point x="432" y="514" type="line"/>
+      <point x="250" y="416" type="line"/>
+      <point x="250" y="596" type="line" smooth="yes"/>
+      <point x="250" y="630"/>
+      <point x="256" y="638"/>
+      <point x="282" y="642" type="curve" smooth="yes"/>
+      <point x="348" y="652" type="line"/>
+      <point x="348" y="700" type="line"/>
+      <point x="62" y="700" type="line"/>
+      <point x="62" y="652" type="line"/>
+      <point x="118" y="643" type="line" smooth="yes"/>
+      <point x="145" y="639"/>
+      <point x="151" y="629"/>
+      <point x="151" y="596" type="curve" smooth="yes"/>
+      <point x="151" y="373" type="line"/>
+      <point x="18" y="303" type="line"/>
+      <point x="18" y="235" type="line"/>
+      <point x="151" y="307" type="line"/>
+      <point x="151" y="108" type="line" smooth="yes"/>
+      <point x="151" y="71"/>
+      <point x="145" y="61"/>
+      <point x="120" y="57" type="curve" smooth="yes"/>
+      <point x="62" y="48" type="line"/>
+      <point x="62" y="0" type="line"/>
+      <point x="552" y="0" type="line"/>
+      <point x="577" y="214" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

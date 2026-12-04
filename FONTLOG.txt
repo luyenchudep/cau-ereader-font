@@ -1,0 +1,40 @@
+FONTLOG for Cau
+===============
+
+Cau is a long-form reading typeface for e-ink readers and phone/tablet reading
+apps, with full Vietnamese support and a "Comfort" cut for readers aged 45+.
+It is a derivative of Literata 3.103 (TypeTogether, SIL OFL 1.1).
+Families: "Cau" (Book) and "Cau Comfort".
+
+Changes from Literata 3.103
+---------------------------
+
+0.300
+- Horn letters (ư ơ Ư Ơ and all precomposed forms): +18 u (roman) / +20 u
+  (italic) right sidebearing, own right-side kerning groups, negative kerning
+  after them removed. ươ ink gap 17 -> 61 u (Cau Regular).
+- Confusable pairs loosened with kerning: rn/rm/ru, cl/cb/ch/ck, vv/wv.
+- Flatter "stack" variants of hook above and tilde (vertical scale 0.80), used
+  only in stacked Vietnamese letters (Ẫ Ễ Ỗ Ẳ Ẵ and lowercase/small caps).
+- Cau Comfort now built from its own derived source: x-height 518 -> 528,
+  +7 u sidebearings, space 252, figures +5 u per side, kerning x0.9,
+  Vietnamese marks enlarged 1.05-1.10.
+
+0.200
+- Vietnamese tone marks: acute, grave and hook above set beside the
+  circumflex (Vietnamese style) instead of stacked; remaining stacks made more
+  compact. Ấ height 1126 -> 995 u (Regular).
+- NFD support: ccmp mark ligatures for circumflex/breve + tone mark, mkmk.
+
+0.100
+- Static instances for e-readers: Cau (opsz 9.5, wght 430/700) and
+  Cau Comfort (opsz 8, wght 470/730), 4-style RIBBI naming.
+- Vertical metrics for e-readers: line height 1.26 em (Cau) and
+  1.31 em (Comfort), USE_TYPO_METRICS on.
+- Legacy Format 0 'kern' table for older reader software; 'cpsp' feature
+  removed; PANOSE set; gasp set.
+
+Acknowledgements
+----------------
+Literata was designed by TypeTogether for Google.
+https://github.com/googlefonts/literata

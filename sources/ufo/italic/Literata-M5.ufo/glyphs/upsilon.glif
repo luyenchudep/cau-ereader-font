@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilon" format="2">
+  <advance height="1485" width="510"/>
+  <unicode hex="03C5"/>
+  <anchor x="271" y="550" name="top"/>
+  <outline>
+    <contour>
+      <point x="208" y="-14" type="curve" smooth="yes"/>
+      <point x="372" y="-14"/>
+      <point x="458" y="179"/>
+      <point x="458" y="393" type="curve" smooth="yes"/>
+      <point x="458" y="500"/>
+      <point x="420" y="523"/>
+      <point x="390" y="523" type="curve" smooth="yes"/>
+      <point x="357" y="523"/>
+      <point x="345" y="498"/>
+      <point x="345" y="466" type="curve"/>
+      <point x="388" y="456" type="line" smooth="yes"/>
+      <point x="427" y="447"/>
+      <point x="437" y="434"/>
+      <point x="437" y="383" type="curve" smooth="yes"/>
+      <point x="437" y="205"/>
+      <point x="362" y="19"/>
+      <point x="227" y="20" type="curve" smooth="yes"/>
+      <point x="154" y="21"/>
+      <point x="125" y="61"/>
+      <point x="125" y="119" type="curve" smooth="yes"/>
+      <point x="125" y="194"/>
+      <point x="172" y="430"/>
+      <point x="172" y="460" type="curve" smooth="yes"/>
+      <point x="172" y="500"/>
+      <point x="160" y="523"/>
+      <point x="112" y="523" type="curve" smooth="yes"/>
+      <point x="88" y="523"/>
+      <point x="52" y="509"/>
+      <point x="24" y="487" type="curve"/>
+      <point x="30" y="478" type="line"/>
+      <point x="52" y="490"/>
+      <point x="75" y="498"/>
+      <point x="93" y="498" type="curve" smooth="yes"/>
+      <point x="112" y="498"/>
+      <point x="124" y="490"/>
+      <point x="124" y="463" type="curve" smooth="yes"/>
+      <point x="124" y="428"/>
+      <point x="78" y="181"/>
+      <point x="78" y="119" type="curve" smooth="yes"/>
+      <point x="78" y="25"/>
+      <point x="131" y="-14"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

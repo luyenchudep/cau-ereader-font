@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Softsign-cy" format="2">
+  <advance height="1485" width="657"/>
+  <unicode hex="042C"/>
+  <outline>
+    <contour>
+      <point x="62" y="0" type="line"/>
+      <point x="328" y="0" type="line" smooth="yes"/>
+      <point x="480" y="0"/>
+      <point x="612" y="45"/>
+      <point x="612" y="214" type="curve" smooth="yes"/>
+      <point x="612" y="367"/>
+      <point x="458" y="406"/>
+      <point x="349" y="406" type="curve" smooth="yes"/>
+      <point x="311" y="406"/>
+      <point x="259" y="403"/>
+      <point x="250" y="401" type="curve"/>
+      <point x="250" y="594" type="line" smooth="yes"/>
+      <point x="250" y="627"/>
+      <point x="255" y="640"/>
+      <point x="287" y="644" type="curve" smooth="yes"/>
+      <point x="339" y="652" type="line"/>
+      <point x="339" y="700" type="line"/>
+      <point x="62" y="700" type="line"/>
+      <point x="62" y="652" type="line"/>
+      <point x="120" y="643" type="line" smooth="yes"/>
+      <point x="149" y="638"/>
+      <point x="151" y="622"/>
+      <point x="151" y="592" type="curve" smooth="yes"/>
+      <point x="151" y="104" type="line" smooth="yes"/>
+      <point x="151" y="73"/>
+      <point x="148" y="62"/>
+      <point x="118" y="57" type="curve" smooth="yes"/>
+      <point x="62" y="48" type="line"/>
+    </contour>
+    <contour>
+      <point x="250" y="54" type="curve"/>
+      <point x="250" y="345" type="line"/>
+      <point x="260" y="348"/>
+      <point x="305" y="350"/>
+      <point x="328" y="350" type="curve" smooth="yes"/>
+      <point x="442" y="350"/>
+      <point x="505" y="304"/>
+      <point x="505" y="201" type="curve" smooth="yes"/>
+      <point x="505" y="84"/>
+      <point x="420" y="54"/>
+      <point x="321" y="54" type="curve" smooth="yes"/>
+      <point x="297" y="54"/>
+      <point x="274" y="54"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

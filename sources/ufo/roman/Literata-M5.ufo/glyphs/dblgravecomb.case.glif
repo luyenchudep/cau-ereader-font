@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dblgravecomb.case" format="2">
+  <advance height="1485"/>
+  <anchor x="0" y="730" name="_top"/>
+  <outline>
+    <contour>
+      <point x="102" y="777" type="line"/>
+      <point x="108" y="785" type="line"/>
+      <point x="-12" y="907" type="line" smooth="yes"/>
+      <point x="-30" y="925"/>
+      <point x="-39" y="929"/>
+      <point x="-49" y="929" type="curve" smooth="yes"/>
+      <point x="-64" y="929"/>
+      <point x="-74" y="916"/>
+      <point x="-74" y="901" type="curve" smooth="yes"/>
+      <point x="-74" y="887"/>
+      <point x="-65" y="875"/>
+      <point x="-42" y="862" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="-59" y="777" type="line"/>
+      <point x="-53" y="785" type="line"/>
+      <point x="-173" y="898" type="line" smooth="yes"/>
+      <point x="-192" y="915"/>
+      <point x="-200" y="920"/>
+      <point x="-210" y="920" type="curve" smooth="yes"/>
+      <point x="-225" y="920"/>
+      <point x="-235" y="908"/>
+      <point x="-235" y="893" type="curve" smooth="yes"/>
+      <point x="-235" y="878"/>
+      <point x="-226" y="865"/>
+      <point x="-203" y="853" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:32:26</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>

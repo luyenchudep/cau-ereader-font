@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quoteleft" format="2">
+  <advance height="1485" width="275"/>
+  <unicode hex="2018"/>
+  <outline>
+    <contour>
+      <point x="156" y="478" type="curve" smooth="yes"/>
+      <point x="217" y="478"/>
+      <point x="262" y="531"/>
+      <point x="245" y="600" type="curve"/>
+      <point x="201" y="617" type="line" smooth="yes"/>
+      <point x="177" y="626"/>
+      <point x="168" y="640"/>
+      <point x="168" y="664" type="curve" smooth="yes"/>
+      <point x="168" y="698"/>
+      <point x="187" y="740"/>
+      <point x="268" y="789" type="curve"/>
+      <point x="258" y="806" type="line"/>
+      <point x="106" y="728"/>
+      <point x="51" y="652"/>
+      <point x="51" y="580" type="curve" smooth="yes"/>
+      <point x="51" y="508"/>
+      <point x="100" y="478"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2023/05/08 09:31:54</string>
+      <key>public.markColor</key>
+      <string>0,0.67,0.91,1</string>
+      <key>public.verticalOrigin</key>
+      <integer>1177</integer>
+    </dict>
+  </lib>
+</glyph>
